@@ -271,3 +271,5 @@ footer a{color:#d7d5ee}
 .btn[disabled]{opacity:.6;pointer-events:none}
 @media (max-width:980px){.choices,.opts,.respond .steps-mini{grid-template-columns:1fr}}
 @media (max-width:680px){.panel .row{grid-template-columns:1fr}}
+.brand{color:var(--purple)}
+.brand img{filter:brightness(0) saturate(100%) invert(21%) sepia(70%) saturate(1968%) hue-rotate(228deg) brightness(79%) contrast(85%)}
