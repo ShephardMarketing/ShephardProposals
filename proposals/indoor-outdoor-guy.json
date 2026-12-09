@@ -219,7 +219,7 @@
    "type": "split",
    "eyebrow": "Websites and search",
    "title": "Two sites that are <span class=\"hl\">working against you</span>",
-   "lede": "indooroutdoorguide.ca and the Vancouver shed site, both on WordPress with SiteOrigin.",
+   "lede": "indooroutdoorguy.ca and the Vancouver shed site, both on WordPress with SiteOrigin.",
    "left": {
     "title": "What we found",
     "x": true,
@@ -276,7 +276,7 @@
    "id": "scope",
    "eyebrow": "Scope of work · Search results",
    "title": "What we do on <span class=\"hl\">both websites</span> each month",
-   "lede": "Covers indooroutdoorguide.ca and the Vancouver shed site.",
+   "lede": "Covers indooroutdoorguy.ca and the Vancouver shed site.",
    "head": [
     "Work",
     "What we do",
@@ -533,7 +533,7 @@
      "per": "/month",
      "title": "SEO for both websites",
      "items": [
-      "indooroutdoorguide.ca and the Vancouver shed site",
+      "indooroutdoorguy.ca and the Vancouver shed site",
       "City and service pages, page fixes, listings and AI search",
       "Weekly social-to-Google Business posts and a monthly report"
      ]
