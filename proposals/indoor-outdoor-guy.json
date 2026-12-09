@@ -5,11 +5,10 @@
  "date": "December 2026",
  "title": "Growth proposal for The Indoor Outdoor Guy & Vancouver Sheds",
  "hero": {
-  "eyebrow": "Growth proposal · Prepared for Joseph Neely",
+  "eyebrow": "Prepared for Joseph Neely",
   "lines": [
-   "Sheds open",
-   "the door. We",
-   "<span class=\"hl\">keep it open.</span>"
+   "Growth proposal for",
+   "<span class=\"hl\">The Indoor Outdoor Guy</span>"
   ],
   "lede": "Use sheds as the front door, fix the two websites, and follow up until shed clients become renovation clients.",
   "meta": [
@@ -36,7 +35,10 @@
     "Win the next project",
     "Shed clients become renovation clients"
    ]
-  ]
+  ],
+  "ctaHref": "investment",
+  "cta2": "See our results",
+  "cta2Href": "work"
  },
  "nav": [
   [

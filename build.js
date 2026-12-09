@@ -131,7 +131,7 @@ function page(p) {
   <div><span class="eyebrow">${h.eyebrow}</span>
   <h1>${h.lines.map((l) => `<span class="line"><span>${l}</span></span>`).join('')}</h1>
   <p class="lede">${h.lede}</p>
-  <div class="hero-cta"><a class="btn btn-primary" href="#${(p.nav && p.nav[0] && p.nav[0][0]) || 'respond'}">Read the proposal</a><a class="btn btn-ghost" href="#investment">See the investment</a></div>
+  <div class="hero-cta"><a class="btn btn-primary" href="#${p.hero.ctaHref || (p.nav && p.nav[0] && p.nav[0][0]) || 'respond'}">Read the proposal</a><a class="btn btn-ghost" href="#${p.hero.cta2Href || 'investment'}">${p.hero.cta2 || 'See the investment'}</a></div>
   <div class="hero-meta">${h.meta.map((m) => `<span>${m}</span>`).join('')}</div></div>
   <div class="hero-card"><div class="k">${h.cardTitle}</div><div class="flow">${h.flow.map(([t, d], i) => `<div class="step"><div class="num">${i + 1}</div><div><b>${t}</b><small>${d}</small></div></div>`).join('')}</div></div>
 </div><div class="scroll-cue">Scroll</div></section>
