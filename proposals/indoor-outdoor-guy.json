@@ -1,0 +1,696 @@
+{
+ "slug": "indoor-outdoor-guy",
+ "client": "The Indoor Outdoor Guy",
+ "contact": "Joseph Neely",
+ "date": "December 2026",
+ "title": "Growth proposal for The Indoor Outdoor Guy & Vancouver Sheds",
+ "hero": {
+  "eyebrow": "Growth proposal · Prepared for Joseph Neely",
+  "lines": [
+   "Sheds open",
+   "the door. We",
+   "<span class=\"hl\">keep it open.</span>"
+  ],
+  "lede": "Use sheds as the front door, fix the two websites, and follow up until shed clients become renovation clients.",
+  "meta": [
+   "<b>The Indoor Outdoor Guy</b> & Vancouver Sheds",
+   "Prepared by Kyle Kiriakidis, Founder",
+   "December 2026",
+   "Confidential"
+  ],
+  "cardTitle": "The plan in four moves",
+  "flow": [
+   [
+    "Get found",
+    "City and service pages on both sites"
+   ],
+   [
+    "Show up on Maps",
+    "Your social content, posted to Google weekly"
+   ],
+   [
+    "Keep ads learning",
+    "Always-on shed ads, not one-week bursts"
+   ],
+   [
+    "Win the next project",
+    "Shed clients become renovation clients"
+   ]
+  ]
+ },
+ "nav": [
+  [
+   "brief",
+   "The brief"
+  ],
+  [
+   "audit",
+   "Audit"
+  ],
+  [
+   "scope",
+   "Scope"
+  ],
+  [
+   "plan",
+   "Plan"
+  ],
+  [
+   "investment",
+   "Investment"
+  ],
+  [
+   "work",
+   "Our work"
+  ],
+  [
+   "respond",
+   "Next steps"
+  ]
+ ],
+ "sections": [
+  {
+   "type": "cards",
+   "id": "brief",
+   "eyebrow": "What you told us",
+   "title": "The brief, in <span class=\"hl\">your words</span>",
+   "cols": 3,
+   "items": [
+    [
+     "💡",
+     "Expertise, not content",
+     "Your team already makes good videos. What you need is the know-how to market them."
+    ],
+    [
+     "🏡",
+     "Sheds are the way in",
+     "About 10% margin on a $25,000 shed. The profit is in the garage, backyard or addition that follows."
+    ],
+    [
+     "🔎",
+     "SEO has to be covered",
+     "Two WordPress sites, about $1,000 a month for both today, and service pages that were never built."
+    ],
+    [
+     "🤝",
+     "Honest, not pushy",
+     "You look after clients’ money. Follow-up should feel like service, never a hard upsell."
+    ],
+    [
+     "💵",
+     "Every dollar counts",
+     "Show what each service costs and what it takes to get a result."
+    ],
+    [
+     "📅",
+     "A plan by January 3",
+     "A decision next week, so nothing is left hanging over your two weeks away."
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "dark": true,
+   "eyebrow": "Where things stand",
+   "title": "Strong business, <span class=\"hl\">stalled lead flow</span>",
+   "lede": "From our December 8 call.",
+   "items": [
+    {
+     "count": "1.7",
+     "prefix": "$",
+     "suffix": "M+",
+     "text": "Expected this year, down after a slow July. The goal: back to $2M, then on toward $3M."
+    },
+    {
+     "count": "200",
+     "prefix": "$",
+     "text": "Per lead on the last shed run: about $400 spent, two leads, no sale. Ads run in one-week bursts."
+    },
+    {
+     "static": "Same day",
+     "text": "Your goal for calling every lead back. Fast follow-up is already a strength to build on."
+    }
+   ],
+   "pull": "The pieces are already here: a skilled team, real content and a strong Google rating. What is missing is a system that keeps running, learns and follows up."
+  },
+  {
+   "type": "table",
+   "id": "audit",
+   "eyebrow": "The audit at a glance",
+   "title": "Strong work, <span class=\"hl\">weak front door</span>",
+   "lede": "Shephard Marketing audit, December 3, 2026.",
+   "head": [
+    "Channel",
+    "What we saw",
+    "Rating"
+   ],
+   "rows": [
+    [
+     "Google profile",
+     "4.9 stars from 42 reviews, 162 photos, posting as recently as November 20",
+     "<span class=\"pill good\">Strong</span>"
+    ],
+    [
+     "Google search",
+     "Top of the map for outdoor living. Not on page one for kitchen or bathroom renovation in Richmond",
+     "<span class=\"pill bad\">Big gap</span>"
+    ],
+    [
+     "Website",
+     "Deep project library and 42 blog posts, held back by mixed facts, empty city pages and missing metadata",
+     "<span class=\"pill mid\">Needs work</span>"
+    ],
+    [
+     "Instagram",
+     "12K followers, but recent reels average about 9 likes each",
+     "<span class=\"pill mid\">Underperforming</span>"
+    ],
+    [
+     "Facebook & YouTube",
+     "727 Facebook followers and 126 YouTube videos, both quiet since the fall",
+     "<span class=\"pill mid\">Underused</span>"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "eyebrow": "Google search",
+   "title": "You own outdoor living. <span class=\"hl\">Kitchens go to someone else.</span>",
+   "lede": "Google.ca, signed out, December 3, 2026. Results vary by person and location.",
+   "head": [
+    "Search",
+    "You on page one?",
+    "Who shows up first"
+   ],
+   "rows": [
+    [
+     "outdoor living space contractor vancouver",
+     "<span class=\"yes\">Yes, top of the map</span>",
+     "Indoor Outdoor Guy"
+    ],
+    [
+     "backyard pergola builder richmond bc",
+     "<span class=\"yes\">Yes, in the map</span>",
+     "Deck Builders Richmond, Blue Sky Patio"
+    ],
+    [
+     "kitchen renovation richmond bc",
+     "<span class=\"no\">No</span>",
+     "Reno Stars (5.0, 93 reviews)"
+    ],
+    [
+     "bathroom renovation richmond bc",
+     "<span class=\"no\">No</span>",
+     "Reno Stars, Five Star Bath Solutions"
+    ],
+    [
+     "kitchen renovation vancouver",
+     "<span class=\"no\">No</span>",
+     "Kitchen Makeovers (524 reviews), Heilman (307)"
+    ],
+    [
+     "home addition contractor richmond bc",
+     "<span class=\"no\">No</span>",
+     "Anilson Construction, JC Custom Home Improvement"
+    ]
+   ]
+  },
+  {
+   "type": "split",
+   "eyebrow": "Websites and search",
+   "title": "Two sites that are <span class=\"hl\">working against you</span>",
+   "lede": "indooroutdoorguide.ca and the Vancouver shed site, both on WordPress with SiteOrigin.",
+   "left": {
+    "title": "What we found",
+    "x": true,
+    "items": [
+     "City links like White Rock go back to the homepage. The service area pages were never built.",
+     "No meta descriptions on key pages",
+     "Three founding stories: 17 years, close to 21, and established 2003",
+     "The BBB badge does not link to your BBB listing",
+     "Not set up as a business on ChatGPT",
+     "No Meta pixel on the shed site"
+    ]
+   },
+   "right": {
+    "title": "What we would fix",
+    "items": [
+     "Real city and service pages on both sites",
+     "Titles, descriptions and one set of facts everywhere",
+     "Google, BBB, Yelp and other listings linked and matching",
+     "FAQs and pages that AI search pulls answers from",
+     "Finish the staging site work your son started",
+     "Pixel and lead tracking on both sites"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "eyebrow": "Google Business Profile",
+   "title": "Your strongest asset, <span class=\"hl\">with room to grow</span>",
+   "lede": "Google Maps and BBB listings, December 3, 2026.",
+   "items": [
+    {
+     "count": "4.9",
+     "text": "Star rating on Google"
+    },
+    {
+     "count": "42",
+     "text": "Reviews across 23 years. Kitchen map leaders have 93 to 524."
+    },
+    {
+     "count": "162",
+     "text": "Photos, with posts as recent as November 20"
+    }
+   ],
+   "listTitle": "What holds it back",
+   "list": [
+    "Review count, not rating, is what separates you from the kitchen map leaders",
+    "BBB lists 9251 No. 6 Rd. Google and the site show 12815 Clarke Pl. Mismatches weaken map rankings",
+    "The main category is Kitchen remodeler. Bathroom and outdoor living categories need adding",
+    "Your Instagram and Facebook content rarely makes it onto the profile"
+   ]
+  },
+  {
+   "type": "table",
+   "id": "scope",
+   "eyebrow": "Scope of work · Search results",
+   "title": "What we do on <span class=\"hl\">both websites</span> each month",
+   "lede": "Covers indooroutdoorguide.ca and the Vancouver shed site.",
+   "head": [
+    "Work",
+    "What we do",
+    "How often"
+   ],
+   "rows": [
+    [
+     "City and service pages",
+     "Real pages for Richmond, White Rock, Delta, Surrey and Vancouver, for kitchens, baths, outdoor living and sheds",
+     "4 pages per month"
+    ],
+    [
+     "Page fixes",
+     "Titles, meta descriptions, headings, links and one set of facts on every page",
+     "All key pages by day 60"
+    ],
+    [
+     "New writing",
+     "A kitchen cost guide, FAQs from the staging site, and posts on real projects",
+     "1 per month"
+    ],
+    [
+     "AI answers",
+     "ChatGPT business listing, and pages that answer cost and process questions directly",
+     "Test run monthly"
+    ],
+    [
+     "Listings",
+     "BBB, Yelp and local directories with one name, address and phone number",
+     "Done in the first 90 days"
+    ],
+    [
+     "Tracking and report",
+     "Calls and forms tracked to source. One page each month, then a 30-minute call",
+     "Monthly"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "eyebrow": "Scope of work · Google Business Profile",
+   "title": "Your content, <span class=\"hl\">working on Google Maps</span>",
+   "lede": "For the Indoor Outdoor Guy profile, and Vancouver Sheds if it has its own.",
+   "head": [
+    "Work",
+    "What we do",
+    "How often"
+   ],
+   "rows": [
+    [
+     "Posts from your social<span class=\"badge\">New</span>",
+     "We take your team’s Instagram and Facebook content and post it to Google Business with local keywords and a link",
+     "Weekly, 4+ posts per month",
+     "feature"
+    ],
+    [
+     "Photos and video",
+     "New project photos and clips added, named and tagged by service and city",
+     "Monthly"
+    ],
+    [
+     "Profile setup",
+     "Bathroom and outdoor living categories, services, service areas and one address everywhere",
+     "First 30 days, checked monthly"
+    ],
+    [
+     "Review gathering",
+     "Consulting on your team’s review process: when to ask, who asks, and a simple link and text script for every handover",
+     "Set up in the first 30 days, checked monthly"
+    ],
+    [
+     "Questions",
+     "Common questions added and answered on the profile",
+     "Monthly"
+    ]
+   ],
+   "pull": "Your team keeps creating. We make sure every reel and post also shows up where people search for a renovator."
+  },
+  {
+   "type": "table",
+   "dark": true,
+   "eyebrow": "Meta ads for sheds",
+   "title": "Ads that keep learning, <span class=\"hl\">not one-week bursts</span>",
+   "head": [
+    "Area",
+    "Today",
+    "With the plan"
+   ],
+   "rows": [
+    [
+     "Schedule",
+     "One-week runs, on and off",
+     "Always on, about $33 a day"
+    ],
+    [
+     "Learning",
+     "Resets with every new run",
+     "Meta finishes its learning phase and finds your buyers"
+    ],
+    [
+     "Audience",
+     "Boosts and one saved audience",
+     "Lookalikes built from your best leads and site visitors"
+    ],
+    [
+     "Creative",
+     "The lightning reel with AI effects",
+     "Side-by-side test: your serious version against new angles"
+    ],
+    [
+     "Tracking",
+     "No pixel on the shed site",
+     "Pixel and CRM, every lead tracked to a sale"
+    ]
+   ],
+   "note": "New angles to test: a walkthrough of a finished shed, the build process, and you and Margaret talking through what it cost, how long it took and what the client uses it for."
+  },
+  {
+   "type": "path",
+   "dark": true,
+   "eyebrow": "The shed path",
+   "title": "From a shed lead to <span class=\"hl\">the next project</span>",
+   "lede": "Sheds at 10% pay for the ads. The project that follows pays for the business.",
+   "items": [
+    [
+     "Shed ad",
+     "Meta video ads to homeowners in your service area, always on."
+    ],
+    [
+     "Fast reply",
+     "A call within 5 to 10 minutes. After hours, the AI receptionist books and you call that day."
+    ],
+    [
+     "Shed built",
+     "A $25,000 project, done right the first time."
+    ],
+    [
+     "Stay in view",
+     "Retargeting ads show your kitchens, additions and outdoor spaces to people who have seen your shed ads."
+    ],
+    [
+     "The next project",
+     "A garage, backyard, addition or kitchen, when they are ready."
+    ]
+   ]
+  },
+  {
+   "type": "timeline",
+   "id": "plan",
+   "eyebrow": "The first 30 to 60 days",
+   "title": "Fix the front door, <span class=\"hl\">then build on it</span>",
+   "start": "Starting January 3, 2027",
+   "phases": [
+    {
+     "tag": "Days 1 to 30",
+     "title": "Clean up and connect",
+     "items": [
+      "Kickoff call, access and a fresh audit of both sites",
+      "One founding year, one address, one email everywhere",
+      "Titles and meta descriptions on key pages, BBB linked",
+      "Google Business categories, services and areas fixed",
+      "Weekly social-to-Google posts start",
+      "Review link at every handover",
+      "Meta pixel and lead tracking on both sites"
+     ]
+    },
+    {
+     "tag": "Days 31 to 60",
+     "title": "Build what ranks",
+     "items": [
+      "First city and service pages live: Richmond and White Rock kitchens first",
+      "Kitchen cost guide and FAQs published",
+      "ChatGPT business listing and first AI search test",
+      "Directory listings corrected",
+      "Shed ads running always on with a side-by-side test",
+      "First monthly report and review call"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "eyebrow": "The 90-day consulting program",
+   "title": "We guide, <span class=\"hl\">your team does the work</span>",
+   "items": [
+    [
+     "Intake",
+     "We draw a line in the sand: where leads, ads, sites and follow-up stand today."
+    ],
+    [
+     "Three main goals",
+     "We focus on three: an always-on shed campaign, tracking every lead to a sale, and same-day follow-up. We stay on them until they move."
+    ],
+    [
+     "Short Zoom calls",
+     "30 minutes weekly to start, then every other week. Join from the job site on your phone."
+    ],
+    [
+     "Work in between",
+     "Kyle builds and reviews in the background. Your daughter runs the campaigns with our playbook."
+    ]
+   ],
+   "pull": "$350 an hour, 3 hours a month, 90-day term. Outside the three goals, bring us anything else and we will discuss it and advise. Once the ads bring leads that close and pay for themselves, our team takes them over."
+  },
+  {
+   "type": "plans",
+   "id": "investment",
+   "eyebrow": "Your options",
+   "title": "Four ways to <span class=\"hl\">work together</span>",
+   "lede": "Pick one, or combine them. Ad spend is paid directly to Meta. Each service has a 90-day minimum. CAD, plus tax.",
+   "items": [
+    {
+     "key": "A",
+     "label": "Option A",
+     "price": "$1,050",
+     "per": "/month",
+     "title": "Consulting only",
+     "items": [
+      "3 hours a month with Kyle, 90 days",
+      "Three main goals: shed campaign, tracking, follow-up",
+      "Your team runs the shed ads with our playbook"
+     ]
+    },
+    {
+     "key": "B",
+     "label": "Option B · Recommended",
+     "rec": true,
+     "price": "$3,550",
+     "per": "/month",
+     "title": "Consulting + SEO for both sites",
+     "items": [
+      "90 days alongside your team on Meta ads, until leads close and pay for themselves",
+      "Then our team takes Meta over",
+      "Our team takes over SEO on both WordPress sites",
+      "City pages, listings, AI search and weekly Google Business posts"
+     ]
+    },
+    {
+     "key": "C",
+     "label": "Option C",
+     "price": "$2,500",
+     "per": "/month + ad spend",
+     "title": "Meta ads, done for you",
+     "items": [
+      "Our team runs your Meta lead generation",
+      "CRM integration, scripting, content editing and ads",
+      "Recommended ad spend: $2,000 a month to start, paid directly to Meta"
+     ]
+    },
+    {
+     "key": "D",
+     "label": "Option D",
+     "price": "$2,500",
+     "per": "/month",
+     "title": "SEO for both websites",
+     "items": [
+      "indooroutdoorguide.ca and the Vancouver shed site",
+      "City and service pages, page fixes, listings and AI search",
+      "Weekly social-to-Google Business posts and a monthly report"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "eyebrow": "Investment",
+   "title": "What each <span class=\"hl\">service costs</span>",
+   "lede": "All prices in CAD, plus applicable taxes.",
+   "head": [
+    "Service",
+    "Investment",
+    "Terms"
+   ],
+   "rows": [
+    [
+     "Consulting with Kyle",
+     "$350/hr, 3 hrs = $1,050/mo",
+     "90-day minimum"
+    ],
+    [
+     "SEO and Google Business, both sites (Option D)",
+     "$2,500/mo, normally $3,000",
+     "90-day minimum"
+    ],
+    [
+     "Meta lead generation, done for you (Option C)",
+     "$2,500/mo + ad spend",
+     "90-day minimum. Recommended ad spend $2,000/mo to start"
+    ],
+    [
+     "Meta ad spend while we consult",
+     "About $1,000/mo ($33 a day)",
+     "Paid directly to Meta"
+    ],
+    [
+     "Option B, recommended",
+     "$3,550/mo + ad spend",
+     "About $4,550/mo all in",
+     "feature"
+    ]
+   ],
+   "note": "Today you pay about $1,000 a month for SEO on both sites. Option B replaces that, so the change is about $2,550 a month before ad spend."
+  },
+  {
+   "type": "formula",
+   "dark": true,
+   "eyebrow": "Payback",
+   "title": "The Guaranteed <span class=\"hl\">Profitability Formula</span>",
+   "lede": "We work back from what a shed client is worth to you over time. That sets the key performance indicators (KPIs) for your ad spend and for profitable revenue, before we spend a dollar.",
+   "steps": [
+    {
+     "k": "Profit per shed",
+     "count": "1250",
+     "prefix": "$",
+     "text": "5% on a $25,000 shed"
+    },
+    {
+     "k": "Follow-on profit",
+     "count": "4000",
+     "prefix": "$",
+     "text": "Per shed client, on average: 1 in 5 goes on to a $200,000 garage at 10%"
+    },
+    {
+     "k": "Client lifetime profit",
+     "count": "5250",
+     "prefix": "$",
+     "text": "Shed plus the projects that follow"
+    },
+    {
+     "k": "Most we pay per client",
+     "count": "1050",
+     "prefix": "$",
+     "text": "At a 5 to 1 return: every $1 in ads brings $5 back"
+    }
+   ],
+   "kpiTitle": "Your KPIs",
+   "kpiHead": [
+    "KPI",
+    "Target",
+    "Why it matters"
+   ],
+   "kpis": [
+    [
+     "Cost per shed client",
+     "$1,050 or less",
+     "Keeps every sale at a 5 to 1 return on ad spend"
+    ],
+    [
+     "Cost per lead",
+     "$105 or less",
+     "If about 1 in 10 shed leads buys. We measure your real rate in the first 30 days and reset this"
+    ],
+    [
+     "Shed to follow-on rate",
+     "1 in 5",
+     "Retargeting and follow-up keep shed clients coming back for the bigger project"
+    ],
+    [
+     "Speed to lead",
+     "5 to 10 minutes",
+     "Fast replies lift the close rate, which lowers the cost per client"
+    ]
+   ],
+   "pull": "One shed client who comes back for a $200,000 garage brings about $21,250 in profit. That covers 90 days of Option B, about $13,650 with ad spend, with room to spare.",
+   "note": "The 5% shed margin is from our call. The 1 in 5 follow-on rate, 10% renovation margin and 1 in 10 lead-to-sale rate are starting assumptions: your real numbers replace them in the first 30 days."
+  },
+  {
+   "type": "work",
+   "id": "work",
+   "eyebrow": "Relevant work",
+   "title": "Builders and contractors <span class=\"hl\">we work with</span>",
+   "lede": "Hear it straight from the owners. Full case studies at shephard.ai, and references are available on request.",
+   "relevant": [
+    "leading-edge",
+    "atlas"
+   ],
+   "more": [
+    "mag-solar",
+    "beach-grove",
+    "dazzle",
+    "rentatee"
+   ],
+   "videos": [
+    "square-one",
+    "mag-roofing",
+    "arc-oak"
+   ]
+  },
+  {
+   "type": "respond",
+   "id": "respond",
+   "eyebrow": "Next steps",
+   "title": "Where would you <span class=\"hl\">like to go from here?</span>",
+   "lede": "Pick one. It goes straight to Kyle, and there is no wrong answer.",
+   "options": [
+    "A",
+    "B",
+    "C"
+   ],
+   "yesNext": "Kyle will send the agreement and an access checklist (Meta Business Suite, both WordPress sites, Google) within one business day, so we can start January 3.",
+   "steps": [
+    [
+     "Pick an option",
+     "Choose A, B, C or D next week, before your vacation."
+    ],
+    [
+     "Share access",
+     "Meta Business Suite, both WordPress sites, Google and your client list."
+    ],
+    [
+     "Start January 3",
+     "Intake call with you and your daughter, then the shed campaign goes live."
+    ]
+   ]
+  }
+ ]
+}

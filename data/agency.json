@@ -1,0 +1,127 @@
+{
+  "name": "Shephard Marketing",
+  "site": "https://www.shephard.ai",
+  "logo": "https://shephard.ai/_next/image/?url=%2Fimg%2Flogo-two-tone.png&w=640&q=75",
+  "owner": "Kyle Kiriakidis",
+  "ownerTitle": "Founder",
+  "email": "kk@shephard.ai",
+  "bookingUrl": "https://www.shephard.ai/#contact",
+  "tagline": "Growth is a system, not a tactic.",
+  "logos": [
+    [
+      "Square One Construction",
+      "https://shephard.ai/logos/covers/square-one.svg"
+    ],
+    [
+      "MAG Roofing",
+      "https://shephard.ai/_next/image/?url=%2Flogos%2Fcovers%2Fmag-roofing.png&w=640&q=75"
+    ],
+    [
+      "Beach Grove Golf Club",
+      "https://shephard.ai/_next/image/?url=%2Flogos%2Fcovers%2Fbeach-grove.png&w=640&q=75"
+    ],
+    [
+      "Titanium HVAC",
+      "https://shephard.ai/_next/image/?url=%2Flogos%2Fcovers%2Ftitanium.png&w=640&q=75"
+    ],
+    [
+      "Leading Edge Homes",
+      "https://shephard.ai/_next/image/?url=%2Flogos%2Fcovers%2Fleading-edge.png&w=640&q=75"
+    ],
+    [
+      "MAG Solar",
+      "https://shephard.ai/_next/image/?url=%2Flogos%2Fcovers%2Fmag-solar.png&w=640&q=75"
+    ],
+    [
+      "Dazzle Carpet Cleaning",
+      "https://shephard.ai/_next/image/?url=%2Flogos%2Fcovers%2Fdazzle.png&w=640&q=75"
+    ],
+    [
+      "Rentatee",
+      "https://shephard.ai/logos/covers/rentatee.svg"
+    ],
+    [
+      "Atlas Pavers",
+      "https://shephard.ai/logos/covers/atlas.svg"
+    ]
+  ],
+  "cases": {
+    "square-one": {
+      "industry": "Construction",
+      "name": "SquareOne Construction",
+      "big": "$500K+",
+      "text": "Fraser Valley renovation and new-build company. One Facebook campaign brought 115 qualified leads at $85 each and over $500K in closed revenue.",
+      "video": {
+        "person": "Jordan",
+        "role": "SquareOne Construction",
+        "src": "/assets/video/jordan-squareone.mp4",
+        "poster": "/assets/video/jordan-squareone.jpg"
+      }
+    },
+    "leading-edge": {
+      "industry": "Home builder",
+      "name": "Leading Edge Homes",
+      "big": "$2M → $8M+",
+      "text": "A builder and renovator that ran on referrals. About 30 custom and renovation leads a month at roughly $25 each, plus ~100 mini-home leads. Revenue grew from $2M to over $8M."
+    },
+    "atlas": {
+      "industry": "Local SEO",
+      "name": "Atlas Pavers",
+      "big": "#1 on Maps",
+      "text": "Surrey paving and landscaping. Service area pages and local SEO took “paver contractor White Rock” to #1 in Google Maps."
+    },
+    "mag-roofing": {
+      "industry": "Roofing",
+      "name": "MAG Roofing",
+      "big": "238 leads",
+      "text": "BC roofing contractor. 238 leads at about $56 each and over $100K in owner-reported revenue in the first 90 days.",
+      "video": {
+        "person": "Sidrit Vukaj",
+        "role": "Owner, MAG Roofing",
+        "src": "/assets/video/sidrit-mag-roofing.mp4",
+        "poster": "/assets/video/sidrit-mag-roofing.jpg"
+      }
+    },
+    "mag-solar": {
+      "industry": "Solar",
+      "name": "MAG Solar",
+      "big": "649 leads",
+      "text": "649 Meta leads in two months at a blended ~$24 per lead, including 260 commercial leads."
+    },
+    "beach-grove": {
+      "industry": "Golf club",
+      "name": "Beach Grove Golf Club",
+      "big": "77 members",
+      "text": "77 new memberships confirmed by the club from 1,046 enquiries, at about $126 in ad spend per membership."
+    },
+    "dazzle": {
+      "industry": "Home services",
+      "name": "Dazzle Carpet Cleaning",
+      "big": "$24,721",
+      "text": "Service revenue from six emails sent over 14 days."
+    },
+    "rentatee": {
+      "industry": "SaaS",
+      "name": "Rentatee",
+      "big": "$25K MRR",
+      "text": "$25K in monthly recurring contract value in 60 days: 192 qualified leads at $22.56 each."
+    },
+    "arc-oak": {
+      "industry": "Millwork",
+      "name": "Arc & Oak Millwork",
+      "big": "$800K",
+      "text": "A client for two years. Our social media services and consulting have generated $800K in revenue.",
+      "video": {
+        "person": "Scott Inman",
+        "role": "Arc & Oak Millwork",
+        "src": "/assets/video/scott-arc-oak.mp4",
+        "poster": "/assets/video/scott-arc-oak.jpg"
+      }
+    }
+  },
+  "review": {
+    "text": "After 90 days of working together, we’ve invested $6,000 into ad spend and generated over $100,000 in revenue. Rather than disconnected tactics, Kyle and his team built an integrated growth system that connected our content, lead generation, and conversion into one cohesive engine.",
+    "name": "Sidrit Vukaj",
+    "role": "Owner, MAG Roofing · 5-star Google review"
+  }
+}
