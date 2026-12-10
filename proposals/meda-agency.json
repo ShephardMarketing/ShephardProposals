@@ -145,11 +145,11 @@
      "Inquiry form and job alerts"
     ],
     [
-     "Book a call online",
-     "No",
-     "No",
-     "No",
-     "No"
+     "After the form",
+     "No booking step and no next step stated",
+     "Quote form: name, company, email, phone, role, salary. No booking step and no next step stated",
+     "Employer form, then “a specialized consultant will contact you”. No booking step",
+     "Contact form, then “the right person will get back to you”. No booking step"
     ],
     [
      "Content",
@@ -159,11 +159,11 @@
      "News and resources"
     ],
     [
-     "Proof on the site",
-     "None shown",
-     "4.8 on Google with 200+ reviews (per their site), BBB A+, Forbes award, client quotes",
-     "Reviews on GreatRecruiters, Best Managed Companies award",
-     "6 Vancouver client testimonials"
+     "Reviews and proof",
+     "None shown on medaagency.com",
+     "“4.8 on Google, 200+ reviews”, BBB A+, Forbes award, 2 client quotes. Source: goldbeck.com’s own claims",
+     "Reviews hosted on GreatRecruiters (linked from aplin.com) and a Best Managed Companies award",
+     "6 client testimonials on its Vancouver page"
     ],
     [
      "Meta ads running",
@@ -187,7 +187,7 @@
      "None"
     ]
    ],
-   "note": "Sources: each firm’s website and the Meta Ad Library (Canada, active ads). “None found” means a keyword search of the Ad Library turned up nothing."
+   "note": "Sources, checked December 10, 2026: each firm’s own website (homepage, Vancouver page and contact or quote form) and the Meta Ad Library (Canada, active ads). Review figures are what each firm claims on its own site; we did not verify them on Google. We read each form but did not submit it, so a booking step that only appears after submitting would not show here. “None found” means a keyword search of the Ad Library turned up nothing."
   },
   {
    "type": "cards",
