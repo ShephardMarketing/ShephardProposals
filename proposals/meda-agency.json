@@ -50,6 +50,10 @@
    "Vision"
   ],
   [
+   "research",
+   "Research"
+  ],
+  [
    "offerings",
    "Offerings"
   ],
@@ -100,6 +104,168 @@
      "We pick one ICP together and build the page, the ads and the follow-up around it, then expand."
     ]
    ]
+  },
+  {
+   "type": "table",
+   "id": "research",
+   "eyebrow": "Competitor snapshot",
+   "title": "What other Vancouver recruiters <span class=\"hl\">are doing</span>",
+   "lede": "Three firms competing for the same Vancouver employers, compared on their websites, Meta ads and social channels. Checked December 10, 2026.",
+   "head": [
+    "",
+    "MEDA",
+    "Goldbeck Recruiting",
+    "Aplin",
+    "Summit Search Group"
+   ],
+   "rows": [
+    [
+     "Website message",
+     "“Beyond placement, we find alignment.”",
+     "“The recruiting firm built by operators”, with a 6-month guarantee",
+     "National firm: 9 industries, Vancouver office page",
+     "9 offices across Canada, 19 practice areas"
+    ],
+    [
+     "How employers get in touch",
+     "Contact form: name, email, short intro",
+     "“Get a Quote” and “Start Your Search” buttons, plus a newsletter",
+     "Free salary guides and checklists in exchange for contact details, plus job alerts",
+     "Inquiry form and job alerts"
+    ],
+    [
+     "Book a call online",
+     "No",
+     "No",
+     "No",
+     "No"
+    ],
+    [
+     "Content",
+     "None",
+     "Insights hub: labour reports, white papers",
+     "Blog, industry news, resource centre",
+     "News and resources"
+    ],
+    [
+     "Proof on the site",
+     "None shown. About 49 Google reviews",
+     "4.8 on Google with 200+ reviews (per their site), BBB A+, Forbes award, client quotes",
+     "Reviews on GreatRecruiters, Best Managed Companies award",
+     "6 Vancouver client testimonials"
+    ],
+    [
+     "Meta ads running",
+     "None found",
+     "<b>29 active ads</b>: “Get The Right Hire In Place”",
+     "None found",
+     "None found"
+    ],
+    [
+     "Social channels linked",
+     "Instagram, LinkedIn",
+     "None linked from the site (has Facebook, X, LinkedIn)",
+     "LinkedIn, Instagram, Facebook, X, YouTube",
+     "LinkedIn, X, Facebook"
+    ],
+    [
+     "Video on the site",
+     "None",
+     "None",
+     "None",
+     "None"
+    ]
+   ],
+   "note": "Sources: each firm’s website and the Meta Ad Library (Canada, active ads). “None found” means a keyword search of the Ad Library turned up nothing."
+  },
+  {
+   "type": "cards",
+   "dark": true,
+   "eyebrow": "What this means for MEDA",
+   "title": "The gaps are <span class=\"hl\">wide open</span>",
+   "cols": 3,
+   "items": [
+    [
+     "📣",
+     "Only one firm is advertising",
+     "Goldbeck is the only one of the three running Meta ads, and every ad carries the same general message: “Get The Right Hire In Place”. Nobody is speaking directly to real estate, tech, healthcare or wellness employers."
+    ],
+    [
+     "🎥",
+     "Nobody uses video",
+     "None of the four sites has video. Six videos a month puts Megan and the team in front of employers before the first call."
+    ],
+    [
+     "📅",
+     "Nobody lets you book a call",
+     "Every competitor makes employers fill in a form and wait. A page that books the call straight away is a real edge."
+    ]
+   ],
+   "pull": "Your Google reviews are already strong. Right now employers can’t see them on your website."
+  },
+  {
+   "type": "table",
+   "eyebrow": "SEO snapshot",
+   "title": "medaagency.com, <span class=\"hl\">at a glance</span>",
+   "lede": "A quick check of the homepage on December 10, 2026. It doesn’t include keyword rankings.",
+   "head": [
+    "Check",
+    "What we found",
+    "Rating"
+   ],
+   "rows": [
+    [
+     "Page title",
+     "“Meda Agency | Your connectors to top talent”. No service or city words people search for, like “recruitment agency Vancouver”",
+     "<span class=\"pill mid\">Needs work</span>"
+    ],
+    [
+     "Meta description",
+     "Mentions only “technology staffing”. Real estate, healthcare, wellness and Vancouver are missing",
+     "<span class=\"pill mid\">Needs work</span>"
+    ],
+    [
+     "Headings",
+     "Two H1 headings (“MEDA” and the tagline) and no H2s. Section titles are styled text, so Google doesn’t read them as headings",
+     "<span class=\"pill bad\">Big gap</span>"
+    ],
+    [
+     "Pages",
+     "One page plus Opportunities. No pages for services, industries or cities, so there is little for Google to rank",
+     "<span class=\"pill bad\">Big gap</span>"
+    ],
+    [
+     "Content",
+     "About 420 words and no blog or insights",
+     "<span class=\"pill bad\">Big gap</span>"
+    ],
+    [
+     "Images",
+     "10 images, and none of them have alt text",
+     "<span class=\"pill bad\">Big gap</span>"
+    ],
+    [
+     "Local signals",
+     "No address, city or phone number on the site. BBB lists 216-525 Seymour St and other listings show 201-525 Seymour St. Mismatches weaken local rankings",
+     "<span class=\"pill bad\">Big gap</span>"
+    ],
+    [
+     "Structured data",
+     "None. Google has no business details, reviews or team info to show in results",
+     "<span class=\"pill mid\">Needs work</span>"
+    ],
+    [
+     "Social links",
+     "The LinkedIn link goes to the Philippines version of LinkedIn (ph.linkedin.com)",
+     "<span class=\"pill mid\">Needs work</span>"
+    ],
+    [
+     "Reviews",
+     "About 49 Google reviews, rated 4.9 on review site TrustAnalytica",
+     "<span class=\"pill good\">Strong</span>"
+    ]
+   ],
+   "pull": "Most of these are quick fixes. The new landing page will get all of them right from day one, and we can quote a fix for the main site separately."
   },
   {
    "type": "compare",
