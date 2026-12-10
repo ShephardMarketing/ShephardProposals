@@ -5,6 +5,11 @@
       "source": "/",
       "destination": "https://www.shephard.ai",
       "permanent": false
+    },
+    {
+      "source": "/meda-agency/:path*",
+      "destination": "/meda/",
+      "permanent": false
     }
   ],
   "headers": [
