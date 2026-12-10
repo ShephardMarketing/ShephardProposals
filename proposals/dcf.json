@@ -7,33 +7,33 @@
  "hero": {
   "eyebrow": "Prepared for Nathaniel Pulsifer",
   "lines": [
-   "Two websites,",
-   "<span class=\"hl\">one clear story.</span>"
+   "A private club",
+   "<span class=\"hl\">and a public course.</span>"
   ],
-  "lede": "A rebuild of dcfexchange.com for advisors and secondaryannuities.com for investors, built to earn trust on the first visit, with 90 days of SEO on both sites included.",
+  "lede": "Two fast new websites with one clear line between them. DCF Exchange is the institutional face for advisors and institutions. Secondary Annuities is your retail channel, with your voice in it. 90 days of SEO on both sites included.",
   "meta": [
    "<b>DCF Exchange</b> & Secondary Annuities",
-   "Prepared by Kyle Kiriakidis, Founder",
+   "Prepared by Kyle Kiriakidis & Mehar Kataria",
    "December 2026",
    "Confidential"
   ],
-  "cardTitle": "The project in four moves",
+  "cardTitle": "From here to launch",
   "flow": [
    [
-    "Sort the audiences",
-    "Advisors on DCF Exchange, investors on Secondary Annuities"
+    "Onboarding",
+    "One form per site, about 2 to 3 hours each"
    ],
    [
-    "Build both sites",
-    "Shared design system, each with its own voice"
+    "Two homepage directions",
+    "Flourish and super flourish, for each site, within 14 days"
    ],
    [
-    "Clean up the claims",
-    "Every number sourced, every risk stated plainly"
+    "Build the rest",
+    "About five pages per site, connected to the new portal"
    ],
    [
-    "Get found",
-    "90 days of SEO on both sites, included"
+    "Launch",
+    "Target: end of January 2027"
    ]
   ],
   "ctaHref": "read",
@@ -46,8 +46,12 @@
    "How we read this"
   ],
   [
-   "found",
-   "What we found"
+   "sites",
+   "Two sites"
+  ],
+  [
+   "design",
+   "Design"
   ],
   [
    "build",
@@ -66,10 +70,6 @@
    "Investment"
   ],
   [
-   "work",
-   "Our work"
-  ],
-  [
    "respond",
    "Next steps"
   ]
@@ -79,50 +79,114 @@
    "type": "prose",
    "id": "read",
    "eyebrow": "How we read this",
-   "title": "Two sites, <span class=\"hl\">two different readers</span>",
+   "title": "Same asset, <span class=\"hl\">two different front doors</span>",
    "paras": [
-    "DCF Exchange and Secondary Annuities sell the same asset to two very different people. An advisor wants inventory, commissions, training and proof the structure holds up. A retiree comparing CDs wants to know, in plain words, what they are buying, what it pays and what could go wrong.",
-    "Today both sites try to speak to everyone at once. This proposal gives each site one job: dcfexchange.com becomes the home for advisors, institutions and sellers, and secondaryannuities.com becomes the clearest place on the web for an individual investor to understand a secondary market annuity and book a call.",
-    "Because these are financial products, nothing goes live with a claim we can’t point to a source for. Every rate, review and “safest” type of statement gets checked, and the risks sit on the page next to the benefits."
+    "The current sites were built by you around 2016 and have barely changed since. Meanwhile the business has split into two camps: a retail channel you want to front without running day to day, and an institutional channel Peter is helping you move upstream into. The sites need to stop blurring the two.",
+    "So each site gets one job. DCF Exchange is the private country club: reserved, sophisticated, and closed at the door. Advisors and institutions can read about the asset, but they apply for access before they see inventory. Secondary Annuities is the public golf course: anyone can walk on, it carries your personality and Montana, and it does the heavy lifting on search.",
+    "Behind both: two websites, one CRM, the backend Nexxt Ideas is building, and a loop where what works on the retail side teaches advisors how to sell. Clean, fast and nothing else."
    ]
   },
   {
    "type": "split",
-   "id": "found",
+   "id": "sites",
+   "eyebrow": "Two sites, two jobs",
+   "title": "The club <span class=\"hl\">and the course</span>",
+   "left": {
+    "title": "DCF Exchange · the private club",
+    "items": [
+     "For advisors, institutions and capital partners",
+     "Says what DCF Exchange is in plain words, in one scroll",
+     "Inventory sits behind “apply for access”. A small commitment that filters out the tire-kickers and verifies every email",
+     "A page for advisors on how the two brands feed each other: what we learn selling retail becomes their playbook",
+     "Light SEO. You are hunting whales with a harpoon, not a net"
+    ]
+   },
+   "right": {
+    "title": "Secondary Annuities · the public course",
+    "items": [
+     "For individual investors buying at your suggested retail pricing",
+     "Your voice, your story and Montana, so it feels like dealing with a real person",
+     "Straight answers: what you get, what it pays, no surrender schedules or renewal rates to decode",
+     "Built around your FAQ, the most accurate copy you have, finally displayed properly",
+     "Heavy SEO, plus the useful content from dcfannuities.com and a 301 from wholesaleincome.com"
+    ]
+   }
+  },
+  {
+   "type": "split",
    "eyebrow": "What we found",
-   "title": "Strong offer, <span class=\"hl\">sites that undersell it</span>",
+   "title": "Good content, <span class=\"hl\">held back by the sites</span>",
    "lede": "From a review of dcfexchange.com and secondaryannuities.com, December 10, 2026.",
    "left": {
     "title": "dcfexchange.com",
     "x": true,
     "items": [
      "Advisors, investors, sellers and institutions all share one homepage flow",
+     "Inventory is one click from the homepage, open to anyone",
      "Terms like DCF, SMA and COLA are used before they are explained",
-     "Broken pieces: links ending in “%20”, “Menu Menu”, “Previous Previous Previous”, “yield yield”",
+     "Broken pieces: links ending in “%20”, “Menu Menu”, “Previous Previous Previous”",
      "“Our Office” heading with no address under it",
-     "Testimonials without a clear source, and the same name listed twice in two cities",
-     "Big claims like “highest-caliber” and “best-in-class” with nothing beside them to back them up"
+     "Pages take around 10 seconds to load"
     ]
    },
    "right": {
     "title": "secondaryannuities.com",
     "x": true,
     "items": [
-     "“Don’t Pay Retail!” headline, but no sample yield or case on the homepage",
+     "“Don’t Pay Retail!” headline, but no sample case on the homepage",
      "Template text left in place, such as “Footer 1 Title”, and typos like “Qualfied”",
-     "“Unsurpassed Safety” and “Zero Volatility” sit next to a no-surrender, limited-liquidity product",
-     "Carrier logos with no names, and a vague “AA credit carriers” line",
+     "The FAQ is strong, but hard to read and hard to find",
      "Contact and survey forms live on another domain",
-     "Most of the explaining is left to videos instead of the page"
+     "Most of the explaining is left to videos instead of the page",
+     "Old content spread across dcfannuities.com and wholesaleincome.com"
     ]
    }
+  },
+  {
+   "type": "cards",
+   "id": "design",
+   "eyebrow": "Design direction",
+   "title": "Prestige lines, <span class=\"hl\">open country</span>",
+   "cols": 3,
+   "items": [
+    [
+     "🎬",
+     "Taylor Sheridan’s eye",
+     "Cues from the Yellowstone, Landman, Lioness and The Madison title sequences: big nature, crisp lines and quiet polish. Montana without the cliché"
+    ],
+    [
+     "🔵",
+     "Still blue",
+     "Blue stays, because finance runs on trust. We’ll show your current blue next to a couple of alternates, including a blue-green like the one we used for Riva"
+    ],
+    [
+     "✨",
+     "Flourish and super flourish",
+     "Two homepage directions for each site, one restrained and one bolder, so you can pick a lane before we build the rest"
+    ],
+    [
+     "🏔️",
+     "Made with love in Montana",
+     "A small line in the footer of both sites. Secondary Annuities leans into it more, DCF Exchange keeps it quiet"
+    ],
+    [
+     "📘",
+     "Room for Peter’s eye",
+     "Peter is putting together his own brand perspective. We’ll fold the best of it into the final direction"
+    ],
+    [
+     "🖼️",
+     "Real photos later",
+     "Mockups use placeholder imagery to show layout. Final photos are agreed with you before launch"
+    ]
+   ]
   },
   {
    "type": "table",
    "id": "build",
    "eyebrow": "The build · DCF Exchange",
-   "title": "dcfexchange.com, <span class=\"hl\">for advisors</span>",
-   "lede": "Core pages. Your existing articles and news move across with their URLs kept or redirected.",
+   "title": "dcfexchange.com, <span class=\"hl\">the private club</span>",
+   "lede": "About five pages. Final sitemap comes from your onboarding form.",
    "head": [
     "Page",
     "What it does",
@@ -131,37 +195,27 @@
    "rows": [
     [
      "Home",
-     "What DCF Income Payments are, who they are for, proof points, and one clear path for each audience",
-     "Everyone"
-    ],
-    [
-     "DCF Income Payments",
-     "What they are, pros and cons, rates, life-contingent payments and FAQ",
-     "Advisors, investors"
+     "What DCF Exchange is in one scroll, why it’s different, and the invitation to apply",
+     "Advisors, institutions"
     ],
     [
      "For Advisors",
-     "Sign-up, commissions, product training and a link to the advisor login",
+     "How the asset works, how retail and advisor channels feed each other, and what membership gets them",
      "Advisors"
     ],
     [
-     "Purchase Process",
-     "Step by step, self-directed IRAs, taxes, sample documents and custom portfolios",
-     "Advisors, investors"
+     "For Institutions",
+     "The discreet version: track record, partners and how to start a conversation",
+     "Institutions, capital partners"
     ],
     [
-     "Current Inventory",
-     "Inventory page or a clean link into your existing inventory feed",
-     "Advisors"
-    ],
-    [
-     "For Sellers & Institutions",
-     "Short pages for settlement holders and for pensions, banks, credit unions and trusts",
-     "Sellers, institutions"
+     "Apply for access",
+     "The application and login screens, designed by us and connected to the portal Nexxt Ideas is building",
+     "Advisors, buyers"
     ],
     [
      "About & Contact",
-     "Team, partners (GoldStar Trust, legal and tax opinions), NASP membership, address and booking",
+     "You, the team, partners such as GoldStar Trust, and how to reach you",
      "Everyone"
     ]
    ]
@@ -169,8 +223,8 @@
   {
    "type": "table",
    "eyebrow": "The build · Secondary Annuities",
-   "title": "secondaryannuities.com, <span class=\"hl\">for investors</span>",
-   "lede": "Core pages. Webinars, videos and existing articles move into the new Knowledge Base.",
+   "title": "secondaryannuities.com, <span class=\"hl\">the public course</span>",
+   "lede": "About five pages, plus the content we move in from your older sites.",
    "head": [
     "Page",
     "What it does",
@@ -179,32 +233,27 @@
    "rows": [
     [
      "Home",
-     "A plain answer to “what is a secondary market annuity”, a sample case, the honest trade-offs and a booking button",
+     "A plain answer to “what is a secondary market annuity”, a sample case, you, and a booking button",
      "Investors"
     ],
     [
      "How It Works",
-     "Income now, income later and lump sums, safety, terms, rates and yield",
+     "Income now, income later and lump sums, safety, IRAs and how buying works",
      "Investors"
+    ],
+    [
+     "FAQ",
+     "Your FAQ, rebuilt so it’s easy to read and search. It stays the source your AI assistant learns from",
+     "Investors, search engines"
     ],
     [
      "Current Inventory",
-     "How inventory works (in stock, in review, in pipeline) and what is available now",
-     "Investors"
-    ],
-    [
-     "How to Buy",
-     "Purchase steps, IRAs and 401(k)s, taxes and beneficiaries",
-     "Investors"
-    ],
-    [
-     "Knowledge Base",
-     "Webinars, videos, FAQs and case studies, searchable and organised by question",
+     "Today’s cases at your suggested retail pricing, fed from your inventory system",
      "Investors"
     ],
     [
      "Our Story & Contact",
-     "Who is behind the site, its link to DCF Exchange, and a 1-on-1 booking form on the same domain",
+     "Who you are, why Montana, and a 1-on-1 booking form on the same domain",
      "Investors"
     ]
    ]
@@ -216,34 +265,66 @@
    "cols": 3,
    "items": [
     [
-     "🎨",
-     "One design system",
-     "Shared layout, type and components, with each site’s own colour and voice so they feel related but distinct"
+     "⚡",
+     "Fast",
+     "Next.js, the same kind of setup Nike and Netflix use. Pages load in under 3 seconds, down from about 10 today"
     ],
     [
-     "🧾",
-     "Claims you can stand behind",
-     "Every rate, review and safety statement sourced or reworded, with risks and disclosures on the page, ready for your compliance review"
+     "🔌",
+     "Clean connections",
+     "Forms, login screens and inventory hook cleanly into the Nexxt Ideas portal and whichever CRM you settle on"
+    ],
+    [
+     "🧭",
+     "Nothing lost",
+     "Existing pages, the useful dcfannuities.com content and all of wholesaleincome.com redirected with 301s, so search value carries over"
+    ],
+    [
+     "🗣️",
+     "Your language, checked",
+     "Copy kept plain, around a sixth-grade reading level, and you have the last word on how the asset is described"
     ],
     [
      "📱",
-     "Fast on every screen",
-     "Mobile first, accessible to WCAG 2.2 AA, and Lighthouse targets of 90+ for performance and 100 for accessibility"
+     "Every screen",
+     "Mobile first and accessible, with analytics and form tracking from day one"
     ],
     [
-     "🔎",
-     "Search ready",
-     "Titles, meta descriptions, schema, sitemaps and 301 redirects from every old URL so you keep what you rank for today"
+     "✉️",
+     "Changes on request",
+     "No editor to log into. Like Riva, you send a note and we make the change"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "eyebrow": "Who does what",
+   "title": "One team on the front, <span class=\"hl\">clear lines behind it</span>",
+   "head": [
+    "Who",
+    "What they own"
+   ],
+   "rows": [
+    [
+     "Shephard",
+     "Design, both front ends, content moves and redirects, the look of the login and apply screens, SEO",
+     "feature"
     ],
     [
-     "📨",
-     "Forms that reach you",
-     "Booking and contact forms on your own domains with spam protection, routed to your inbox or CRM"
+     "Nexxt Ideas",
+     "The portal, logins, database and inventory feed. We connect to it, we don’t build it"
     ],
     [
-     "📊",
-     "Tracking from day one",
-     "Google Analytics 4, Search Console and call and form tracking on both sites"
+     "Your CRM team",
+     "Consolidating into one CRM. We point the forms at it"
+    ],
+    [
+     "Peter",
+     "A separate brand perspective we can pull from"
+    ],
+    [
+     "You",
+     "Onboarding forms, sign-off at each stage, and the final word on language"
     ]
    ]
   },
@@ -252,38 +333,38 @@
    "id": "seo",
    "dark": true,
    "eyebrow": "Included · 90 days of SEO",
-   "title": "SEO support for <span class=\"hl\">both sites, on us</span>",
-   "lede": "90 days for dcfexchange.com and 90 days for secondaryannuities.com, starting at launch. A $4,500 USD value per site.",
+   "title": "Heavy on the course, <span class=\"hl\">light on the club</span>",
+   "lede": "90 days for each site, starting at launch. A $4,500 USD value per site.",
    "head": [
     "Work",
-    "What we do",
-    "How often"
+    "Secondary Annuities",
+    "DCF Exchange"
    ],
    "rows": [
     [
      "Page fixes",
-     "Titles, meta descriptions, headings and internal links on every key page, plus redirects checked after launch",
-     "All key pages by day 30"
+     "Titles, descriptions, headings and links on every page, redirects checked after launch",
+     "Same, on every page"
     ],
     [
      "New pages",
-     "Question-led pages and articles, like “are secondary market annuities safe” and “DCF payments in a self-directed IRA”",
-     "1 to 2 per month, per site"
+     "Question-led pages and articles, like “are secondary market annuities safe”, 1 to 2 per month",
+     "Kept lean on purpose"
     ],
     [
      "AI answers",
-     "FAQ questions and answers on both sites, plus backlinks, so ChatGPT and AI search pull their answers from you. ChatGPT business listing included",
-     "Tested monthly"
+     "FAQ answers and backlinks so ChatGPT and AI search pull from you, plus a ChatGPT business listing",
+     "Clear schema so AI tools describe you correctly"
     ],
     [
      "Listings",
-     "BBB, Trustpilot and Google Business Profile, plus finance directories that fit. One name, address and phone number everywhere",
-     "Done in the 90 days"
+     "Google Business Profile, Trustpilot, BBB and finance directories that fit, with one set of details everywhere",
+     "Key business listings only"
     ],
     [
      "Tracking and report",
-     "Google Search Console and GA4 connected and sending data back to Google. Calls, forms and bookings tracked to source. Site audits run with DataForSEO. A one-page report and a 30-minute call",
-     "Monthly"
+     "Search Console and GA4 connected, calls, forms and bookings tracked, DataForSEO audits, monthly report and call",
+     "Included in the same report"
     ]
    ],
    "note": "After the 90 days, SEO can continue month to month or stop. Your call, no obligation."
@@ -293,22 +374,22 @@
    "eyebrow": "Not included",
    "title": "Named plainly, <span class=\"hl\">so there are no surprises</span>",
    "left": {
-    "title": "Outside the build",
+    "title": "Outside this project",
     "x": true,
     "items": [
+     "The portal, logins, database and inventory system (Nexxt Ideas)",
+     "CRM setup or migration",
      "Pages beyond the core pages above. A new page is a change order",
-     "New copywriting beyond tightening and fixing what you have today",
-     "Professional photography or video shoots",
-     "Legal or compliance sign-off. We prepare the pages, your counsel approves them",
-     "Changes to the advisor login, client club or inventory systems behind them"
+     "Photo or video shoots",
+     "Legal review of how the asset is described"
     ]
    },
    "right": {
-    "title": "Billed at cost, no markup",
+    "title": "Easy to add later",
     "items": [
-     "Premium fonts or stock images, if you want them",
-     "Domain renewals and any paid plugins or tools",
-     "Third-party CRM or scheduling software"
+     "An advisor marketing kit: branded social posts and emails advisors can send to their clients",
+     "PDF and email templates for your inventory to match the new look",
+     "Fonts, stock images and tools at cost, no markup"
     ]
    }
   },
@@ -318,16 +399,16 @@
    "title": "Simple rules, <span class=\"hl\">agreed up front</span>",
    "items": [
     [
-     "Two rounds per stage",
-     "Two rounds of changes at each stage. A third round or out-of-scope work runs at $125 USD/hour, agreed in writing first."
+     "Weekly updates",
+     "A short status update every week, from kickoff to launch."
     ],
     [
-     "One point of contact",
-     "One person on your side signs off each stage, so feedback doesn’t loop."
+     "Homepage first",
+     "We agree the homepage direction for each site, then build the rest. Two rounds of changes per stage. Extra rounds or new scope run at $125 USD/hour, agreed in writing first."
     ],
     [
-     "Compliance gates launch",
-     "Nothing goes live until your counsel has seen the final claims and disclosures."
+     "New ideas get a list",
+     "Good ideas that come up mid-build go on a list for after launch, so the January date holds."
     ],
     [
      "You own it",
@@ -340,36 +421,36 @@
    "id": "plan",
    "eyebrow": "Timeline",
    "title": "From kickoff <span class=\"hl\">to two live sites</span>",
-   "start": "About 6 to 8 weeks of working time, plus your review time",
+   "start": "Target launch: end of January 2027",
    "phases": [
     {
-     "tag": "Weeks 1 to 2",
-     "title": "Plan and design",
+     "tag": "Week 1",
+     "title": "Onboarding",
      "items": [
-      "Kickoff call, access and a content and URL inventory of both sites",
-      "Sitemaps and page plans for each audience",
-      "Design system and homepage designs for both sites",
-      "Claims list: every number and statement that needs a source"
+      "Agreement and payment",
+      "Onboarding forms for each site, about 2 to 3 hours each, cc Peter",
+      "The one-line answer to “what is DCF Exchange”, worked out with you and Peter",
+      "Intro to Nexxt Ideas so the connection is planned from day one"
      ]
     },
     {
-     "tag": "Weeks 3 to 6",
-     "title": "Build",
+     "tag": "Within 14 days",
+     "title": "Two homepages per site",
      "items": [
-      "DCF Exchange pages built and content moved across",
-      "Secondary Annuities pages and Knowledge Base built",
-      "Forms, booking, tracking and redirects set up",
-      "Two rounds of changes per site"
+      "Flourish and super flourish for DCF Exchange",
+      "Flourish and super flourish for Secondary Annuities",
+      "Blue palette options",
+      "Pick a direction for each"
      ]
     },
     {
-     "tag": "Weeks 7 to 8",
-     "title": "Review and launch",
+     "tag": "Through January",
+     "title": "Build and launch",
      "items": [
-      "Compliance review by your counsel",
-      "Speed, accessibility and mobile checks",
-      "Launch both sites with redirects live",
-      "90 days of SEO support starts on both sites"
+      "Remaining pages for both sites",
+      "Content moved in, redirects set up",
+      "Login and inventory screens ready for the portal",
+      "Launch, then 90 days of SEO starts on both sites"
      ]
     }
    ]
@@ -381,24 +462,24 @@
    "cols": 4,
    "items": [
     [
+     "📝",
+     "Onboarding forms",
+     "One per site. Block out 2 to 3 hours for each"
+    ],
+    [
      "🔑",
      "Access",
-     "WordPress, hosting, domains, Google Analytics and your CRM or form tools"
+     "Domains and hosting for all four sites, analytics, and your CRM"
     ],
     [
-     "🧑‍⚖️",
-     "Your compliance contact",
-     "Who signs off on claims and disclosures, and how long reviews take"
-    ],
-    [
-     "📚",
-     "Proof",
-     "Sources for rates, track record, reviews and partner names we can show"
+     "🤝",
+     "Nexxt Ideas",
+     "A contact there, so the portal and the sites line up"
     ],
     [
      "✅",
      "A yes and the payment",
-     "Approval to start, and payment in full or the 50% deposit"
+     "Paid in full for the $12,000 USD rate, or the first $7,500 USD"
     ]
    ]
   },
@@ -438,7 +519,7 @@
     "was": "$24,000 USD",
     "now": "$12,000 USD"
    },
-   "note": "All prices in USD, plus any applicable taxes. Pass-throughs (fonts, images, domains and tools) are billed at cost with no markup."
+   "note": "All prices in USD, plus any applicable taxes. Pass-throughs (fonts, images, domains and tools) are billed at cost with no markup. Paid in full before December 31, 2026, the build lands in this year’s books: your accountant can confirm the write-off."
   },
   {
    "type": "plans",
@@ -501,19 +582,19 @@
    "eyebrow": "Next steps",
    "title": "Where would you <span class=\"hl\">like to go from here?</span>",
    "lede": "Pick one. It goes straight to Kyle, and there is no wrong answer.",
-   "yesNext": "Kyle will send the agreement, the deposit invoice and an access checklist within one business day.",
+   "yesNext": "Kyle will send the agreement and invoice, and Mehar will send both onboarding forms (cc Peter) within one business day.",
    "steps": [
     [
-     "Pick an option",
-     "One site or both."
+     "Say yes",
+     "Choose paid in full or two payments. Paid before December 31 lands in this year."
     ],
     [
-     "Share access",
-     "WordPress, hosting, domains and analytics for both sites."
+     "Onboarding",
+     "Fill in one form per site."
     ],
     [
-     "Kickoff",
-     "A one-hour call to plan both sitemaps and the claims list."
+     "Homepages in 14 days",
+     "Two directions for each site, then we build."
     ]
    ]
   }
