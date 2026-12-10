@@ -62,6 +62,10 @@
    "SEO"
   ],
   [
+   "care",
+   "Care"
+  ],
+  [
    "plan",
    "Timeline"
   ],
@@ -368,6 +372,41 @@
    "note": "After the 90 days, SEO can continue month to month or stop. Your call, no obligation."
   },
   {
+   "type": "table",
+   "id": "care",
+   "eyebrow": "Ongoing care",
+   "title": "Live, current <span class=\"hl\">and correct</span>",
+   "lede": "$300 USD per site, per month ($600 USD for both). Starts at launch.",
+   "head": [
+    "Work",
+    "What we do",
+    "How often"
+   ],
+   "rows": [
+    [
+     "Hosting and uptime",
+     "Hosting, SSL, backups and uptime monitoring on both sites",
+     "Ongoing"
+    ],
+    [
+     "Content updates",
+     "Inventory notes, rates, FAQ answers, articles, bios and testimonials, handled by us. No editor to log into: you send a note, we make the change",
+     "Up to 5 per site, per month"
+    ],
+    [
+     "Portal and CRM changes",
+     "New links, forms or screens connected as Nexxt Ideas and your CRM evolve",
+     "As needed, within your updates"
+    ],
+    [
+     "New brand pieces",
+     "Peter’s brand work, new photos or video installed when they’re ready",
+     "When they arrive"
+    ]
+   ],
+   "note": "Three-month minimum, 30 days’ notice to cancel after that."
+  },
+  {
    "type": "split",
    "eyebrow": "Not included",
    "title": "Named plainly, <span class=\"hl\">so there are no surprises</span>",
@@ -500,7 +539,8 @@
      "items": [
       "Both websites designed, built and launched",
       "90 days of SEO on each site, a $9,000 USD value, included",
-      "Paid before December 31, 2026 for this year’s write-off"
+      "Paid before December 31, 2026 for this year’s write-off",
+      "Ongoing care after launch: $300 USD/month per site"
      ]
     },
     {
@@ -511,7 +551,8 @@
      "title": "Same scope, standard terms",
      "items": [
       "$7,500 USD to start, $7,500 USD at launch",
-      "90 days of SEO on each site still included"
+      "90 days of SEO on each site still included",
+      "Ongoing care after launch: $300 USD/month per site"
      ]
     }
    ]
@@ -545,14 +586,20 @@
      "now": "Included",
      "tag": "On us · $4,500 USD value",
      "free": true
+    },
+    {
+     "title": "Ongoing care",
+     "text": "Hosting, uptime monitoring and up to 5 content updates per site each month, starting at launch. Three-month minimum.",
+     "now": "$300 USD/month",
+     "tag": "Per site, from launch"
     }
    ],
    "total": {
-    "label": "Total value",
+    "label": "Builds and 90 days of SEO",
     "was": "$24,000 USD",
     "now": "$12,000 USD"
    },
-   "note": "All prices in USD, plus any applicable taxes. Pass-throughs (fonts, images, domains and tools) are billed at cost with no markup. Paid in full before December 31, 2026, the build lands in this year’s books: your accountant can confirm the write-off."
+   "note": "Total covers the builds and SEO. Care is billed monthly from launch. All prices in USD, plus any applicable taxes. Pass-throughs (fonts, images, domains and tools) are billed at cost with no markup. Paid in full before December 31, 2026, the build lands in this year’s books: your accountant can confirm the write-off."
   },
   {
    "type": "path",
@@ -579,7 +626,7 @@
     ],
     [
      "Launch",
-     "Both sites live at the end of January 2027."
+     "Both sites live at the end of January 2027. Care and SEO start."
     ]
    ]
   },
