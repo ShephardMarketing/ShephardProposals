@@ -6,7 +6,7 @@
  "title": "Growth partnership for MEDA Agency",
  "partner": {
   "name": "MEDA",
-  "mark": "https://medaagency.com/wp-content/uploads/2024/04/cropped-Favicon-1-270x270.webp"
+  "logo": "/assets/clients/meda-wordmark.png"
  },
  "hero": {
   "eyebrow": "Prepared for Megan Dalton",
@@ -110,7 +110,7 @@
    "items": [
     {
      "title": "Meta ads",
-     "text": "Done-for-you Meta lead generation: strategy, creative, campaign builds, audiences and ongoing optimization. Plus 15% commission (see the partnership below).",
+     "text": "Done-for-you Meta lead generation: strategy, creative, campaign builds, audiences and ongoing optimization. Plus 15% commission on deals closed, so we only earn more when you place more people.",
      "was": "$5,000/month",
      "now": "$3,000/month",
      "tag": "Save $2,000/month"
@@ -127,7 +127,7 @@
      "text": "Typically 8 videos and 4 posts a month with filming every other month. For MEDA: one video and photo shoot every other month, 6 videos a month, posted on Facebook, Instagram, LinkedIn, YouTube and Google Business.",
      "was": "$2,500/month",
      "now": "Included",
-     "tag": "On us · $2,000 value",
+     "tag": "On us · $2,000/month value",
      "free": true
     },
     {
@@ -164,11 +164,11 @@
      "items": [
       "Meta ads managed for you: $3,000/month",
       "Ad spend: $3,000/month",
-      "15% commission, paid net 15 in the following month from the cash collected",
+      "15% commission on deals closed: people placed in your clients’ teams. Paid net 15 in the following month, from the cash collected",
       "Landing page: $3,000 one time. Booking system opt-in, optimized for conversion for one ICP",
       "AI training for your team",
       "One-time setup of automations and drips",
-      "Thrown in: one video/photo shoot every other month, 6 videos a month, valued at $2,000",
+      "Thrown in: one video/photo shoot every other month, 6 videos a month, valued at $2,000 a month",
       "Posted on Facebook, Instagram, LinkedIn, YouTube and Google Business"
      ]
     }

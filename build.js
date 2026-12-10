@@ -112,7 +112,7 @@ function page(p) {
   const nav = (p.nav || []).map(([id, l]) => `<a href="#${id}">${l}</a>`).join('');
   const h = p.hero;
   const pt = p.partner;
-  const ptLogo = pt ? `<span class="pt">${pt.mark ? `<img class="pt-mark" src="${esc(pt.mark)}" alt="" onerror="this.remove()">` : ''}<span class="pt-word">${esc(pt.name)}</span></span>` : '';
+  const ptLogo = pt ? (pt.logo ? `<span class="pt"><img class="pt-logo" src="${esc(pt.logo)}" alt="${esc(pt.name)}"></span>` : `<span class="pt">${pt.mark ? `<img class="pt-mark" src="${esc(pt.mark)}" alt="" onerror="this.remove()">` : ''}<span class="pt-word">${esc(pt.name)}</span></span>`) : '';
   const lockup = pt ? `<div class="lockup"><img src="${agency.logo}" alt="${esc(agency.name)}"><span class="x">×</span>${ptLogo}</div>` : '';
   return `<!DOCTYPE html>
 <html lang="en"><head>
