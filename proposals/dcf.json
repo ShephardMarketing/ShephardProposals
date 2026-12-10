@@ -253,7 +253,7 @@
    "dark": true,
    "eyebrow": "Included · 90 days of SEO",
    "title": "SEO support for <span class=\"hl\">both sites, on us</span>",
-   "lede": "90 days for dcfexchange.com and 90 days for secondaryannuities.com, starting at launch. A $4,500 value per site.",
+   "lede": "90 days for dcfexchange.com and 90 days for secondaryannuities.com, starting at launch. A $4,500 USD value per site.",
    "head": [
     "Work",
     "What we do",
@@ -319,7 +319,7 @@
    "items": [
     [
      "Two rounds per stage",
-     "Two rounds of changes at each stage. A third round or out-of-scope work runs at $125/hour, agreed in writing first."
+     "Two rounds of changes at each stage. A third round or out-of-scope work runs at $125 USD/hour, agreed in writing first."
     ],
     [
      "One point of contact",
@@ -406,37 +406,37 @@
    "type": "compare",
    "id": "investment",
    "eyebrow": "Investment",
-   "title": "Two websites and 90 days of SEO, <span class=\"hl\">for $12,000</span>",
+   "title": "Two websites and 90 days of SEO, <span class=\"hl\">for $12,000 USD</span>",
    "lede": "A loyalty discount for paying upfront. We want to keep building with you, and we expect more work together after this.",
    "items": [
     {
      "title": "Two website builds",
      "text": "dcfexchange.com for advisors and secondaryannuities.com for investors, on one shared design system, launched together.",
-     "was": "$15,000",
-     "now": "$12,000",
-     "tag": "Paid in full · save $3,000"
+     "was": "$15,000 USD",
+     "now": "$12,000 USD",
+     "tag": "Paid in full · save $3,000 USD"
     },
     {
      "title": "SEO support, DCF Exchange",
      "text": "90 days of SEO for dcfexchange.com, starting at launch.",
-     "was": "$4,500",
+     "was": "$4,500 USD",
      "now": "Included",
-     "tag": "On us · $4,500 value",
+     "tag": "On us · $4,500 USD value",
      "free": true
     },
     {
      "title": "SEO support, Secondary Annuities",
      "text": "90 days of SEO for secondaryannuities.com, starting at launch.",
-     "was": "$4,500",
+     "was": "$4,500 USD",
      "now": "Included",
-     "tag": "On us · $4,500 value",
+     "tag": "On us · $4,500 USD value",
      "free": true
     }
    ],
    "total": {
     "label": "Total value",
-    "was": "$24,000",
-    "now": "$12,000"
+    "was": "$24,000 USD",
+    "now": "$12,000 USD"
    },
    "note": "All prices in USD, plus any applicable taxes. Pass-throughs (fonts, images, domains and tools) are billed at cost with no markup."
   },
@@ -451,27 +451,27 @@
      "key": "A",
      "label": "Option A · Recommended",
      "rec": true,
-     "was": "$15,000",
-     "save": "Save $3,000",
-     "price": "$12,000",
+     "was": "$15,000 USD",
+     "save": "Save $3,000 USD",
+     "price": "$12,000 USD",
      "per": "paid in full",
      "title": "Paid upfront",
      "items": [
       "Both websites built and launched",
-      "90 days of SEO on each site, a $9,000 value, included",
+      "90 days of SEO on each site, a $9,000 USD value, included",
       "Loyalty discount for paying in full at the start"
      ]
     },
     {
      "key": "B",
      "label": "Option B",
-     "price": "$15,000",
+     "price": "$15,000 USD",
      "per": "in two payments",
      "title": "Standard terms",
      "items": [
       "Both websites built and launched",
       "90 days of SEO on each site, included",
-      "$7,500 to start and $7,500 at launch"
+      "$7,500 USD to start and $7,500 USD at launch"
      ]
     }
    ]
