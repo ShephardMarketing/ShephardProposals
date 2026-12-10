@@ -6,7 +6,7 @@ export const config = {
 
 // Short slugs that reuse another page's passcode env var (slug -> env suffix).
 const PASSCODE_ALIASES = { meda: 'MEDA_AGENCY' };
-const CLIENT_NAMES = { meda: 'MEDA Agency' };
+const CLIENT_NAMES = { meda: 'MEDA Agency', dcf: 'DCF Exchange & Secondary Annuities' };
 // Old links that now live at a shorter slug.
 const MOVED = { 'meda-agency': '/meda/' };
 
