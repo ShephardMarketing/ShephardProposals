@@ -124,8 +124,8 @@ function page(p) {
 <meta property="og:title" content="${esc(strip(p.title))}"><meta property="og:description" content="A private proposal from ${esc(agency.name)}.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/video.css">
-</head><body${pt ? ' class="has-partner"' : ''} data-slug="${esc(p.slug)}" data-client="${esc(p.client)}" data-email="${esc(agency.email)}">
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/video.css">${p.fonts ? `<link href="${esc(p.fonts)}" rel="stylesheet">` : ''}${p.theme ? `<link rel="stylesheet" href="/assets/themes/${esc(p.theme)}.css">` : ''}
+</head><body class="${pt ? 'has-partner' : ''}${p.theme ? ' theme-' + esc(p.theme) : ''}" data-slug="${esc(p.slug)}" data-client="${esc(p.client)}" data-email="${esc(agency.email)}">
 <div class="progress"></div>
 <header class="nav"><div class="wrap">
   <a class="brand" href="#top"><img src="${agency.logo}" alt="${esc(agency.name)}" onerror="this.replaceWith(document.createTextNode('${esc(agency.name)}'))">${pt ? `<span class="x">×</span>${ptLogo}` : ''}</a>
@@ -152,8 +152,10 @@ const dir = path.join(__dirname, 'proposals');
 for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.json'))) {
   const p = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
   if (!/^[a-z0-9-]+$/.test(p.slug)) throw new Error('Bad slug in ' + f);
-  const out = path.join(__dirname, 'public', p.slug);
+  // An optional variant renders a second design of the same proposal at /<slug>/<variant>/ (same passcode).
+  if (p.variant && !/^[a-z0-9-]+$/.test(p.variant)) throw new Error('Bad variant in ' + f);
+  const out = path.join(__dirname, 'public', p.slug, p.variant || '');
   fs.mkdirSync(out, { recursive: true });
   fs.writeFileSync(path.join(out, 'index.html'), page(p));
-  console.log('built /' + p.slug + '/');
+  console.log('built /' + p.slug + '/' + (p.variant ? p.variant + '/' : ''));
 }
