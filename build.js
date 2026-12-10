@@ -66,30 +66,35 @@ ${s.more && s.more.length ? `<div class="grid g4 stagger" style="margin-top:20px
   },
   respond: (s, p) => {
     const opts = p.sections.find((x) => x.type === 'plans');
-    const optRadios = (opts ? opts.items : []).map((o, i) => `<label class="opt"><input type="radio" name="option" value="${esc(strip(o.label))} (${esc(o.price)}${esc(o.per)})"${o.rec ? ' checked' : ''}><span><b>${o.label}</b><small>${o.title} · ${o.price}${o.per}</small></span></label>`).join('');
+    const per = (o) => (o.per && !o.per.startsWith('/') ? ' ' : '') + (o.per || '');
+    const optRadios = (opts ? opts.items : []).map((o, i) => `<label class="opt"><input type="radio" name="option" value="${esc(strip(o.label))} (${esc(strip(o.price))}${esc(per(o))})"${o.rec ? ' checked' : ''}><span><b>${o.label}</b><small>${o.title} · ${o.price}${per(o)}</small></span></label>`).join('');
     const steps = s.steps ? `<div class="steps-mini stagger">${s.steps.map(([t, d], i) => `<div class="card"><div class="eyebrow">0${i + 1}</div><h3 style="margin-top:10px">${t}</h3><p>${d}</p></div>`).join('')}</div>` : '';
     return `<section id="${s.id}" class="respond"><div class="wrap">${head(s)}${steps}
-<div class="choices stagger" role="tablist">
+${s.confirm ? `<div class="choices two stagger" role="tablist">
+  <button class="choice yes" data-panel="p-yes"><span class="ci">✓</span><b>${s.confirm.yes}</b><small>${s.confirm.yesSub || ''}</small></button>
+  <button class="choice talk" data-panel="p-talk"><span class="ci">☕</span><b>${s.confirm.talk}</b><small>${s.confirm.talkSub || ''}</small></button>
+</div>` : `<div class="choices stagger" role="tablist">
   <button class="choice yes" data-panel="p-yes"><span class="ci">✓</span><b>Let’s do this</b><small>I’m ready to get started.</small></button>
   <button class="choice talk" data-panel="p-talk"><span class="ci">☕</span><b>Let’s review it together</b><small>I’m interested. Let’s go through the proposal on a call.</small></button>
   <button class="choice no" data-panel="p-no"><span class="ci">↺</span><b>I’m going in a different direction</b><small>Tell us what doesn’t fit, so we can rework it.</small></button>
-</div>
-<form class="panel" id="p-yes" data-choice="Let's do this" hidden>
-  <h3>Great. Which option would you like to start with?</h3>
+</div>`}
+
+<form class="panel" id="p-yes" data-choice="${s.confirm ? esc(s.confirm.yesChoice || s.confirm.yes) : "Let's do this"}"${s.confirm && s.confirm.yesDone ? ` data-done-title="${esc(s.confirm.yesDone[0])}" data-done-text="${esc(s.confirm.yesDone[1])}"` : ''} hidden>
+  <h3>${s.confirm && s.confirm.yesTitle ? s.confirm.yesTitle : 'Great. Which option would you like to start with?'}</h3>
   <div class="opts">${optRadios}</div>
   <div class="row"><label>Your name<input name="name" required value="${esc(p.contact || '')}"></label><label>Best email or phone<input name="contact" required></label></div>
   <label>Anything we should know before we start? <span class="opt-l">(optional)</span><textarea name="message" rows="3"></textarea></label>
-  <button class="btn btn-primary" type="submit">Confirm and send to Kyle</button>
+  <button class="btn btn-primary" type="submit">${s.confirm && s.confirm.yesButton ? s.confirm.yesButton : 'Confirm and send to Kyle'}</button>
   <p class="fine">${s.yesNext || ''}</p>
 </form>
-<form class="panel" id="p-talk" data-choice="Let's review it together" hidden>
+<form class="panel" id="p-talk" data-choice="${s.confirm ? esc(s.confirm.talkChoice || s.confirm.talk) : "Let's review it together"}"${s.confirm && s.confirm.talkDone ? ` data-done-title="${esc(s.confirm.talkDone[0])}" data-done-text="${esc(s.confirm.talkDone[1])}"` : ''} hidden>
   <h3>Let’s find a time to walk through it.</h3>
   <div class="row"><label>Your name<input name="name" required value="${esc(p.contact || '')}"></label><label>Best email or phone<input name="contact" required></label></div>
   <label>Good days and times for a 30-minute call<input name="times" placeholder="e.g. Tuesday or Wednesday afternoon"></label>
   <label>Anything you’d like to dig into? <span class="opt-l">(optional)</span><textarea name="message" rows="3" placeholder="Pricing, scope, timing, a specific service..."></textarea></label>
   <div class="btns"><button class="btn btn-primary" type="submit">Send to Kyle</button><a class="btn btn-ghost" href="${agency.bookingUrl}" target="_blank" rel="noopener">Or book a call now</a></div>
 </form>
-<form class="panel" id="p-no" data-choice="Going in a different direction" hidden>
+${s.confirm ? '' : `<form class="panel" id="p-no" data-choice="Going in a different direction" hidden>
   <h3>Thanks for being straight with us. What didn’t work?</h3>
   <p class="fine" style="margin-top:0">Your honest feedback helps us improve, and if there’s a version of this that works for you, we’ll rework it.</p>
   <fieldset class="checks"><legend>What missed the mark? <span class="opt-l">(pick any)</span></legend>
@@ -103,7 +108,7 @@ ${s.more && s.more.length ? `<div class="grid g4 stagger" style="margin-top:20px
   </fieldset>
   <div class="row"><label>Your name<input name="name" value="${esc(p.contact || '')}"></label><label>Email or phone <span class="opt-l">(optional)</span><input name="contact"></label></div>
   <button class="btn btn-primary" type="submit">Send feedback</button>
-</form>
+</form>`}
 <div class="panel done" id="p-done" hidden><div class="ci big">✓</div><h3 id="done-title">Sent. Thank you.</h3><p id="done-text">Kyle has your response and will be in touch within one business day.</p></div>
 </div></section>`;
   },
