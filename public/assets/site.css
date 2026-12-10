@@ -312,3 +312,7 @@ del{text-decoration-thickness:2px;text-decoration-color:var(--red)}
 @media (max-width:980px){.timeline.n3{grid-template-columns:1fr}}
 .pt-logo{height:18px!important;width:auto!important;filter:none!important}
 .lockup .pt-logo{height:26px!important}
+.prose{max-width:760px}
+.prose p{font-size:clamp(18px,1.7vw,21px);line-height:1.65;margin:0 0 20px;color:var(--ink)}
+.dark .prose p{color:var(--paper)}
+.sign{font-weight:700;color:var(--purple);margin-top:10px}

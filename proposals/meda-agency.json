@@ -333,16 +333,17 @@
      "title": "AI training and automations",
      "text": "AI training for your team, plus a one-time setup of automations and email/text drips so every lead is followed up.",
      "now": "Included",
-     "tag": "Included",
-     "free": true
+     "tag": "On us · $1,500 value",
+     "free": true,
+     "was": "$1,500"
     }
    ],
    "total": {
     "label": "Our fees for the first 90 days",
-    "was": "$27,500",
+    "was": "$29,000",
     "now": "$12,000"
    },
-   "note": "Typical: 3 months of Meta ads at $5,000, a $5,000 landing page and 3 months of social at $2,500. MEDA: 3 months at $3,000 plus the $3,000 landing page. Both exclude ad spend and the 15% commission."
+   "note": "Typical: 3 months of Meta ads at $5,000, a $5,000 landing page, 3 months of social at $2,500 and $1,500 for AI training and automation setup. MEDA: 3 months at $3,000 plus the $3,000 landing page. Both exclude ad spend and the 15% commission."
   },
   {
    "type": "plans",
@@ -365,8 +366,7 @@
       "Ad spend: $3,000/month",
       "15% commission on deals closed: people placed in your clients’ teams. Paid net 15 in the following month, from the cash collected",
       "Landing page: $3,000 one time. Booking system opt-in, optimized for conversion for one ICP",
-      "AI training for your team",
-      "One-time setup of automations and drips",
+      "AI training for your team and a one-time setup of automations and drips, valued at $1,500, included",
       "Thrown in: one video/photo shoot every other month, 6 videos a month, valued at $2,000 a month",
       "Posted on Facebook, Instagram, LinkedIn, YouTube and Google Business"
      ]
@@ -456,6 +456,18 @@
     "mag-roofing",
     "arc-oak"
    ]
+  },
+  {
+   "type": "prose",
+   "id": "together",
+   "eyebrow": "Growing together",
+   "title": "A partnership, <span class=\"hl\">not a project</span>",
+   "paras": [
+    "We’ve priced this well below our usual rates and included the shoots, AI training and automations at no cost. That’s deliberate. We believe in what MEDA is building, and we want to be part of it for the long run.",
+    "The companies MEDA helps staff are often the same ones looking to grow, and the businesses we help grow are always looking for great people. We see introductions flowing naturally in both directions: when our clients need to hire, MEDA is who we’ll recommend, and when the companies you work with want to grow, you’ll know who to call.",
+    "Our first goal is simple: more of the right clients for MEDA in the next 90 days. From there, we’d like to keep supporting MEDA as both firms grow together."
+   ],
+   "sign": "Kyle Kiriakidis, Founder, Shephard Marketing"
   },
   {
    "type": "respond",

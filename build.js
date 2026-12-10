@@ -28,6 +28,7 @@ const R = {
   steps: (s) => sec(s, `<div class="steps stagger">${s.items.map(([t, p]) => `<div class="card"><h3>${t}</h3><p>${p}</p></div>`).join('')}</div>` + pull(s)),
   compare: (s) => sec(s, `<div class="compare stagger">${s.items.map((it) => `<div class="cmp${it.free ? ' free' : ''}"><div class="cmp-main"><h3>${it.title}</h3><p>${it.text}</p></div><div class="cmp-price">${it.was ? `<del>${it.was}</del>` : ''}<div class="now">${it.now}</div>${it.tag ? `<span class="save">${it.tag}</span>` : ''}</div></div>`).join('')}</div>` +
     (s.total ? `<div class="cmp-total reveal"><span>${s.total.label}</span><del>${s.total.was}</del><b>${s.total.now}</b></div>` : '') + note(s) + pull(s)),
+  prose: (s) => sec(s, `<div class="prose reveal">${s.paras.map((t) => `<p>${t}</p>`).join('')}</div>${s.sign ? `<p class="sign reveal">${s.sign}</p>` : ''}`),
   plans: (s) => sec(s, `<div class="plans n${s.items.length} stagger">${s.items.map((p) => `<div class="plan${p.rec ? ' rec' : ''}"><div class="k">${p.label}</div>${p.was ? `<div class="was"><del>${p.was}</del>${p.save ? ` <span class="save">${p.save}</span>` : ''}</div>` : ''}<div class="price">${p.price}<small> ${p.per}</small></div><h3>${p.title}</h3>${list(p.items)}</div>`).join('')}</div>`),
   payback: (s) => {
     const parts = [];
