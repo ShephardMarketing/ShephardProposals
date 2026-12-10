@@ -10,7 +10,7 @@
    "A private club",
    "<span class=\"hl\">and a public course.</span>"
   ],
-  "lede": "Two fast new websites with one clear line between them. DCF Exchange is the institutional face for advisors and institutions. Secondary Annuities is your retail channel, with your voice in it. 90 days of SEO on both sites included.",
+  "lede": "Here’s what we heard on December 9, and what we’ll build. DCF Exchange becomes the institutional face, Secondary Annuities your retail channel, with 90 days of SEO on both included.",
   "meta": [
    "<b>DCF Exchange</b> & Secondary Annuities",
    "Prepared by Kyle Kiriakidis & Mehar Kataria",
@@ -36,18 +36,18 @@
     "Target: end of January 2027"
    ]
   ],
-  "ctaHref": "read",
-  "cta2": "See the investment",
-  "cta2Href": "investment"
+  "ctaHref": "heard",
+  "cta2": "Approve and start",
+  "cta2Href": "respond"
  },
  "nav": [
   [
-   "read",
-   "How we read this"
+   "heard",
+   "What we heard"
   ],
   [
    "sites",
-   "Two sites"
+   "What we’ll build"
   ],
   [
    "design",
@@ -55,7 +55,7 @@
   ],
   [
    "build",
-   "The build"
+   "Pages"
   ],
   [
    "seo",
@@ -71,25 +71,53 @@
   ],
   [
    "respond",
-   "Next steps"
+   "Approve"
   ]
  ],
  "sections": [
   {
-   "type": "prose",
-   "id": "read",
-   "eyebrow": "How we read this",
-   "title": "Same asset, <span class=\"hl\">two different front doors</span>",
-   "paras": [
-    "The current sites were built by you around 2016 and have barely changed since. Meanwhile the business has split into two camps: a retail channel you want to front without running day to day, and an institutional channel Peter is helping you move upstream into. The sites need to stop blurring the two.",
-    "So each site gets one job. DCF Exchange is the private country club: reserved, sophisticated, and closed at the door. Advisors and institutions can read about the asset, but they apply for access before they see inventory. Secondary Annuities is the public golf course: anyone can walk on, it carries your personality and Montana, and it does the heavy lifting on search.",
-    "Behind both: two websites, one CRM, the backend Nexxt Ideas is building, and a loop where what works on the retail side teaches advisors how to sell. Clean, fast and nothing else."
+   "type": "cards",
+   "id": "heard",
+   "eyebrow": "Here’s what we heard",
+   "title": "In <span class=\"hl\">your words</span>",
+   "cols": 3,
+   "items": [
+    [
+     "🧭",
+     "“Keep these two areas separate”",
+     "DCF Exchange is your institutional face. Secondary Annuities is your product and your B2C channel. No more brand confusion between them."
+    ],
+    [
+     "⛳",
+     "A private club and a public course",
+     "DCF Exchange is the country club: advisors apply for access before they see inventory. Secondary Annuities is the public course anyone can walk on."
+    ],
+    [
+     "🏔️",
+     "Made with love in Montana",
+     "Your personality and Montana come through on Secondary Annuities. DCF Exchange stays reserved, with a quiet nod in the footer."
+    ],
+    [
+     "🎬",
+     "The Taylor Sheridan look",
+     "Big nature and crisp, polished lines, taken from the Yellowstone, Landman, Lioness and The Madison title sequences. Blue stays, with a few alternate blues to choose from."
+    ],
+    [
+     "🔌",
+     "Skin on what you’ve built",
+     "Nexxt Ideas builds the portal and backend. We design the front end and connect to it cleanly."
+    ],
+    [
+     "⚡",
+     "Clear, clean and fast",
+     "Two websites, one CRM, nothing else, and pages that load in under 3 seconds instead of about 10."
+    ]
    ]
   },
   {
    "type": "split",
    "id": "sites",
-   "eyebrow": "Two sites, two jobs",
+   "eyebrow": "What we’ll build",
    "title": "The club <span class=\"hl\">and the course</span>",
    "left": {
     "title": "DCF Exchange · the private club",
@@ -109,36 +137,6 @@
      "Straight answers: what you get, what it pays, no surrender schedules or renewal rates to decode",
      "Built around your FAQ, the most accurate copy you have, finally displayed properly",
      "Heavy SEO, plus the useful content from dcfannuities.com and a 301 from wholesaleincome.com"
-    ]
-   }
-  },
-  {
-   "type": "split",
-   "eyebrow": "What we found",
-   "title": "Good content, <span class=\"hl\">held back by the sites</span>",
-   "lede": "From a review of dcfexchange.com and secondaryannuities.com, December 10, 2026.",
-   "left": {
-    "title": "dcfexchange.com",
-    "x": true,
-    "items": [
-     "Advisors, investors, sellers and institutions all share one homepage flow",
-     "Inventory is one click from the homepage, open to anyone",
-     "Terms like DCF, SMA and COLA are used before they are explained",
-     "Broken pieces: links ending in “%20”, “Menu Menu”, “Previous Previous Previous”",
-     "“Our Office” heading with no address under it",
-     "Pages take around 10 seconds to load"
-    ]
-   },
-   "right": {
-    "title": "secondaryannuities.com",
-    "x": true,
-    "items": [
-     "“Don’t Pay Retail!” headline, but no sample case on the homepage",
-     "Template text left in place, such as “Footer 1 Title”, and typos like “Qualfied”",
-     "The FAQ is strong, but hard to read and hard to find",
-     "Contact and survey forms live on another domain",
-     "Most of the explaining is left to videos instead of the page",
-     "Old content spread across dcfannuities.com and wholesaleincome.com"
     ]
    }
   },
@@ -484,11 +482,46 @@
    ]
   },
   {
-   "type": "compare",
+   "type": "plans",
    "id": "investment",
    "eyebrow": "Investment",
-   "title": "Two websites and 90 days of SEO, <span class=\"hl\">for $12,000 USD</span>",
-   "lede": "A loyalty discount for paying upfront. We want to keep building with you, and we expect more work together after this.",
+   "title": "$12,000 USD, <span class=\"hl\">paid in full by December 31</span>",
+   "lede": "Our loyalty rate for paying upfront, and it lands in this year’s books. Both websites, plus 90 days of SEO on each site, included. Your accountant can confirm the write-off.",
+   "items": [
+    {
+     "key": "A",
+     "label": "Paid in full · Recommended",
+     "rec": true,
+     "was": "$15,000 USD",
+     "save": "Save $3,000 USD",
+     "price": "$12,000 USD",
+     "per": "paid in full",
+     "title": "Both sites + 90 days of SEO each",
+     "items": [
+      "Both websites designed, built and launched",
+      "90 days of SEO on each site, a $9,000 USD value, included",
+      "Paid before December 31, 2026 for this year’s write-off"
+     ]
+    },
+    {
+     "key": "B",
+     "label": "Or in two payments",
+     "price": "$15,000 USD",
+     "per": "in two payments",
+     "title": "Same scope, standard terms",
+     "items": [
+      "$7,500 USD to start, $7,500 USD at launch",
+      "90 days of SEO on each site still included"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "id": "included",
+   "eyebrow": "What’s included",
+   "title": "$24,000 USD of work <span class=\"hl\">for $12,000 USD</span>",
+   "lede": "What it would normally cost, next to your rate.",
    "items": [
     {
      "title": "Two website builds",
@@ -522,81 +555,59 @@
    "note": "All prices in USD, plus any applicable taxes. Pass-throughs (fonts, images, domains and tools) are billed at cost with no markup. Paid in full before December 31, 2026, the build lands in this year’s books: your accountant can confirm the write-off."
   },
   {
-   "type": "plans",
-   "id": "pay",
-   "eyebrow": "How to pay",
-   "title": "Two ways <span class=\"hl\">to get started</span>",
-   "lede": "Both include both websites and 90 days of SEO on each site.",
+   "type": "path",
+   "id": "next",
+   "dark": true,
+   "eyebrow": "Next steps",
+   "title": "From yes <span class=\"hl\">to launch</span>",
    "items": [
-    {
-     "key": "A",
-     "label": "Option A · Recommended",
-     "rec": true,
-     "was": "$15,000 USD",
-     "save": "Save $3,000 USD",
-     "price": "$12,000 USD",
-     "per": "paid in full",
-     "title": "Paid upfront",
-     "items": [
-      "Both websites built and launched",
-      "90 days of SEO on each site, a $9,000 USD value, included",
-      "Loyalty discount for paying in full at the start"
-     ]
-    },
-    {
-     "key": "B",
-     "label": "Option B",
-     "price": "$15,000 USD",
-     "per": "in two payments",
-     "title": "Standard terms",
-     "items": [
-      "Both websites built and launched",
-      "90 days of SEO on each site, included",
-      "$7,500 USD to start and $7,500 USD at launch"
-     ]
-    }
-   ]
-  },
-  {
-   "type": "work",
-   "id": "work",
-   "eyebrow": "Our work",
-   "title": "Businesses <span class=\"hl\">we help grow</span>",
-   "lede": "Hear it straight from the owners. Full case studies at shephard.ai, and references are available on request.",
-   "relevant": [],
-   "more": [
-    "leading-edge",
-    "rentatee",
-    "mag-solar",
-    "beach-grove"
-   ],
-   "videos": [
-    "square-one",
-    "mag-roofing",
-    "arc-oak"
+    [
+     "Approve",
+     "Tap “Approve and start” below, or tell Kyle at our meeting."
+    ],
+    [
+     "Pay",
+     "Invoice the same day. Paid by December 31 for this year."
+    ],
+    [
+     "Onboarding",
+     "One form per site, up to 1 hour each."
+    ],
+    [
+     "Homepages in 14 days",
+     "Two directions for each site: flourish and super flourish."
+    ],
+    [
+     "Launch",
+     "Both sites live at the end of January 2027."
+    ]
    ]
   },
   {
    "type": "respond",
    "id": "respond",
-   "eyebrow": "Next steps",
-   "title": "Where would you <span class=\"hl\">like to go from here?</span>",
-   "lede": "Pick one. It goes straight to Kyle, and there is no wrong answer.",
-   "yesNext": "Kyle will send the agreement and invoice, and Mehar will send both onboarding forms (cc Peter) within one business day.",
-   "steps": [
-    [
-     "Say yes",
-     "Choose paid in full or two payments. Paid before December 31 lands in this year."
+   "eyebrow": "Ready when you are",
+   "title": "Approve <span class=\"hl\">and start</span>",
+   "lede": "It goes straight to Kyle.",
+   "yesNext": "Kyle will send the invoice and agreement the same day, and Mehar will send both onboarding forms (cc Peter) within one business day.",
+   "confirm": {
+    "yes": "Approve and start",
+    "yesSub": "Lock it in. Invoice and onboarding forms follow.",
+    "talk": "Questions? Let’s talk",
+    "talkSub": "Anything to go over before you approve.",
+    "yesTitle": "Great. How would you like to pay?",
+    "yesButton": "Approve and send to Kyle",
+    "yesChoice": "Approve and start",
+    "talkChoice": "Questions, let's talk",
+    "yesDone": [
+     "Approved. Let’s get to work.",
+     "Kyle will send the invoice and agreement today, and Mehar will send the onboarding forms within one business day."
     ],
-    [
-     "Onboarding",
-     "Fill in one form per site."
-    ],
-    [
-     "Homepages in 14 days",
-     "Two directions for each site, then we build."
+    "talkDone": [
+     "Got it. Talk soon.",
+     "Kyle will reach out to find a time."
     ]
-   ]
+   }
   }
  ]
 }

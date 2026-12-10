@@ -87,6 +87,7 @@
         if(choice==="Let's do this"){t.textContent='Fantastic. Let’s get to work.';x.textContent='Kyle has your choice and will send the agreement and access checklist within one business day.'}
         else if(choice==="Let's review it together"){t.textContent='Perfect. Talk soon.';x.textContent='Kyle will reach out to lock in a time to walk through the proposal together.'}
         else{t.textContent='Thank you for the honest feedback.';x.textContent='Kyle will read every word. If you asked for a revised version, it will be on its way.'}
+        if(form.dataset.doneTitle){t.textContent=form.dataset.doneTitle;x.textContent=form.dataset.doneText||''}
         if(!res.delivered)x.textContent+=' (Your email app opened with your response, just press send.)';
         done.scrollIntoView({behavior:'smooth',block:'center'});
       })
