@@ -54,6 +54,10 @@
    "Research"
   ],
   [
+   "offer",
+   "Offer"
+  ],
+  [
    "offerings",
    "Offerings"
   ],
@@ -125,6 +129,13 @@
      "“The recruiting firm built by operators”, with a 6-month guarantee",
      "National firm: 9 industries, Vancouver office page",
      "9 offices across Canada, 19 practice areas"
+    ],
+    [
+     "Offer to employers",
+     "0% fees upfront, pay only on success. Not stated on the homepage",
+     "6-month guarantee, repeated across the site",
+     "None stated on the page we checked",
+     "None stated on the page we checked"
     ],
     [
      "How employers get in touch",
@@ -202,6 +213,32 @@
     ]
    ],
    "pull": "Your Google reviews are already strong. Right now employers can’t see them on your website."
+  },
+  {
+   "type": "cards",
+   "id": "offer",
+   "eyebrow": "Your offer",
+   "title": "0% upfront. <span class=\"hl\">Pay only on success.</span>",
+   "lede": "Employers take no risk with MEDA, and today almost nobody knows it. That offer becomes the headline of every ad and of the landing page.",
+   "cols": 3,
+   "items": [
+    [
+     "0️⃣",
+     "Nothing to pay upfront",
+     "Employers pay no fees until the right person is in the seat. It removes the biggest reason a hiring manager delays the first call."
+    ],
+    [
+     "🤝",
+     "Paid on results, like us",
+     "You only get paid when you place someone. Our 15% commission works the same way: we earn more only when you place more people."
+    ],
+    [
+     "🛡️",
+     "Do you guarantee placements?",
+     "A question for Megan. Goldbeck leads with a 6-month guarantee. If MEDA guarantees its placements, putting that next to 0% upfront makes MEDA the lowest-risk choice in Vancouver."
+    ]
+   ],
+   "pull": "The ad writes itself: “0% upfront. Pay only when we place the right person.” Add “Guaranteed” and it’s stronger still."
   },
   {
    "type": "table",
