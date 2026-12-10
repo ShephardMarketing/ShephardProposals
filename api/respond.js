@@ -13,6 +13,8 @@ function cookie(req, name) {
   const m = raw.split(/;\s*/).find((c) => c.startsWith(name + '='));
   return m ? decodeURIComponent(m.slice(name.length + 1)) : null;
 }
+// Keep in sync with PASSCODE_ALIASES in middleware.js (short slug -> env suffix).
+const PASSCODE_ALIASES = { meda: 'MEDA_AGENCY' };
 const clean = (v) => String(v == null ? '' : Array.isArray(v) ? v.join(', ') : v).slice(0, 4000);
 
 module.exports = async (req, res) => {
@@ -20,7 +22,7 @@ module.exports = async (req, res) => {
   const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : req.body || {};
   const slug = String(body.slug || '');
   if (!/^[a-z0-9-]+$/.test(slug)) return res.status(400).json({ error: 'bad slug' });
-  const secret = process.env['PASSCODE_' + slug.toUpperCase().replace(/-/g, '_')];
+  const secret = process.env['PASSCODE_' + (PASSCODE_ALIASES[slug] || slug.toUpperCase().replace(/-/g, '_'))];
   // Only visitors who unlocked this proposal can respond to it.
   if (!secret || cookie(req, 'sm_' + slug) !== token(secret)) return res.status(401).json({ error: 'locked' });
 
