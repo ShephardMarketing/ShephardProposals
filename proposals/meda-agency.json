@@ -1,0 +1,284 @@
+{
+ "slug": "meda-agency",
+ "client": "MEDA Agency",
+ "contact": "Megan Dalton",
+ "date": "December 2026",
+ "title": "Growth partnership for MEDA Agency",
+ "partner": {
+  "name": "MEDA",
+  "mark": "https://medaagency.com/wp-content/uploads/2024/04/cropped-Favicon-1-270x270.webp"
+ },
+ "hero": {
+  "eyebrow": "Prepared for Megan Dalton",
+  "lines": [
+   "Beyond placement,",
+   "<span class=\"hl\">a steady pipeline.</span>"
+  ],
+  "lede": "MEDA finds the right talent at the right time. This plan puts the right companies in front of you just as consistently: ads, a booking page that converts, and content that keeps you top of mind.",
+  "meta": [
+   "<b>MEDA Agency</b> × Shephard Marketing",
+   "Prepared by Kyle Kiriakidis, Founder",
+   "December 2026",
+   "Confidential"
+  ],
+  "cardTitle": "The 90-day partnership",
+  "flow": [
+   [
+    "Set up and build",
+    "Days 1 to 30: landing page, tracking, automations, AI training"
+   ],
+   [
+    "Launch Meta ads",
+    "Ads drive your ideal client to book a call"
+   ],
+   [
+    "Show up everywhere",
+    "6 videos a month across five platforms"
+   ],
+   [
+    "Review at day 90",
+    "We look at results, compensation and terms together"
+   ]
+  ],
+  "ctaHref": "vision",
+  "cta2": "See the offer",
+  "cta2Href": "partnership"
+ },
+ "nav": [
+  [
+   "vision",
+   "Vision"
+  ],
+  [
+   "offerings",
+   "Offerings"
+  ],
+  [
+   "partnership",
+   "Partnership"
+  ],
+  [
+   "method",
+   "Method"
+  ],
+  [
+   "work",
+   "Our work"
+  ],
+  [
+   "respond",
+   "Get in touch"
+  ]
+ ],
+ "sections": [
+  {
+   "type": "cards",
+   "id": "vision",
+   "eyebrow": "The vision",
+   "title": "Built on people. <span class=\"hl\">Ready to scale.</span>",
+   "lede": "MEDA already does the hard part: eight years of placing talent that fits. The next step is a predictable way to book calls with the companies you most want to work with.",
+   "cols": 4,
+   "items": [
+    [
+     "🤝",
+     "Eight years of alignment",
+     "A full-service firm placing sales, leadership, operations, marketing, project and HR talent, up to C-suite teams."
+    ],
+    [
+     "🏢",
+     "Four core industries",
+     "Real estate, technology, healthcare and wellness across North America, with new sectors on the way."
+    ],
+    [
+     "🧠",
+     "The Meda Method™",
+     "Human insight paired with AI-driven tools. We bring the same thinking to how you win new clients."
+    ],
+    [
+     "🎯",
+     "One ideal client first",
+     "We pick one ICP together and build the page, the ads and the follow-up around it, then expand."
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "id": "offerings",
+   "eyebrow": "Our offerings",
+   "title": "Our typical rates, <span class=\"hl\">and what you pay</span>",
+   "lede": "What these services normally cost with Shephard Marketing, next to the rate we are offering MEDA for the first 90 days.",
+   "items": [
+    {
+     "title": "Meta ads",
+     "text": "Done-for-you Meta lead generation: strategy, creative, campaign builds, audiences and ongoing optimization. Plus 15% commission (see the partnership below).",
+     "was": "$5,000/month",
+     "now": "$3,000/month",
+     "tag": "Save $2,000/month"
+    },
+    {
+     "title": "Landing page",
+     "text": "A booking-system opt-in page optimized for conversion for one ICP, split tested for the duration of the Meta ads service.",
+     "was": "$5,000",
+     "now": "$3,000 one time",
+     "tag": "Save $2,000"
+    },
+    {
+     "title": "Social media content",
+     "text": "Typically 8 videos and 4 posts a month with filming every other month. For MEDA: one video and photo shoot every other month, 6 videos a month, posted on Facebook, Instagram, LinkedIn, YouTube and Google Business.",
+     "was": "$2,500/month",
+     "now": "Included",
+     "tag": "On us · $2,000 value",
+     "free": true
+    },
+    {
+     "title": "AI training and automations",
+     "text": "AI training for your team, plus a one-time setup of automations and email/text drips so every lead is followed up.",
+     "now": "Included",
+     "tag": "Included",
+     "free": true
+    }
+   ],
+   "total": {
+    "label": "Our fees for the first 90 days",
+    "was": "$27,500",
+    "now": "$12,000"
+   },
+   "note": "Typical: 3 months of Meta ads at $5,000, a $5,000 landing page and 3 months of social at $2,500. MEDA: 3 months at $3,000 plus the $3,000 landing page. Both exclude ad spend and the 15% commission."
+  },
+  {
+   "type": "plans",
+   "id": "partnership",
+   "eyebrow": "The partnership",
+   "title": "The 90-day offer <span class=\"hl\">for Megan</span>",
+   "lede": "A 90-day term. The first 30 days are setup and build. After 90 days we review compensation and terms together.",
+   "items": [
+    {
+     "key": "MEDA",
+     "label": "For Megan · 90-day term",
+     "rec": true,
+     "was": "$7,500/month",
+     "save": "Partner rate",
+     "price": "$3,000",
+     "per": "/month + $3,000 ad spend + 15% commission",
+     "title": "Meta ads, landing page, content and AI",
+     "items": [
+      "Meta ads managed for you: $3,000/month",
+      "Ad spend: $3,000/month",
+      "15% commission, paid net 15 in the following month from the cash collected",
+      "Landing page: $3,000 one time. Booking system opt-in, optimized for conversion for one ICP",
+      "AI training for your team",
+      "One-time setup of automations and drips",
+      "Thrown in: one video/photo shoot every other month, 6 videos a month, valued at $2,000",
+      "Posted on Facebook, Instagram, LinkedIn, YouTube and Google Business"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "dark": true,
+   "eyebrow": "People and technology",
+   "title": "Intelligent marketing, <span class=\"hl\">powered by your team</span>",
+   "lede": "The same idea as the Meda Method™: good people, made faster by the right tools.",
+   "cols": 3,
+   "items": [
+    [
+     "📅",
+     "A page that books calls",
+     "One clear offer for one ideal client, with the booking system built in. We split test it for as long as the ads run."
+    ],
+    [
+     "⚙️",
+     "Follow-up on autopilot",
+     "Automations and drips set up once, so every opt-in gets a timely, personal follow-up."
+    ],
+    [
+     "🤖",
+     "AI your team actually uses",
+     "Hands-on AI training so your recruiters save time on outreach, content and admin."
+    ]
+   ]
+  },
+  {
+   "type": "timeline",
+   "id": "method",
+   "eyebrow": "Our method",
+   "title": "A smarter way to <span class=\"hl\">win new clients</span>",
+   "lede": "Ninety days, in three steps.",
+   "phases": [
+    {
+     "tag": "Days 1 to 30",
+     "title": "Set up and build",
+     "items": [
+      "Kickoff: choose the one ICP and the offer",
+      "Landing page with booking system built",
+      "Meta pixel, tracking and ad account set up",
+      "Automations and drips set up",
+      "AI training for your team",
+      "First video and photo shoot"
+     ]
+    },
+    {
+     "tag": "Days 31 to 60",
+     "title": "Launch and learn",
+     "items": [
+      "Meta ads live at $3,000/month ad spend",
+      "Landing page split test running",
+      "6 videos a month posted across all five platforms",
+      "Booked calls tracked from ad to cash collected"
+     ]
+    },
+    {
+     "tag": "Days 61 to 90",
+     "title": "Optimize and review",
+     "items": [
+      "Scale what books calls, cut what doesn’t",
+      "Second shoot",
+      "Day 90: review results, compensation and terms together"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "work",
+   "id": "work",
+   "eyebrow": "Our work",
+   "title": "Businesses <span class=\"hl\">we help grow</span>",
+   "lede": "Hear it straight from the owners. Full case studies at shephard.ai, and references are available on request.",
+   "relevant": [],
+   "more": [
+    "leading-edge",
+    "rentatee",
+    "mag-solar",
+    "beach-grove"
+   ],
+   "videos": [
+    "square-one",
+    "mag-roofing",
+    "arc-oak"
+   ]
+  },
+  {
+   "type": "respond",
+   "id": "respond",
+   "eyebrow": "Get in touch",
+   "title": "Where would you <span class=\"hl\">like to go from here?</span>",
+   "lede": "Pick one. It goes straight to Kyle, and there is no wrong answer.",
+   "yesNext": "Kyle will send the agreement and an access checklist (Meta Business Suite, website and booking tools) within one business day, so setup can start right away.",
+   "steps": [
+    [
+     "Say yes",
+     "Confirm the 90-day partnership."
+    ],
+    [
+     "Share access",
+     "Meta Business Suite, your website and your booking and CRM tools."
+    ],
+    [
+     "Kickoff",
+     "Pick the ICP together. Days 1 to 30 of setup and build begin."
+    ]
+   ]
+  }
+ ]
+}
