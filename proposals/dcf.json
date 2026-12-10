@@ -188,7 +188,7 @@
    "id": "build",
    "eyebrow": "The build · DCF Exchange",
    "title": "dcfexchange.com, <span class=\"hl\">the private club</span>",
-   "lede": "About five pages. Final sitemap comes from your onboarding form.",
+   "lede": "About five pages, plus room for one more.* Final sitemap comes from your onboarding form.",
    "head": [
     "Page",
     "What it does",
@@ -220,13 +220,14 @@
      "You, the team, partners such as GoldStar Trust, and how to reach you",
      "Everyone"
     ]
-   ]
+   ],
+   "note": "* One extra page per site is included in this price, in case anything comes up."
   },
   {
    "type": "table",
    "eyebrow": "The build · Secondary Annuities",
    "title": "secondaryannuities.com, <span class=\"hl\">the public course</span>",
-   "lede": "About five pages, plus the content we move in from your older sites.",
+   "lede": "About five pages, plus room for one more,* and the content we move in from your older sites.",
    "head": [
     "Page",
     "What it does",
@@ -258,7 +259,8 @@
      "Who you are, why Montana, and a 1-on-1 booking form on the same domain",
      "Investors"
     ]
-   ]
+   ],
+   "note": "* One extra page per site is included in this price, in case anything comes up."
   },
   {
    "type": "cards",
@@ -416,7 +418,7 @@
     "items": [
      "The portal, logins, database and inventory system (Nexxt Ideas)",
      "CRM setup or migration",
-     "Pages beyond the core pages above. A new page is a change order",
+     "Pages beyond the core pages and the one extra page per site. A new page after that is a change order",
      "Photo or video shoots",
      "Legal review of how the asset is described"
     ]
@@ -458,7 +460,7 @@
    "id": "plan",
    "eyebrow": "Timeline",
    "title": "From kickoff <span class=\"hl\">to two live sites</span>",
-   "start": "Target launch: end of January 2027",
+   "start": "Target launch: end of January 2027, with a 7-day break over Christmas built in",
    "phases": [
     {
      "tag": "Week 1",
@@ -484,6 +486,7 @@
      "tag": "Through January",
      "title": "Build and launch",
      "items": [
+      "We’re closed for 7 days over Christmas. The January date already allows for it",
       "Remaining pages for both sites",
       "Content moved in, redirects set up",
       "Login and inventory screens ready for the portal",
@@ -525,7 +528,7 @@
    "id": "investment",
    "eyebrow": "Investment",
    "title": "$12,000 USD, <span class=\"hl\">paid in full by December 31</span>",
-   "lede": "Our loyalty rate for paying upfront, and it lands in this year’s books. Both websites, plus 90 days of SEO on each site, included. Your accountant can confirm the write-off.",
+   "lede": "Our loyalty rate for paying upfront, and it lands in this year’s books. Both websites, plus 90 days of SEO on each site, included. Your accountant can confirm the write-off. * One extra page per site is included in this price, in case anything comes up.",
    "items": [
     {
      "key": "A",
@@ -537,7 +540,7 @@
      "per": "paid in full",
      "title": "Both sites + 90 days of SEO each",
      "items": [
-      "Both websites designed, built and launched",
+      "Both websites designed, built and launched, with room for one extra page per site*",
       "90 days of SEO on each site, a $9,000 USD value, included",
       "Paid before December 31, 2026 for this year’s write-off",
       "Ongoing care after launch: $300 USD/month per site"
@@ -550,6 +553,7 @@
      "per": "in two payments",
      "title": "Same scope, standard terms",
      "items": [
+      "Same scope, including one extra page per site*",
       "$7,500 USD to start, $7,500 USD at launch",
       "90 days of SEO on each site still included",
       "Ongoing care after launch: $300 USD/month per site"
@@ -566,7 +570,7 @@
    "items": [
     {
      "title": "Two website builds",
-     "text": "dcfexchange.com for advisors and secondaryannuities.com for investors, on one shared design system, launched together.",
+     "text": "dcfexchange.com for advisors and secondaryannuities.com for investors, on one shared design system, launched together. Room for one extra page per site included.*",
      "was": "$15,000 USD",
      "now": "$12,000 USD",
      "tag": "Paid in full · save $3,000 USD"
@@ -599,7 +603,7 @@
     "was": "$24,000 USD",
     "now": "$12,000 USD"
    },
-   "note": "Total covers the builds and SEO. Care is billed monthly from launch. All prices in USD, plus any applicable taxes. Pass-throughs (fonts, images, domains and tools) are billed at cost with no markup. Paid in full before December 31, 2026, the build lands in this year’s books: your accountant can confirm the write-off."
+   "note": "* One extra page per site is included in this price, in case anything comes up. Total covers the builds and SEO. Care is billed monthly from launch. All prices in USD, plus any applicable taxes. Pass-throughs (fonts, images, domains and tools) are billed at cost with no markup. Paid in full before December 31, 2026, the build lands in this year’s books: your accountant can confirm the write-off."
   },
   {
    "type": "path",
