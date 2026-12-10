@@ -24,9 +24,12 @@ const R = {
   }).join('')}</tbody></table></div>` + note(s) + pull(s)),
   split: (s) => sec(s, `<div class="split stagger">${[s.left, s.right].map((c) => `<div class="card"><h3>${c.title}</h3>${list(c.items, c.x)}</div>`).join('')}</div>`),
   path: (s) => sec(s, `<div class="path"><div class="bar"></div>${s.items.map(([t, p], i) => `<div class="p"><div class="dot">${i + 1}</div><h3>${t}</h3><p>${p}</p></div>`).join('')}</div>`),
-  timeline: (s) => sec(s, `<div class="timeline">${s.phases.map((p) => `<div class="phase"><div class="fill"></div><div class="tag">${p.tag}</div><h3>${p.title}</h3>${list(p.items)}</div>`).join('')}</div>${s.start ? `<div class="reveal"><span class="start-chip"><i></i>${s.start}</span></div>` : ''}`),
+  timeline: (s) => sec(s, `<div class="timeline n${s.phases.length}">${s.phases.map((p) => `<div class="phase"><div class="fill"></div><div class="tag">${p.tag}</div><h3>${p.title}</h3>${list(p.items)}</div>`).join('')}</div>${s.start ? `<div class="reveal"><span class="start-chip"><i></i>${s.start}</span></div>` : ''}`),
   steps: (s) => sec(s, `<div class="steps stagger">${s.items.map(([t, p]) => `<div class="card"><h3>${t}</h3><p>${p}</p></div>`).join('')}</div>` + pull(s)),
-  plans: (s) => sec(s, `<div class="plans n${s.items.length} stagger">${s.items.map((p) => `<div class="plan${p.rec ? ' rec' : ''}"><div class="k">${p.label}</div><div class="price">${p.price}<small> ${p.per}</small></div><h3>${p.title}</h3>${list(p.items)}</div>`).join('')}</div>`),
+  compare: (s) => sec(s, `<div class="compare stagger">${s.items.map((it) => `<div class="cmp${it.free ? ' free' : ''}"><div class="cmp-main"><h3>${it.title}</h3><p>${it.text}</p></div><div class="cmp-price">${it.was ? `<del>${it.was}</del>` : ''}<div class="now">${it.now}</div>${it.tag ? `<span class="save">${it.tag}</span>` : ''}</div></div>`).join('')}</div>` +
+    (s.total ? `<div class="cmp-total reveal"><span>${s.total.label}</span><del>${s.total.was}</del><b>${s.total.now}</b></div>` : '') + note(s) + pull(s)),
+  prose: (s) => sec(s, `<div class="prose reveal">${s.paras.map((t) => `<p>${t}</p>`).join('')}</div>${s.sign ? `<p class="sign reveal">${s.sign}</p>` : ''}`),
+  plans: (s) => sec(s, `<div class="plans n${s.items.length} stagger">${s.items.map((p) => `<div class="plan${p.rec ? ' rec' : ''}"><div class="k">${p.label}</div>${p.was ? `<div class="was"><del>${p.was}</del>${p.save ? ` <span class="save">${p.save}</span>` : ''}</div>` : ''}<div class="price">${p.price}<small> ${p.per}</small></div><h3>${p.title}</h3>${list(p.items)}</div>`).join('')}</div>`),
   payback: (s) => {
     const parts = [];
     s.items.forEach((it, i) => {
@@ -109,6 +112,9 @@ ${s.more && s.more.length ? `<div class="grid g4 stagger" style="margin-top:20px
 function page(p) {
   const nav = (p.nav || []).map(([id, l]) => `<a href="#${id}">${l}</a>`).join('');
   const h = p.hero;
+  const pt = p.partner;
+  const ptLogo = pt ? (pt.logo ? `<span class="pt"><img class="pt-logo" src="${esc(pt.logo)}" alt="${esc(pt.name)}"></span>` : `<span class="pt">${pt.mark ? `<img class="pt-mark" src="${esc(pt.mark)}" alt="" onerror="this.remove()">` : ''}<span class="pt-word">${esc(pt.name)}</span></span>`) : '';
+  const lockup = pt ? `<div class="lockup"><img src="${agency.logo}" alt="${esc(agency.name)}"><span class="x">×</span>${ptLogo}</div>` : '';
   return `<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -118,17 +124,17 @@ function page(p) {
 <meta property="og:title" content="${esc(strip(p.title))}"><meta property="og:description" content="A private proposal from ${esc(agency.name)}.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/video.css">
-</head><body data-slug="${esc(p.slug)}" data-client="${esc(p.client)}" data-email="${esc(agency.email)}">
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/video.css">${p.fonts ? `<link href="${esc(p.fonts)}" rel="stylesheet">` : ''}${p.theme ? `<link rel="stylesheet" href="/assets/themes/${esc(p.theme)}.css">` : ''}
+</head><body class="${pt ? 'has-partner' : ''}${p.theme ? ' theme-' + esc(p.theme) : ''}" data-slug="${esc(p.slug)}" data-client="${esc(p.client)}" data-email="${esc(agency.email)}">
 <div class="progress"></div>
 <header class="nav"><div class="wrap">
-  <a class="brand" href="#top"><img src="${agency.logo}" alt="${esc(agency.name)}" onerror="this.replaceWith(document.createTextNode('${esc(agency.name)}'))"></a>
+  <a class="brand" href="#top"><img src="${agency.logo}" alt="${esc(agency.name)}" onerror="this.replaceWith(document.createTextNode('${esc(agency.name)}'))">${pt ? `<span class="x">×</span>${ptLogo}` : ''}</a>
   <nav class="nav-links">${nav}</nav>
   <a class="btn btn-primary" href="#respond">Respond</a>
 </div></header>
 <main id="top">
 <section class="hero"><div class="blob a"></div><div class="blob b"></div><div class="wrap hero-grid">
-  <div><span class="eyebrow">${h.eyebrow}</span>
+  <div>${lockup}<span class="eyebrow">${h.eyebrow}</span>
   <h1>${h.lines.map((l) => `<span class="line"><span>${l}</span></span>`).join('')}</h1>
   <p class="lede">${h.lede}</p>
   <div class="hero-cta"><a class="btn btn-primary" href="#${p.hero.ctaHref || (p.nav && p.nav[0] && p.nav[0][0]) || 'respond'}">Read the proposal</a><a class="btn btn-ghost" href="#${p.hero.cta2Href || 'investment'}">${p.hero.cta2 || 'See the investment'}</a></div>
@@ -146,8 +152,10 @@ const dir = path.join(__dirname, 'proposals');
 for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.json'))) {
   const p = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
   if (!/^[a-z0-9-]+$/.test(p.slug)) throw new Error('Bad slug in ' + f);
-  const out = path.join(__dirname, 'public', p.slug);
+  // An optional variant renders a second design of the same proposal at /<slug>/<variant>/ (same passcode).
+  if (p.variant && !/^[a-z0-9-]+$/.test(p.variant)) throw new Error('Bad variant in ' + f);
+  const out = path.join(__dirname, 'public', p.slug, p.variant || '');
   fs.mkdirSync(out, { recursive: true });
   fs.writeFileSync(path.join(out, 'index.html'), page(p));
-  console.log('built /' + p.slug + '/');
+  console.log('built /' + p.slug + '/' + (p.variant ? p.variant + '/' : ''));
 }

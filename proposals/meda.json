@@ -1,0 +1,497 @@
+{
+ "slug": "meda",
+ "client": "MEDA Agency",
+ "contact": "Megan Dalton",
+ "date": "December 2026",
+ "title": "Growth partnership for MEDA Agency",
+ "partner": {
+  "name": "MEDA",
+  "logo": "/assets/clients/meda-wordmark.png"
+ },
+ "hero": {
+  "eyebrow": "Prepared for Megan Dalton",
+  "lines": [
+   "Beyond placement,",
+   "<span class=\"hl\">a steady pipeline.</span>"
+  ],
+  "lede": "MEDA finds the right talent at the right time. This plan puts the right companies in front of you just as consistently: ads, a booking page that converts, and content that keeps you top of mind.",
+  "meta": [
+   "<b>MEDA Agency</b> × Shephard Marketing",
+   "Prepared by Kyle Kiriakidis, Founder",
+   "December 2026",
+   "Confidential"
+  ],
+  "cardTitle": "The 90-day partnership",
+  "flow": [
+   [
+    "Set up and build",
+    "Days 1 to 30: landing page, tracking, automations, AI training"
+   ],
+   [
+    "Launch Meta ads",
+    "Ads drive your ideal client to book a call"
+   ],
+   [
+    "Show up everywhere",
+    "6 videos a month across five platforms"
+   ],
+   [
+    "Review at day 90",
+    "We look at results, compensation and terms together"
+   ]
+  ],
+  "ctaHref": "vision",
+  "cta2": "See the offer",
+  "cta2Href": "partnership"
+ },
+ "nav": [
+  [
+   "vision",
+   "Vision"
+  ],
+  [
+   "research",
+   "Research"
+  ],
+  [
+   "offer",
+   "Your offer"
+  ],
+  [
+   "offerings",
+   "Pricing"
+  ],
+  [
+   "partnership",
+   "Partnership"
+  ],
+  [
+   "method",
+   "Method"
+  ],
+  [
+   "work",
+   "Our work"
+  ],
+  [
+   "respond",
+   "Get in touch"
+  ]
+ ],
+ "sections": [
+  {
+   "type": "cards",
+   "id": "vision",
+   "eyebrow": "The vision",
+   "title": "Built on people. <span class=\"hl\">Ready to scale.</span>",
+   "lede": "MEDA already does the hard part: eight years of placing talent that fits. The next step is a predictable way to book calls with the companies you most want to work with.",
+   "cols": 4,
+   "items": [
+    [
+     "🤝",
+     "Eight years of alignment",
+     "A full-service firm placing sales, leadership, operations, marketing, project and HR talent, up to C-suite teams."
+    ],
+    [
+     "🏢",
+     "Four core industries",
+     "Real estate, technology, healthcare and wellness across North America, with new sectors on the way."
+    ],
+    [
+     "🧠",
+     "The Meda Method™",
+     "Human insight paired with AI-driven tools. We bring the same thinking to how you win new clients."
+    ],
+    [
+     "🎯",
+     "One ideal client first",
+     "We pick one ICP together and build the page, the ads and the follow-up around it, then expand."
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "id": "research",
+   "eyebrow": "Competitor snapshot",
+   "title": "What other Vancouver recruiters <span class=\"hl\">are doing</span>",
+   "lede": "Three firms competing for the same Vancouver employers, compared on their websites, Meta ads and social channels. Checked December 10, 2026.",
+   "head": [
+    "",
+    "MEDA",
+    "Goldbeck Recruiting",
+    "Aplin",
+    "Summit Search Group"
+   ],
+   "rows": [
+    [
+     "Website message",
+     "“Beyond placement, we find alignment.”",
+     "“The recruiting firm built by operators”, with a 6-month guarantee",
+     "National firm: 9 industries, Vancouver office page",
+     "9 offices across Canada, 19 practice areas"
+    ],
+    [
+     "Offer to employers",
+     "0% fees upfront, pay only on success. Not stated on the homepage",
+     "6-month guarantee, repeated across the site",
+     "None stated on the page we checked",
+     "None stated on the page we checked"
+    ],
+    [
+     "How employers get in touch",
+     "Contact form: name, email, short intro",
+     "“Get a Quote” and “Start Your Search” buttons, plus a newsletter",
+     "Free salary guides and checklists in exchange for contact details, plus job alerts",
+     "Inquiry form and job alerts"
+    ],
+    [
+     "After the form",
+     "No booking step and no next step stated",
+     "Quote form: name, company, email, phone, role, salary. No booking step and no next step stated",
+     "Employer form, then “a specialized consultant will contact you”. No booking step",
+     "Contact form, then “the right person will get back to you”. No booking step"
+    ],
+    [
+     "Content",
+     "None",
+     "Insights hub: labour reports, white papers",
+     "Blog, industry news, resource centre",
+     "News and resources"
+    ],
+    [
+     "Reviews and proof",
+     "None shown on medaagency.com",
+     "“4.8 on Google, 200+ reviews”, BBB A+, Forbes award, 2 client quotes. Source: goldbeck.com’s own claims",
+     "Reviews hosted on GreatRecruiters (linked from aplin.com) and a Best Managed Companies award",
+     "6 client testimonials on its Vancouver page"
+    ],
+    [
+     "Meta ads running",
+     "None found",
+     "<b>29 active ads</b>: “Get The Right Hire In Place”",
+     "None found",
+     "None found"
+    ],
+    [
+     "Social channels linked",
+     "Instagram, LinkedIn",
+     "None linked from the site (has Facebook, X, LinkedIn)",
+     "LinkedIn, Instagram, Facebook, X, YouTube",
+     "LinkedIn, X, Facebook"
+    ],
+    [
+     "Video on the site",
+     "None",
+     "None",
+     "None",
+     "None"
+    ]
+   ],
+   "note": "Sources, checked December 10, 2026: each firm’s own website (homepage, Vancouver page and contact or quote form) and the Meta Ad Library (Canada, active ads). Review figures are what each firm claims on its own site; we did not verify them on Google. We read each form but did not submit it, so a booking step that only appears after submitting would not show here. “None found” means a keyword search of the Ad Library turned up nothing.",
+   "pull": "Not one of these firms lets an employer book a call. Every form ends with a wait for someone to get back to you. MEDA can be the only recruiter in Vancouver where a hiring manager picks a time on the spot."
+  },
+  {
+   "type": "cards",
+   "dark": true,
+   "eyebrow": "What this means for MEDA",
+   "title": "The gaps are <span class=\"hl\">wide open</span>",
+   "cols": 3,
+   "items": [
+    [
+     "📣",
+     "Only one firm is advertising",
+     "Goldbeck is the only one of the three running Meta ads, and every ad carries the same general message: “Get The Right Hire In Place”. Nobody is speaking directly to real estate, tech, healthcare or wellness employers."
+    ],
+    [
+     "🎥",
+     "Nobody uses video",
+     "None of the four sites has video. Six videos a month puts Megan and the team in front of employers before the first call."
+    ],
+    [
+     "📅",
+     "Be the only one with instant booking",
+     "Goldbeck, Aplin and Summit all end with a form and a wait. Our landing page lets employers book a call with MEDA the moment they’re ready, while the competitors are still promising to get back to them."
+    ]
+   ],
+   "pull": "Whatever proof MEDA has, from Google reviews to client results, employers can’t see any of it on your website today."
+  },
+  {
+   "type": "cards",
+   "id": "offer",
+   "eyebrow": "Your offer",
+   "title": "0% upfront. <span class=\"hl\">Pay only on success.</span>",
+   "lede": "Employers take no risk with MEDA, and today almost nobody knows it. That offer becomes the headline of every ad and of the landing page.",
+   "cols": 3,
+   "items": [
+    [
+     "0️⃣",
+     "Nothing to pay upfront",
+     "Employers pay no fees until the right person is in the seat. It removes the biggest reason a hiring manager delays the first call."
+    ],
+    [
+     "🤝",
+     "Paid on results, like us",
+     "You only get paid when you place someone. Our 15% commission works the same way: we earn more only when you place more people."
+    ],
+    [
+     "🛡️",
+     "Do you guarantee placements?",
+     "A question for Megan. Goldbeck leads with a 6-month guarantee. If MEDA guarantees its placements, putting that next to 0% upfront makes MEDA the lowest-risk choice in Vancouver."
+    ]
+   ],
+   "pull": "The ad writes itself: “0% upfront. Pay only when we place the right person.” Add “Guaranteed” and it’s stronger still."
+  },
+  {
+   "type": "table",
+   "eyebrow": "SEO snapshot",
+   "title": "medaagency.com, <span class=\"hl\">at a glance</span>",
+   "lede": "A quick check of the homepage on December 10, 2026. It doesn’t include keyword rankings.",
+   "head": [
+    "Check",
+    "What we found",
+    "Rating"
+   ],
+   "rows": [
+    [
+     "Page title",
+     "“Meda Agency | Your connectors to top talent”. No service or city words people search for, like “recruitment agency Vancouver”",
+     "<span class=\"pill mid\">Needs work</span>"
+    ],
+    [
+     "Meta description",
+     "Mentions only “technology staffing”. Real estate, healthcare, wellness and Vancouver are missing",
+     "<span class=\"pill mid\">Needs work</span>"
+    ],
+    [
+     "Headings",
+     "Two H1 headings (“MEDA” and the tagline) and no H2s. Section titles are styled text, so Google doesn’t read them as headings",
+     "<span class=\"pill bad\">Big gap</span>"
+    ],
+    [
+     "Pages",
+     "One page plus Opportunities. No pages for services, industries or cities, so there is little for Google to rank",
+     "<span class=\"pill bad\">Big gap</span>"
+    ],
+    [
+     "Content",
+     "About 420 words and no blog or insights",
+     "<span class=\"pill bad\">Big gap</span>"
+    ],
+    [
+     "Images",
+     "10 images, and none of them have alt text",
+     "<span class=\"pill bad\">Big gap</span>"
+    ],
+    [
+     "Local signals",
+     "No address, city or phone number on the site. BBB lists 216-525 Seymour St and other listings show 201-525 Seymour St. Mismatches weaken local rankings",
+     "<span class=\"pill bad\">Big gap</span>"
+    ],
+    [
+     "Structured data",
+     "None. Google has no business details, reviews or team info to show in results",
+     "<span class=\"pill mid\">Needs work</span>"
+    ],
+    [
+     "Social links",
+     "The LinkedIn link goes to the Philippines version of LinkedIn (ph.linkedin.com)",
+     "<span class=\"pill mid\">Needs work</span>"
+    ]
+   ],
+   "pull": "Most of these are quick fixes. The new landing page will get all of them right from day one, and we can quote a fix for the main site separately."
+  },
+  {
+   "type": "compare",
+   "id": "offerings",
+   "eyebrow": "Our offerings",
+   "title": "Our typical rates, <span class=\"hl\">and what you pay</span>",
+   "lede": "What these services normally cost with Shephard Marketing, next to the rate we are offering MEDA for the first 90 days.",
+   "items": [
+    {
+     "title": "Meta ads",
+     "text": "Done-for-you Meta lead generation: strategy, creative, campaign builds, audiences and ongoing optimization. Plus 15% commission on deals closed from the leads our ads and social media bring in, so we only earn more when you place more people.",
+     "was": "$5,000/month",
+     "now": "$3,000/month",
+     "tag": "Save $2,000/month"
+    },
+    {
+     "title": "Landing page",
+     "text": "A booking-system opt-in page optimized for conversion for one ICP, split tested for the duration of the Meta ads service.",
+     "was": "$5,000",
+     "now": "$3,000 one time",
+     "tag": "Save $2,000"
+    },
+    {
+     "title": "Social media content",
+     "text": "Typically 8 videos and 4 posts a month with filming every other month. For MEDA: one video and photo shoot every other month, 6 videos a month, posted on Facebook, Instagram, LinkedIn, YouTube and Google Business.",
+     "was": "$2,500/month",
+     "now": "Included",
+     "tag": "On us · $2,000/month value",
+     "free": true
+    },
+    {
+     "title": "AI training and automations",
+     "text": "AI training for your team, plus a one-time setup of automations, including one drip that nurtures leads who don’t book a call until they do. More drips are built at our discretion.",
+     "now": "Included",
+     "tag": "On us · $1,500 value",
+     "free": true,
+     "was": "$1,500"
+    }
+   ],
+   "total": {
+    "label": "Our fees for the first 90 days",
+    "was": "$29,000",
+    "now": "$12,000"
+   },
+   "note": "Typical: 3 months of Meta ads at $5,000, a $5,000 landing page, 3 months of social at $2,500 and $1,500 for AI training and automation setup. MEDA: 3 months at $3,000 plus the $3,000 landing page. Both exclude ad spend and the 15% commission."
+  },
+  {
+   "type": "plans",
+   "id": "partnership",
+   "eyebrow": "The partnership",
+   "title": "The 90-day offer <span class=\"hl\">for Megan</span>",
+   "lede": "A 90-day term. The first 30 days are setup and build. After 90 days we review compensation and terms together.",
+   "items": [
+    {
+     "key": "MEDA",
+     "label": "For Megan · 90-day term",
+     "rec": true,
+     "was": "$7,500/month",
+     "save": "Partner rate",
+     "price": "$3,000",
+     "per": "/month + $3,000 ad spend + 15% commission",
+     "title": "Meta ads, landing page, content and AI",
+     "items": [
+      "Meta ads managed for you: $3,000/month",
+      "Ad spend: $3,000/month",
+      "15% commission on deals closed (people placed in your clients’ teams) from leads that come through our Meta ads or social media. That includes anyone who tells you they saw our ads or posts and reached out directly. Social media can’t be tracked perfectly, so we rely on an honest word between partners. Paid net 15 in the following month, from the cash collected",
+      "Landing page: $3,000 one time. Booking system opt-in, optimized for conversion for one ICP",
+      "AI training for your team and a one-time setup of automations, including one drip that nurtures leads who don’t book until they do (more built at our discretion). Valued at $1,500, included",
+      "Thrown in: one video/photo shoot every other month, 6 videos a month, valued at $2,000 a month",
+      "Posted on Facebook, Instagram, LinkedIn, YouTube and Google Business"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "dark": true,
+   "eyebrow": "People and technology",
+   "title": "Intelligent marketing, <span class=\"hl\">powered by your team</span>",
+   "lede": "The same idea as the Meda Method™: good people, made faster by the right tools.",
+   "cols": 3,
+   "items": [
+    [
+     "📅",
+     "A page that books calls",
+     "One clear offer for one ideal client, with the booking system built in. We split test it for as long as the ads run."
+    ],
+    [
+     "⚙️",
+     "Follow-up on autopilot",
+     "Automations set up once, plus a drip that keeps nurturing anyone who opts in but doesn’t book, until they book. More drips added at our discretion."
+    ],
+    [
+     "🤖",
+     "AI your team actually uses",
+     "Hands-on AI training so your recruiters save time on outreach, content and admin."
+    ]
+   ]
+  },
+  {
+   "type": "timeline",
+   "id": "method",
+   "eyebrow": "Our method",
+   "title": "A smarter way to <span class=\"hl\">win new clients</span>",
+   "lede": "Ninety days, in three steps.",
+   "phases": [
+    {
+     "tag": "Days 1 to 30",
+     "title": "Set up and build",
+     "items": [
+      "Kickoff: choose the one ICP and the offer",
+      "Landing page with booking system built",
+      "Meta pixel, tracking and ad account set up",
+      "Automations and the nurture drip set up for leads who don’t book",
+      "AI training for your team",
+      "First video and photo shoot"
+     ]
+    },
+    {
+     "tag": "Days 31 to 60",
+     "title": "Launch and learn",
+     "items": [
+      "Meta ads live at $3,000/month ad spend",
+      "Landing page split test running",
+      "6 videos a month posted across all five platforms",
+      "Booked calls tracked from ad to cash collected"
+     ]
+    },
+    {
+     "tag": "Days 61 to 90",
+     "title": "Optimize and review",
+     "items": [
+      "Scale what books calls, cut what doesn’t",
+      "Second shoot",
+      "Day 90: review results, compensation and terms together"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "work",
+   "id": "work",
+   "eyebrow": "Our work",
+   "title": "Businesses <span class=\"hl\">we help grow</span>",
+   "lede": "Hear it straight from the owners. Full case studies at shephard.ai, and references are available on request.",
+   "relevant": [],
+   "more": [
+    "leading-edge",
+    "rentatee",
+    "mag-solar",
+    "beach-grove"
+   ],
+   "videos": [
+    "square-one",
+    "mag-roofing",
+    "arc-oak"
+   ]
+  },
+  {
+   "type": "prose",
+   "id": "together",
+   "eyebrow": "Growing together",
+   "title": "A partnership, <span class=\"hl\">not a project</span>",
+   "paras": [
+    "We’ve priced this well below our usual rates and included the shoots, AI training and automations at no cost. That’s deliberate. We believe in what MEDA is building, and we want to be part of it for the long run.",
+    "The companies MEDA helps staff are often the same ones looking to grow, and the businesses we help grow are always looking for great people. We see introductions flowing naturally in both directions: when our clients need to hire, MEDA is who we’ll recommend, and when the companies you work with want to grow, you’ll know who to call.",
+    "Our first goal is simple: more of the right clients for MEDA in the next 90 days. From there, we’d like to keep supporting MEDA as both firms grow together."
+   ],
+   "sign": "Kyle Kiriakidis, Founder, Shephard Marketing"
+  },
+  {
+   "type": "respond",
+   "id": "respond",
+   "eyebrow": "Get in touch",
+   "title": "Where would you <span class=\"hl\">like to go from here?</span>",
+   "lede": "Pick one. It goes straight to Kyle, and there is no wrong answer.",
+   "yesNext": "Kyle will send the agreement and an access checklist (Meta Business Suite, website and booking tools) within one business day, so setup can start right away.",
+   "steps": [
+    [
+     "Say yes",
+     "Confirm the 90-day partnership."
+    ],
+    [
+     "Share access",
+     "Meta Business Suite, your website and your booking and CRM tools."
+    ],
+    [
+     "Kickoff",
+     "Pick the ICP together. Days 1 to 30 of setup and build begin."
+    ]
+   ]
+  }
+ ],
+ "theme": "meda",
+ "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap"
+}

@@ -4,6 +4,12 @@ export const config = {
   matcher: ['/((?!assets/|api/|robots\\.txt|favicon).+)'],
 };
 
+// Short slugs that reuse another page's passcode env var (slug -> env suffix).
+const PASSCODE_ALIASES = { meda: 'MEDA_AGENCY' };
+const CLIENT_NAMES = { meda: 'MEDA Agency' };
+// Old links that now live at a shorter slug.
+const MOVED = { 'meda-agency': '/meda/' };
+
 const titleCase = (slug) => slug.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
 
 async function token(secret) {
@@ -46,9 +52,10 @@ export default async function middleware(request) {
   const url = new URL(request.url);
   const slug = url.pathname.split('/')[1] || '';
   if (!/^[a-z0-9-]+$/.test(slug)) return new Response('Not found', { status: 404 });
+  if (MOVED[slug]) return Response.redirect(new URL(MOVED[slug], request.url), 308);
   const base = '/' + slug;
-  const gate = { cookie: 'sm_' + slug, client: titleCase(slug) };
-  const secret = process.env['PASSCODE_' + slug.toUpperCase().replace(/-/g, '_')];
+  const gate = { cookie: 'sm_' + slug, client: CLIENT_NAMES[slug] || titleCase(slug) };
+  const secret = process.env['PASSCODE_' + (PASSCODE_ALIASES[slug] || slug.toUpperCase().replace(/-/g, '_'))];
   if (!secret) return new Response('Not found', { status: 404 });
   const expected = await token(secret);
 

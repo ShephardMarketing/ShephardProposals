@@ -2,3 +2,4 @@ node_modules/
 .vercel/
 # built by build.js
 public/*/index.html
+public/*/*/index.html
