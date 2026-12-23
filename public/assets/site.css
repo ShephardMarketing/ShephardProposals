@@ -317,3 +317,7 @@ del{text-decoration-thickness:2px;text-decoration-color:var(--red)}
 .prose p{font-size:clamp(18px,1.7vw,21px);line-height:1.65;margin:0 0 20px;color:var(--ink)}
 .dark .prose p{color:var(--paper)}
 .sign{font-weight:700;color:var(--purple);margin-top:10px}
+/* stacked client logos need more height than a one-line wordmark (partner.tall) */
+.pt-logo.tall{height:40px!important}
+.lockup .pt-logo.tall{height:76px!important}
+@media (max-width:640px){.pt-logo.tall{height:32px!important}.lockup .pt-logo.tall{height:60px!important}}
