@@ -1,0 +1,158 @@
+{
+ "slug": "homelife",
+ "client": "HomeLife BC",
+ "date": "December 2026",
+ "title": "Growth proposal for HomeLife BC",
+ "partner": {
+  "name": "HomeLife BC"
+ },
+ "hero": {
+  "eyebrow": "Prepared for HomeLife BC",
+  "lines": [
+   "More of the right",
+   "<span class=\"hl\">conversations.</span>"
+  ],
+  "lede": "A plan to put HomeLife BC in front of the right people, turn that attention into booked conversations, and track every one of them back to where it came from.",
+  "meta": [
+   "<b>HomeLife BC</b> × Shephard Marketing",
+   "Prepared by Kyle Kiriakidis, Founder",
+   "December 2026",
+   "Confidential"
+  ],
+  "cardTitle": "How it fits together",
+  "flow": [
+   [
+    "Get found",
+    "Search, Google Business and social"
+   ],
+   [
+    "Get chosen",
+    "Ads and pages built around one clear offer"
+   ],
+   [
+    "Follow up",
+    "Every enquiry answered and nurtured"
+   ],
+   [
+    "Measure",
+    "Leads tracked from first click to result"
+   ]
+  ],
+  "ctaHref": "approach",
+  "cta2": "See our work",
+  "cta2Href": "work"
+ },
+ "nav": [
+  [
+   "approach",
+   "Approach"
+  ],
+  [
+   "method",
+   "Method"
+  ],
+  [
+   "work",
+   "Our work"
+  ],
+  [
+   "respond",
+   "Respond"
+  ]
+ ],
+ "sections": [
+  {
+   "type": "cards",
+   "id": "approach",
+   "eyebrow": "Our approach",
+   "title": "One system, <span class=\"hl\">not separate tactics</span>",
+   "lede": "Content, lead generation and follow-up work best when they are built together and measured together.",
+   "cols": 4,
+   "items": [
+    [
+     "🔎",
+     "Search and Google Business",
+     "Pages that answer what people search for, and a Google Business Profile that stays active."
+    ],
+    [
+     "📣",
+     "Meta ads",
+     "Campaigns on Facebook and Instagram built around one audience and one offer at a time."
+    ],
+    [
+     "🎥",
+     "Content",
+     "Video and photo that lets people get to know you before the first call."
+    ],
+    [
+     "⚙️",
+     "Follow-up",
+     "Automations that respond quickly and keep in touch with people who aren’t ready yet."
+    ]
+   ]
+  },
+  {
+   "type": "timeline",
+   "id": "method",
+   "eyebrow": "Our method",
+   "title": "How the work <span class=\"hl\">usually runs</span>",
+   "lede": "The usual shape of our first 90 days with a client. We set the details together.",
+   "phases": [
+    {
+     "tag": "Days 1 to 30",
+     "title": "Set up and build",
+     "items": [
+      "Kickoff: agree the audience, the offer and the goal",
+      "Tracking and accounts connected",
+      "First pages, content and follow-up built"
+     ]
+    },
+    {
+     "tag": "Days 31 to 60",
+     "title": "Launch and learn",
+     "items": [
+      "Campaigns live",
+      "Every lead tracked to its source",
+      "Weekly adjustments based on results"
+     ]
+    },
+    {
+     "tag": "Days 61 to 90",
+     "title": "Optimize and review",
+     "items": [
+      "Do more of what works, cut what doesn’t",
+      "Review the results and next steps together"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "work",
+   "id": "work",
+   "eyebrow": "Our work",
+   "title": "Businesses <span class=\"hl\">we help grow</span>",
+   "lede": "Hear it straight from the owners. Full case studies at shephard.ai, and references are available on request.",
+   "relevant": [],
+   "more": [
+    "leading-edge",
+    "rentatee",
+    "mag-solar",
+    "beach-grove"
+   ],
+   "videos": [
+    "square-one",
+    "mag-roofing",
+    "arc-oak"
+   ]
+  },
+  {
+   "type": "respond",
+   "id": "respond",
+   "eyebrow": "Next step",
+   "title": "Where would you <span class=\"hl\">like to go from here?</span>",
+   "lede": "Pick one. It goes straight to Kyle, and there is no wrong answer.",
+   "yesTitle": "Great. Where should Kyle reach you?",
+   "yesNext": "Kyle will be in touch within one business day to agree the details and next steps."
+  }
+ ]
+}

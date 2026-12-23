@@ -80,8 +80,8 @@ ${s.confirm ? `<div class="choices two stagger" role="tablist">
 </div>`}
 
 <form class="panel" id="p-yes" data-choice="${s.confirm ? esc(s.confirm.yesChoice || s.confirm.yes) : "Let's do this"}"${s.confirm && s.confirm.yesDone ? ` data-done-title="${esc(s.confirm.yesDone[0])}" data-done-text="${esc(s.confirm.yesDone[1])}"` : ''} hidden>
-  <h3>${s.confirm && s.confirm.yesTitle ? s.confirm.yesTitle : 'Great. Which option would you like to start with?'}</h3>
-  <div class="opts">${optRadios}</div>
+  <h3>${s.confirm && s.confirm.yesTitle ? s.confirm.yesTitle : s.yesTitle || 'Great. Which option would you like to start with?'}</h3>
+  ${optRadios ? `<div class="opts">${optRadios}</div>` : ''}
   <div class="row"><label>Your name<input name="name" required value="${esc(p.contact || '')}"></label><label>Best email or phone<input name="contact" required></label></div>
   <label>Anything we should know before we start? <span class="opt-l">(optional)</span><textarea name="message" rows="3"></textarea></label>
   <button class="btn btn-primary" type="submit">${s.confirm && s.confirm.yesButton ? s.confirm.yesButton : 'Confirm and send to Kyle'}</button>
