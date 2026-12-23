@@ -1,0 +1,512 @@
+{
+ "slug": "homelife",
+ "client": "HomeLife Benchmark Realty",
+ "date": "December 2026",
+ "title": "Website redesign for HomeLife Benchmark Realty",
+ "partner": {
+  "name": "HomeLife Benchmark Realty",
+  "logo": "/assets/clients/homelife-logo.png",
+  "tall": true
+ },
+ "hero": {
+  "eyebrow": "Website redesign & care",
+  "lines": [
+   "Find where",
+   "<span class=\"hl\">you belong.</span>"
+  ],
+  "lede": "Your promise is still the right one. This proposal gives it a website to match: a modern, fast, mobile-first brokerage site built on your HomeLife Benchmark branding.",
+  "meta": [
+   "<b>HomeLife Benchmark Realty</b> × Shephard Marketing",
+   "Prepared by Kyle Kiriakidis",
+   "December 23, 2026",
+   "Confidential"
+  ],
+  "cardTitle": "From kickoff to live, about 6–8 weeks",
+  "flow": [
+   [
+    "Discovery",
+    "Content audit and sitemap sign-off"
+   ],
+   [
+    "Design",
+    "Homepage and key pages, before anything is built"
+   ],
+   [
+    "Build",
+    "CMS, blog, agent directory and forms"
+   ],
+   [
+    "Launch",
+    "Content moved, redirects set, checked and live"
+   ]
+  ],
+  "ctaHref": "read",
+  "cta2": "See the investment",
+  "cta2Href": "investment"
+ },
+ "nav": [
+  [
+   "read",
+   "Overview"
+  ],
+  [
+   "pages",
+   "Pages"
+  ],
+  [
+   "included",
+   "Included"
+  ],
+  [
+   "design",
+   "Design"
+  ],
+  [
+   "care",
+   "Care"
+  ],
+  [
+   "timeline",
+   "Timeline"
+  ],
+  [
+   "investment",
+   "Investment"
+  ],
+  [
+   "work",
+   "Our work"
+  ]
+ ],
+ "sections": [
+  {
+   "type": "cards",
+   "id": "read",
+   "eyebrow": "How we read this",
+   "title": "You want a whole new look. <span class=\"hl\">We agree.</span>",
+   "lede": "homelifebc.com still carries “Find where you belong.” and the core values of caring, innovation and Higher Standards™, but the site around them is a dated template. It leads with a property search instead of your brand, spreads across ten office sites, and gives agents thinking about joining very little reason to stay and talk to you. The new site is designed to do three jobs well.",
+   "cols": 3,
+   "items": [
+    [
+     "🏡",
+     "Win buyers and sellers",
+     "Present HomeLife Benchmark as the brokerage to buy and sell with across the Fraser Valley and Lower Mainland."
+    ],
+    [
+     "🤝",
+     "Recruit agents",
+     "Give agents considering a move a clear case for HomeLife Benchmark and an easy, confidential way to start the conversation."
+    ],
+    [
+     "✍️",
+     "Publish it yourselves",
+     "A blog your team can write and publish to without calling a developer."
+    ]
+   ]
+  },
+  {
+   "type": "stats",
+   "dark": true,
+   "eyebrow": "The site today",
+   "title": "What we’re <span class=\"hl\">fixing</span>",
+   "items": [
+    {
+     "static": "37",
+     "text": "Current homepage score for mobile performance. Our target for the new site is 90+."
+    },
+    {
+     "static": "~13 sec",
+     "text": "How long the homepage’s main image takes to appear today."
+    },
+    {
+     "static": "~239",
+     "text": "URLs in the current sitemap, including agent profiles and tip articles. Each one gets redirected to its new page."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "id": "pages",
+   "eyebrow": "The build",
+   "title": "Every page, <span class=\"hl\">with a purpose</span>",
+   "lede": "A complete, launch-ready redesign of homelifebc.com, with a content management system your team can use without a developer. The final sitemap is confirmed with you at kickoff.",
+   "head": [
+    "Page",
+    "Purpose"
+   ],
+   "rows": [
+    [
+     "Home",
+     "Your brand first: “Find where you belong.”, a clear property search, paths for buyers, sellers and agents considering a move, featured listings, neighbourhoods, testimonials and the latest blog posts"
+    ],
+    [
+     "About HomeLife Benchmark",
+     "Your story, core values, leadership and community involvement, plus the brokerage video"
+    ],
+    [
+     "Our Offices",
+     "Every office with address, phone, map and a link to its agents and listings, replacing the current office list that dates from 2015"
+    ],
+    [
+     "Our Agents",
+     "A searchable directory, filterable by name, office and language, with a profile page for each agent: photo, title, contact details, office, languages, bio and “Visit My Site” link"
+    ],
+    [
+     "Buyers",
+     "The buyer journey, refreshed buying tips, calculators and a buyer enquiry form"
+    ],
+    [
+     "Sellers / What’s My Home Worth",
+     "The seller journey, refreshed selling tips and a home evaluation request form"
+    ],
+    [
+     "Neighbourhoods",
+     "Guides for your top areas (White Rock, South Surrey, Cloverdale, Clayton, Sullivan, Panorama, Langley, North Surrey and others), each linking to listings and related blog posts"
+    ],
+    [
+     "Careers / Join Our Team",
+     "Built for agents: why HomeLife Benchmark, training and mentorship, marketing and technology support, agent testimonials, a message from leadership and a confidential enquiry form. Includes restyling join.teamhl.com to match"
+    ],
+    [
+     "Blog",
+     "A CMS-driven blog your team runs"
+    ],
+    [
+     "Resources",
+     "Calculators, free real estate reports, and links to rentals and property management"
+    ],
+    [
+     "Contact",
+     "Office contacts and a short form that routes buyer, seller and recruiting enquiries to the right inbox"
+    ],
+    [
+     "Privacy Policy, Terms of Service, 404",
+     "Carried over and restyled to match the new design"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "id": "included",
+   "eyebrow": "Included on every page",
+   "title": "Consistent, clear <span class=\"hl\">and mobile first</span>",
+   "cols": 3,
+   "items": [
+    [
+     "🎨",
+     "Your branding, applied consistently",
+     "Logo, colours and typography, following Colleen’s branding direction."
+    ],
+    [
+     "🧭",
+     "Navigation around clear choices",
+     "Buy, Sell, Agents, Offices, Neighbourhoods, Careers, Blog and Contact, with the office sites linked from one Offices menu."
+    ],
+    [
+     "👉",
+     "A next step for each audience",
+     "Clear calls to action for buyers and sellers, agents considering joining, and existing clients."
+    ],
+    [
+     "📱",
+     "Mobile-first layouts",
+     "Tested on phones, tablets and desktop."
+    ],
+    [
+     "📍",
+     "A consistent footer",
+     "Office details, social links, and the required REALTOR®, MLS® and CREA trademark notices."
+    ],
+    [
+     "🔎",
+     "Property search stays up front",
+     "A prominent MLS® search and featured listings on the homepage, restyled and linking into your current IDX platform."
+    ]
+   ]
+  },
+  {
+   "type": "split",
+   "eyebrow": "Blog and lead capture",
+   "title": "Content you control, <span class=\"hl\">enquiries that land</span>",
+   "left": {
+    "title": "The blog",
+    "items": [
+     "An easy editor with categories, tags, featured images and scheduled publishing",
+     "Categories for market updates, neighbourhood guides, and buyer, seller and realtor articles, including recruiting content",
+     "SEO structure on every post: clean URLs, editable titles and descriptions, headings, alt text and Article schema",
+     "Related posts, links to matching pages and a call to action at the end of each post",
+     "Your existing Buying Tips and Selling Tips migrated, so that content keeps its search value",
+     "A short training session and written guide so Colleen and the team can publish on their own"
+    ]
+   },
+   "right": {
+    "title": "Forms and leads",
+    "items": [
+     "Short, focused forms for buyers, sellers, home evaluations, recruiting and general contact, replacing the current consultation form and its long list of categories",
+     "Email routing to the inbox you choose for each enquiry type",
+     "Spam protection and a confirmation page",
+     "Connections to your CRM where you want enquiries to land, confirmed at kickoff"
+    ]
+   }
+  },
+  {
+   "type": "cards",
+   "dark": true,
+   "eyebrow": "Under the hood",
+   "title": "Built for speed, search <span class=\"hl\">and accessibility</span>",
+   "cols": 3,
+   "items": [
+    [
+     "⚡",
+     "Fast",
+     "Lighthouse mobile performance of 90+, with Core Web Vitals kept within Google’s recommended limits."
+    ],
+    [
+     "🔎",
+     "Found",
+     "Page titles and descriptions written for your brand and local markets, one clear H1 per page, and schema markup for the brokerage, offices and agents."
+    ],
+    [
+     "↪️",
+     "Nothing lost",
+     "301 redirects from every existing URL to its new page, so links and rankings carry over."
+    ],
+    [
+     "♿",
+     "Accessible",
+     "Accessibility score of 90+, with contrast, keyboard navigation, form labels and alt text checked against WCAG 2.2 AA."
+    ],
+    [
+     "🔒",
+     "Secure",
+     "Hosting, SSL and CDN configured, and HTTPS fixed across all domain versions. Today homelifebc.com passes through an insecure version first."
+    ],
+    [
+     "📊",
+     "Measured",
+     "Google Tag Manager, Google Ads tracking and Meta Pixel carried over and checked. GA4 and Search Console connected, with form submissions tracked as conversions."
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "id": "design",
+   "eyebrow": "The design",
+   "title": "It has to look like <span class=\"hl\">HomeLife Benchmark</span>",
+   "lede": "Not like a template. We agree with Danielle that it needs a whole new look.",
+   "cols": 3,
+   "items": [
+    [
+     "🖍️",
+     "Your brand leads",
+     "Homepage and key page designs built on your branding, with Colleen’s markup on the recruitment landing page as the reference. You see the designs before anything is built."
+    ],
+    [
+     "📷",
+     "Your own photos and video",
+     "The HomeLife golf tournament photos and recruiting videos already produced, plus licensed stock where needed."
+    ],
+    [
+     "🔗",
+     "The recruiting page matches",
+     "join.teamhl.com stays paused for now. Once the new design is approved, we restyle it to match as part of this build."
+    ]
+   ],
+   "pull": "Custom illustration, a new logo treatment or a photo and video shoot is a clean add-on. We art-direct it, suppliers are billed at cost, and the launch never waits on it."
+  },
+  {
+   "type": "cards",
+   "id": "care",
+   "eyebrow": "Ongoing care · optional",
+   "title": "Live, current <span class=\"hl\">and correct</span>",
+   "lede": "Billed monthly, starting at launch. We’ll confirm the monthly rate with you before launch.",
+   "cols": 3,
+   "items": [
+    [
+     "🛡️",
+     "Hosting and uptime",
+     "Hosting, SSL, backups and uptime monitoring, plus security, platform and dependency updates."
+    ],
+    [
+     "🔄",
+     "Updates handled by us",
+     "Content, copy and image changes, including agent roster changes."
+    ],
+    [
+     "✉️",
+     "Forms and publishing",
+     "Form delivery checks, and help with blog publishing when your team wants it."
+    ]
+   ]
+  },
+  {
+   "type": "split",
+   "eyebrow": "Scope",
+   "title": "Named plainly, <span class=\"hl\">so there are no surprises</span>",
+   "left": {
+    "title": "What the $5,000 does not cover",
+    "x": true,
+    "items": [
+     "Rebuilding or changing the MLS® / IDX platform, or IDX licensing and data-feed fees. Search, listing pages, saved searches and visitor accounts stay on your current provider. If you want to change, we’ll scope it separately",
+     "Individual agent websites, quoted separately",
+     "Redesigning the individual office websites (for example Cloverdale, Langley, White Rock and Titus). We link to them",
+     "Writing new blog articles after launch",
+     "Professional photography, video production or custom illustration",
+     "Ongoing care after launch",
+     "Third-party fees such as premium plugins, stock licensing or domain renewals"
+    ]
+   },
+   "right": {
+    "title": "How we work",
+    "items": [
+     "Two rounds of revisions maximum per stage. A third round, or out-of-scope work, is quoted and agreed in writing first",
+     "Your brand standards lead on every page, down to logos, alt text and image names",
+     "Plugins, stock, suppliers, domain and IDX fees passed through at cost, with no markup",
+     "REALTOR®, MLS® and CREA notices and listing disclaimers carried over",
+     "Timelines are working time. They exclude your feedback and approvals, and third-party delays",
+     "On final payment, the site and everything we produce for it is yours"
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "id": "timeline",
+   "eyebrow": "Timeline",
+   "title": "Live in <span class=\"hl\">about 6–8 weeks</span>",
+   "lede": "Working time from kickoff, with feedback inside the two-round cadence.",
+   "head": [
+    "Stage",
+    "Working time"
+   ],
+   "rows": [
+    [
+     "Discovery, content audit and sitemap sign-off",
+     "~1 week"
+    ],
+    [
+     "Homepage and key page designs",
+     "~1–2 weeks"
+    ],
+    [
+     "Full build, CMS, blog, agent directory and forms",
+     "~2–3 weeks"
+    ],
+    [
+     "Content migration, SEO, redirects and QA",
+     "~1 week"
+    ],
+    [
+     "<b>To live</b>",
+     "<b>~6–8 weeks</b>",
+     "feature"
+    ]
+   ],
+   "note": "Content, agent roster details and approvals from your team land before the build stage closes. IDX connection details and domain access are confirmed in week one."
+  },
+  {
+   "type": "cards",
+   "eyebrow": "What we need from you",
+   "title": "To get started <span class=\"hl\">and stay on time</span>",
+   "cols": 3,
+   "items": [
+    [
+     "🙋",
+     "One point of contact",
+     "For approvals and consolidated feedback, for example Danielle or Colleen."
+    ],
+    [
+     "🎨",
+     "Brand assets",
+     "Logos, colours, fonts and Colleen’s branding guidelines or markup."
+    ],
+    [
+     "👥",
+     "Offices and agents",
+     "The current list with photos, titles and contact details, or access to export it."
+    ],
+    [
+     "📷",
+     "Photos, videos, testimonials",
+     "Anything you’re happy to feature, including agent testimonials for the Careers page."
+    ],
+    [
+     "🔑",
+     "Access",
+     "Domain and DNS, the current website account and your IDX provider contact."
+    ],
+    [
+     "📥",
+     "Inboxes",
+     "Where buyer, seller, recruiting and general enquiries should go."
+    ]
+   ]
+  },
+  {
+   "type": "plans",
+   "id": "investment",
+   "eyebrow": "Investment",
+   "title": "One build, <span class=\"hl\">one price</span>",
+   "lede": "Any line here is a conversation. We’re happy to walk through it together.",
+   "items": [
+    {
+     "key": "A",
+     "label": "Website redesign & build",
+     "rec": true,
+     "price": "$5,000",
+     "per": "CAD",
+     "title": "The new homelifebc.com, launch-ready",
+     "items": [
+      "50% deposit to start: $2,500 CAD",
+      "50% upon completion: $2,500 CAD",
+      "Includes restyling join.teamhl.com to match",
+      "Ongoing care is optional and monthly from launch, rate confirmed before launch",
+      "Change orders at $125/hour, approved in writing first",
+      "Pass-throughs billed at cost: plugins, stock, suppliers, domain and IDX fees"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "work",
+   "id": "work",
+   "eyebrow": "Our work",
+   "title": "Businesses <span class=\"hl\">we help grow</span>",
+   "lede": "Hear it straight from the owners. Full case studies at shephard.ai, and references are available on request.",
+   "relevant": [],
+   "more": [
+    "leading-edge",
+    "rentatee",
+    "mag-solar",
+    "beach-grove"
+   ],
+   "videos": [
+    "square-one",
+    "mag-roofing",
+    "arc-oak"
+   ]
+  },
+  {
+   "type": "respond",
+   "id": "respond",
+   "eyebrow": "Next step",
+   "title": "Where would you <span class=\"hl\">like to go from here?</span>",
+   "lede": "Pick one. It goes straight to Kyle, and there is no wrong answer.",
+   "yesTitle": "Great. Let’s get started.",
+   "yesNext": "Kyle will send the deposit invoice and book the kickoff call.",
+   "steps": [
+    [
+     "Say yes",
+     "Confirm the redesign below."
+    ],
+    [
+     "Deposit",
+     "We send the invoice for $2,500 CAD."
+    ],
+    [
+     "Kickoff",
+     "We confirm the sitemap, access and contacts together."
+    ]
+   ]
+  }
+ ]
+}
