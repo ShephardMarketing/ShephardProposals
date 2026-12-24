@@ -14,7 +14,7 @@ const pull = (s) => s.pull ? `<p class="pull reveal">${s.pull}</p>` : '';
 const note = (s) => s.note ? `<p class="note reveal">${s.note}</p>` : '';
 
 const R = {
-  cards: (s) => sec(s, `<div class="grid g${s.cols || 3} stagger">${s.items.map(([i, t, p]) => `<div class="card"><div class="ico">${i}</div><h3>${t}</h3><p>${p}</p></div>`).join('')}</div>`),
+  cards: (s) => sec(s, `<div class="grid g${s.cols || 3} stagger">${s.items.map(([i, t, p, bg]) => `<div class="card">${i.startsWith('/') ? `<div class="clogo" style="background:${bg || '#fff'}"><img src="${i}" alt=""></div>` : `<div class="ico">${i}</div>`}<h3>${t}</h3><p>${p}</p></div>`).join('')}</div>`),
   stats: (s) => sec(s, `<div class="grid g${s.items.length} stagger">${s.items.map((it) => `<div class="stat"><div class="big">${num(it)}</div><p>${it.text}</p></div>`).join('')}</div>` +
     (s.list ? `<div class="card reveal" style="margin-top:20px"><h3>${s.listTitle || ''}</h3>${list(s.list, !s.check)}</div>` : '') + pull(s), s.dark ? '' : 'light'),
   table: (s) => sec(s, `<div class="table-wrap reveal"><table class="table"><thead><tr>${s.head.map((h) => `<th>${h}</th>`).join('')}</tr></thead><tbody>${s.rows.map((r) => {

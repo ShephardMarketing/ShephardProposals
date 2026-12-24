@@ -5,7 +5,9 @@
  "date": "December 2026",
  "title": "Social media and Meta ads for Tsawwassen Springs",
  "partner": {
-  "name": "Tsawwassen Springs"
+  "name": "Tsawwassen Springs",
+  "logo": "/assets/clients/tsawwassen-springs.svg",
+  "tall": true
  },
  "hero": {
   "eyebrow": "Prepared for Jill Presley",
@@ -83,19 +85,22 @@
    "cols": 3,
    "items": [
     [
-     "⛳",
+     "/assets/clients/tsawwassen-springs.svg",
      "Tsawwassen Springs",
-     "The course, tournaments, weddings and events in the Springs Ballroom, and life in the community."
+     "The course, tournaments, weddings and events in the Springs Ballroom, and life in the community.",
+     "#eef1f4"
     ],
     [
-     "🍽️",
+     "/assets/clients/pat-quinns.png",
      "Pat Quinn’s Restaurant & Bar",
-     "The food, the chefs, the patio, private dining in the Trophy Room, and the nights worth booking."
+     "The food, the chefs, the patio, private dining in the Trophy Room, and the nights worth booking.",
+     "#b39f84"
     ],
     [
-     "☕",
+     "/assets/clients/nats-coffee-house.png",
      "Nat’s Coffee House",
-     "The daily ritual: Nat’s Own coffee, food, gelato and the regulars who make it a neighbourhood spot."
+     "The daily ritual: Nat’s Own coffee, food, gelato and the regulars who make it a neighbourhood spot.",
+     "#fdeeee"
     ]
    ]
   },
