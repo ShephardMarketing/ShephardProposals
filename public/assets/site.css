@@ -377,3 +377,4 @@ del{text-decoration-thickness:2px;text-decoration-color:var(--red)}
 .clogo img{max-height:112px;max-width:88%}
 .bp del{display:block;font-size:15px;color:var(--muted)}.bp del[hidden]{display:none}
 @media (max-width:680px){.bp del{display:inline;margin-right:8px}}
+@media (max-width:680px){#monthly .table td,#monthly .table th{padding:13px 10px;letter-spacing:0}}
