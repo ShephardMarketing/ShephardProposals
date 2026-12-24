@@ -323,7 +323,7 @@
    "id": "ads",
    "eyebrow": "Meta ads",
    "title": "Two ways to pay. <span class=\"hl\">Same service.</span>",
-   "lede": "We build, run and improve Facebook and Instagram campaigns for the goals you choose, such as tournament and wedding enquiries, tee times or restaurant bookings. Ad spend is separate and goes to Meta.",
+   "lede": "We build, run and improve Facebook and Instagram campaigns, starting with wedding and event enquiries. We expect leads at $50 to $150 each. Ad spend is separate and goes to Meta.",
    "cols": 2,
    "items": [
     [
@@ -339,79 +339,123 @@
    ]
   },
   {
+   "type": "payback",
+   "id": "events",
+   "dark": true,
+   "eyebrow": "Weddings and events",
+   "title": "What 20 leads a month <span class=\"hl\">could bring in</span>",
+   "lede": "An example based on a $30,000 wedding or event.",
+   "items": [
+    {
+     "k": "Leads",
+     "count": 20,
+     "text": "A month, at an expected $50 to $150 each."
+    },
+    {
+     "k": "Conversion",
+     "count": 10,
+     "suffix": "%",
+     "text": "One in ten leads turns into a confirmed booking."
+    },
+    {
+     "k": "Bookings",
+     "count": 2,
+     "text": "A month at $30,000 each: $60,000 in revenue."
+    }
+   ],
+   "ops": [
+    "×",
+    "="
+   ]
+  },
+  {
    "type": "formula",
    "id": "commission",
    "dark": true,
    "eyebrow": "Option B, worked out",
    "title": "Revenue − ad spend = <span class=\"hl\">commissionable revenue</span>",
-   "lede": "Your ad spend comes off first, so you never pay commission on money that went to Meta. Here is one example month.",
+   "lede": "Your ad spend comes off first, so you never pay commission on money that went to Meta. Here is a month with two bookings and leads at $100 each.",
    "steps": [
     {
      "k": "Revenue",
-     "static": "$20,000",
-     "text": "Sales from our Meta ads."
+     "static": "$60,000",
+     "text": "2 events at $30,000 each."
     },
     {
      "k": "Less ad spend",
-     "static": "−$2,500",
-     "text": "What you paid Meta that month."
+     "static": "−$2,000",
+     "text": "20 leads at $100 each."
     },
     {
      "k": "Commissionable",
-     "static": "$17,500",
+     "static": "$58,000",
      "text": "What the commission is based on."
     },
     {
      "k": "15% commission",
-     "static": "$2,625",
-     "text": "Plus the $1,000 retainer: $3,625 total."
+     "static": "$8,700",
+     "text": "Plus the $1,000 retainer: $9,700 total."
     }
    ],
-   "kpiTitle": "Three example months, next to the $2,500 flat fee",
+   "kpiTitle": "How the month changes with bookings and lead cost",
    "kpiHead": [
-    "Example",
+    "20 leads a month",
     "Revenue",
     "Ad spend",
     "Commissionable",
     "15% commission",
     "+ Retainer",
-    "Option B total",
-    "vs. Option A"
+    "Option B total"
    ],
    "kpis": [
     [
-     "Quiet month",
-     "$7,500",
-     "$2,500",
-     "$5,000",
-     "$750",
+     "2 events, $50 leads",
+     "$60,000",
      "$1,000",
-     "<b>$1,750</b>",
-     "$750 less"
+     "$59,000",
+     "$8,850",
+     "$1,000",
+     "<b>$9,850</b>"
     ],
     [
-     "Break-even",
-     "$12,500",
-     "$2,500",
-     "$10,000",
-     "$1,500",
+     "2 events, $100 leads",
+     "$60,000",
+     "$2,000",
+     "$58,000",
+     "$8,700",
      "$1,000",
-     "<b>$2,500</b>",
-     "The same"
+     "<b>$9,700</b>"
     ],
     [
-     "Strong month",
+     "2 events, $150 leads",
+     "$60,000",
+     "$3,000",
+     "$57,000",
+     "$8,550",
+     "$1,000",
+     "<b>$9,550</b>"
+    ],
+    [
+     "1 event, $100 leads",
      "$30,000",
-     "$2,500",
-     "$27,500",
-     "$4,125",
+     "$2,000",
+     "$28,000",
+     "$4,200",
      "$1,000",
-     "<b>$5,125</b>",
-     "$2,625 more"
+     "<b>$5,200</b>"
+    ],
+    [
+     "No events, $100 leads",
+     "$0",
+     "$2,000",
+     "$0",
+     "$0",
+     "$1,000",
+     "<b>$1,000</b>"
     ]
    ],
-   "pull": "The two options cost the same at $10,000 of commissionable revenue. Below that, Option B costs you less. Above it, Option A does.",
-   "note": "All figures are examples, not forecasts. Totals are our fees and exclude ad spend. Before launch we agree with you how revenue from the ads is tracked."
+   "pull": "If nothing books, Option B is just the $1,000 retainer. The two options cost the same at $10,000 of commissionable revenue, and above that Option A costs less.",
+   "note": "These are examples based on the assumptions above, not a guarantee. Totals are our fees and exclude ad spend. Before launch we agree with you how revenue from the ads is tracked."
   },
   {
    "type": "compare",
@@ -500,7 +544,11 @@
      "text": "We waive the $500 setup fee.",
      "setup": 0
     }
-   ]
+   ],
+   "calc": {
+    "rev": 60000,
+    "spend": 2000
+   }
   },
   {
    "type": "work",
