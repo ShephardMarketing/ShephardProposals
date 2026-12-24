@@ -38,7 +38,7 @@
    ],
    [
     "Taste of Tsawwassen",
-    "We’ll be there on February 19"
+    "Bonus: all our content from the night is yours"
    ]
   ],
   "ctaHref": "brands",
@@ -281,7 +281,8 @@
     "Pat Quinn’s: Chef Rodrigo’s dish, his story and the crowd’s reaction",
     "Nat’s Coffee House: a local, community night to be part of and post about"
    ],
-   "check": true
+   "check": true,
+   "pull": "Our bonus to you: all the content we capture at Taste of Tsawwassen is yours to use in your own promotions."
   },
   {
    "type": "stats",
@@ -433,6 +434,13 @@
      "now": "Included",
      "tag": "$2,000 value",
      "free": true
+    },
+    {
+     "title": "Bonus: Taste of Tsawwassen content",
+     "text": "All the content we capture at the event on February 19, yours to use in promotions for all three brands.",
+     "now": "Included",
+     "tag": "Bonus",
+     "free": true
     }
    ]
   },
@@ -469,10 +477,16 @@
      "text": "$1,000/month + 15% of revenue after ad spend."
     }
    ],
-   "included": {
-    "title": "CRM audit, database reactivation, email and SMS automations",
-    "value": "$2,000 value"
-   },
+   "included": [
+    {
+     "title": "CRM audit, database reactivation, email and SMS automations",
+     "value": "$2,000 value"
+    },
+    {
+     "title": "All our Taste of Tsawwassen content for your promotions",
+     "value": "Bonus"
+    }
+   ],
    "setup": 500,
    "note": "Prices are in Canadian dollars. Meta ad spend is separate.",
    "terms": [
