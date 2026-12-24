@@ -26,7 +26,7 @@
   "flow": [
    [
     "Social media for three brands",
-    "$3,500/month with Meta ads, $5,000 on its own"
+    "$3,500/month with Meta ads, filming included"
    ],
    [
     "Meta ads",
@@ -190,6 +190,46 @@
    "note": "An example of how three stories could move across the brands. We plan the real calendar with you."
   },
   {
+   "type": "table",
+   "id": "monthly",
+   "eyebrow": "What you get every month",
+   "title": "16 short videos. <span class=\"hl\">Three active channels.</span>",
+   "lede": "Every brand has its own steady mix of videos, posts and stories, and the best pieces are shared between them.",
+   "head": [
+    "Brand",
+    "Videos",
+    "Posts",
+    "Stories"
+   ],
+   "rows": [
+    [
+     "Tsawwassen Springs",
+     "At least 8 a month",
+     "4 a month",
+     "5 a week"
+    ],
+    [
+     "Pat Quinn’s",
+     "At least 4 a month",
+     "2 a month",
+     "5 a week"
+    ],
+    [
+     "Nat’s Coffee House",
+     "At least 4 a month",
+     "2 a month",
+     "5 a week"
+    ],
+    [
+     "All three brands",
+     "<b>16 a month</b>",
+     "<b>8 a month</b>",
+     "<b>15 a week</b>",
+     "feature"
+    ]
+   ]
+  },
+  {
    "type": "split",
    "id": "social",
    "eyebrow": "Social media program",
@@ -204,9 +244,9 @@
     ]
    },
    "right": {
-    "title": "Every month",
+    "title": "Behind every post",
     "items": [
-     "A content plan covering all three brands",
+     "A monthly content plan covering all three brands",
      "Editing, captions and scheduling",
      "Posts written in each brand’s own voice",
      "Content shared between the three brands so every piece works harder",
@@ -405,7 +445,7 @@
    "social": {
     "title": "Social media, three brands",
     "price": 5000,
-    "text": "A 3-hour shoot every other month, plus content for Tsawwassen Springs, Pat Quinn’s and Nat’s. $5,000/month on its own, $3,500 with Meta ads.",
+    "text": "16 short videos and 8 posts a month, 5 stories a week for each brand, and a 3-hour shoot every other month. $5,000/month on its own, $3,500 with Meta ads.",
     "bundle": 3500
    },
    "ads": [
