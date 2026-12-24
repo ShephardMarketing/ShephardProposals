@@ -38,7 +38,7 @@
    ],
    [
     "Taste of Tsawwassen",
-    "Bonus: all our content from the night is yours"
+    "We marketed the last one. Content from this one is your bonus"
    ]
   ],
   "ctaHref": "brands",
@@ -260,10 +260,39 @@
   },
   {
    "type": "stats",
+   "id": "taste-2025",
+   "eyebrow": "Taste of Tsawwassen 2025",
+   "title": "We were the marketing team <span class=\"hl\">behind last year’s event.</span>",
+   "lede": "Shephard Marketing led the social media, videography and creative direction for the first Taste of Tsawwassen, held at Beach Grove Golf Club on November 14, 2025. We already know the event, the story and the community.",
+   "items": [
+    {
+     "count": 11,
+     "text": "Videos we produced for the campaign, from chef profiles to community stories."
+    },
+    {
+     "count": 200,
+     "text": "Spots at the event, and every one of them sold out."
+    },
+    {
+     "static": "$30K+",
+     "text": "Raised by the event for the Delta Firefighters’ Healthy Snack Program."
+    }
+   ],
+   "listTitle": "What our team handled",
+   "list": [
+    "<span><b>Social media:</b> short vertical videos made to introduce the event and build excitement before the night</span>",
+    "<span><b>Videography:</b> interviews with all six competing chefs, a feature with judge and Iron Chef Rob Feenie, and filming at the event</span>",
+    "<span><b>Direction:</b> the creative brief, the look, the interview setups and the final edits</span>"
+   ],
+   "check": true,
+   "pull": "<a href=\"https://www.youtube.com/watch?v=24cv27NkRp8\" target=\"_blank\" rel=\"noopener\">Watch one of the chef profiles: Introducing Chef Kay Noh</a>"
+  },
+  {
+   "type": "stats",
    "id": "taste",
    "dark": true,
-   "eyebrow": "Taste of Tsawwassen",
-   "title": "We’ll be there <span class=\"hl\">on February 19.</span>",
+   "eyebrow": "Taste of Tsawwassen 2027",
+   "title": "This time it’s at your place, <span class=\"hl\">and we’ll be there.</span>",
    "lede": "Taste of Tsawwassen comes to Tsawwassen Springs on Friday, February 19, 2027, with Pat Quinn’s own Rodrigo Morales among the six chefs. It’s a great night to capture your venue, your kitchen and your community in one place.",
    "items": [
     {
@@ -275,8 +304,8 @@
      "text": "Chefs competing, including Rodrigo Morales, Executive Sous Chef at Pat Quinn’s."
     },
     {
-     "static": "$30K",
-     "text": "Raised for the Delta Firefighters’ Healthy Snack Program at the sold-out first event in 2025."
+     "static": "Bonus",
+     "text": "All the content we capture on the night is yours, at no extra cost."
     }
    ],
    "listTitle": "What the night gives your three brands",
@@ -286,7 +315,7 @@
     "Nat’s Coffee House: a local, community night to be part of and post about"
    ],
    "check": true,
-   "pull": "Our bonus to you: all the content we capture at Taste of Tsawwassen is yours to use in your own promotions."
+   "pull": "Use the content from the night in your own promotions for all three brands."
   },
   {
    "type": "stats",
