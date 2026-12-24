@@ -26,7 +26,7 @@
   "flow": [
    [
     "Social media for three brands",
-    "$3,500/month, filming included"
+    "$3,500/month with Meta ads, $5,000 on its own"
    ],
    [
     "Meta ads",
@@ -193,7 +193,7 @@
    "type": "split",
    "id": "social",
    "eyebrow": "Social media program",
-   "title": "What’s in the <span class=\"hl\">$3,500 a month</span>",
+   "title": "What’s in the <span class=\"hl\">social program</span>",
    "left": {
     "title": "The shoot",
     "items": [
@@ -376,15 +376,15 @@
    "type": "compare",
    "id": "included",
    "eyebrow": "What it’s worth",
-   "title": "Our typical rate, <span class=\"hl\">and yours</span>",
-   "lede": "Our social media program is typically $2,500 a month for one brand. Because your three brands share shoots and content, you don’t pay three times.",
+   "title": "Our usual rate, <span class=\"hl\">and yours</span>",
+   "lede": "Our social media program is typically $2,500 a month for one brand. For all three of yours, sharing shoots and content, it’s $5,000. Bundle it with Meta ads and it drops to $3,500.",
    "items": [
     {
      "title": "Social media for all three brands",
-     "text": "Three separate programs at our typical $2,500 a month would be $7,500. Sharing the filming and content brings it to $3,500.",
-     "was": "$7,500/month",
+     "text": "Bundled with either Meta ads option. On its own, social for three brands is $5,000 a month.",
+     "was": "$5,000/month",
      "now": "$3,500/month",
-     "tag": "Save $4,000/month"
+     "tag": "Save $1,500/month"
     },
     {
      "title": "CRM audit, database reactivation, email and SMS automations",
@@ -404,15 +404,16 @@
    "lede": "Tap to add or remove. Your total updates as you go, and your choice carries down to the response form.",
    "social": {
     "title": "Social media, three brands",
-    "price": 3500,
-    "text": "A 3-hour shoot every other month, plus content for Tsawwassen Springs, Pat Quinn’s and Nat’s."
+    "price": 5000,
+    "text": "A 3-hour shoot every other month, plus content for Tsawwassen Springs, Pat Quinn’s and Nat’s. $5,000/month on its own, $3,500 with Meta ads.",
+    "bundle": 3500
    },
    "ads": [
     {
      "key": "none",
      "title": "No ads for now",
      "price": 0,
-     "text": "Start with social and add ads later."
+     "text": "Social stays at $5,000/month without the bundle."
     },
     {
      "key": "flat",
@@ -433,7 +434,19 @@
     "value": "$2,000 value"
    },
    "setup": 500,
-   "note": "Prices are in Canadian dollars. Meta ad spend is separate."
+   "note": "Prices are in Canadian dollars. Meta ad spend is separate.",
+   "terms": [
+    {
+     "title": "6 months",
+     "text": "$500 one-time setup fee.",
+     "setup": 500
+    },
+    {
+     "title": "12 months",
+     "text": "We waive the $500 setup fee.",
+     "setup": 0
+    }
+   ]
   },
   {
    "type": "work",
@@ -465,7 +478,7 @@
    "steps": [
     [
      "Choose your plan",
-     "Pick the parts you want above."
+     "Pick your services and a 6 or 12 month term above."
     ],
     [
      "Kickoff",
