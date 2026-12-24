@@ -1,0 +1,685 @@
+{
+ "slug": "tsawwassen",
+ "client": "Tsawwassen Springs",
+ "contact": "Jill Presley",
+ "date": "December 2026",
+ "title": "Social media and Meta ads for Tsawwassen Springs",
+ "partner": {
+  "name": "Tsawwassen Springs",
+  "logo": "/assets/clients/tsawwassen-springs.svg",
+  "tall": true
+ },
+ "hero": {
+  "eyebrow": "Prepared for Jill Presley",
+  "lines": [
+   "One shoot.",
+   "<span class=\"hl\">Three brands.</span>"
+  ],
+  "lede": "Tsawwassen Springs, Pat Quinn’s and Nat’s Coffee House share one community and many of the same guests. This plan films all three together, then shares the content across their channels. Choose the parts you want.",
+  "meta": [
+   "<b>Tsawwassen Springs</b> × Shephard Marketing",
+   "Prepared by Kyle Kiriakidis, Founder",
+   "December 2026",
+   "Confidential"
+  ],
+  "cardTitle": "Pick what you need",
+  "flow": [
+   [
+    "Social media for three brands",
+    "$3,500/month with Meta ads, filming included"
+   ],
+   [
+    "Meta ads and sales support",
+    "$2,500/month, or $1,000/month + 15% commission"
+   ],
+   [
+    "CRM, email and SMS",
+    "Included, a $2,000 value"
+   ],
+   [
+    "Taste of Tsawwassen",
+    "We marketed the last one. Content from this one is your bonus"
+   ]
+  ],
+  "ctaHref": "brands",
+  "cta2": "Build your plan",
+  "cta2Href": "investment"
+ },
+ "nav": [
+  [
+   "brands",
+   "Brands"
+  ],
+  [
+   "waterfall",
+   "Content"
+  ],
+  [
+   "taste",
+   "Taste"
+  ],
+  [
+   "beach-grove",
+   "Results"
+  ],
+  [
+   "ads",
+   "Ads"
+  ],
+  [
+   "sales",
+   "Sales"
+  ],
+  [
+   "included",
+   "Value"
+  ],
+  [
+   "investment",
+   "Plan"
+  ]
+ ],
+ "sections": [
+  {
+   "type": "cards",
+   "id": "brands",
+   "eyebrow": "Three brands, one place",
+   "title": "Each brand has its own story. <span class=\"hl\">They sell each other.</span>",
+   "lede": "Someone who plays 18 holes needs lunch. Someone who stops for coffee may not know about the patio at Pat Quinn’s. We capture content for all three and introduce each one’s audience to the others.",
+   "cols": 3,
+   "items": [
+    [
+     "/assets/clients/tsawwassen-springs.svg",
+     "Tsawwassen Springs",
+     "The course, tournaments, weddings and events in the Springs Ballroom, and life in the community.",
+     "#eef1f4"
+    ],
+    [
+     "/assets/clients/pat-quinns.png",
+     "Pat Quinn’s Restaurant & Bar",
+     "The food, the chefs, the patio, private dining in the Trophy Room, and the nights worth booking.",
+     "#b39f84"
+    ],
+    [
+     "/assets/clients/nats-coffee-house.png",
+     "Nat’s Coffee House",
+     "The daily ritual: Nat’s Own coffee, food, gelato and the regulars who make it a neighbourhood spot.",
+     "#fdeeee"
+    ]
+   ]
+  },
+  {
+   "type": "waterfall",
+   "id": "waterfall",
+   "dark": true,
+   "eyebrow": "How the content works",
+   "title": "Film once. <span class=\"hl\">Let it waterfall.</span>",
+   "lede": "Each story starts with the brand it fits best, then drips to the others with its own edit and caption. One shoot keeps three channels active.",
+   "source": [
+    "Shared shoot",
+    "3 hours · drone, DSLR photo and video"
+   ],
+   "cols": [
+    "Week 1",
+    "Week 2",
+    "Week 3"
+   ],
+   "rows": [
+    {
+     "brand": "Tsawwassen Springs",
+     "cells": [
+      [
+       "Drone flight over the course",
+       "a"
+      ],
+      [
+       "The table waiting after 18",
+       "b"
+      ],
+      [
+       "Coffee before the first tee",
+       "c"
+      ]
+     ]
+    },
+    {
+     "brand": "Pat Quinn’s",
+     "cells": [
+      [
+       "Chef plating a new dish",
+       "b"
+      ],
+      [
+       "Same flight, ending at the patio",
+       "a"
+      ],
+      [
+       "Brunch, with coffee from Nat’s",
+       "c"
+      ]
+     ]
+    },
+    {
+     "brand": "Nat’s Coffee House",
+     "cells": [
+      [
+       "The morning pour",
+       "c"
+      ],
+      [
+       "Where the chef gets a coffee",
+       "b"
+      ],
+      [
+       "The course at sunrise, cup in hand",
+       "a"
+      ]
+     ]
+    }
+   ],
+   "legend": [
+    [
+     "a",
+     "Course story"
+    ],
+    [
+     "b",
+     "Kitchen story"
+    ],
+    [
+     "c",
+     "Coffee story"
+    ]
+   ],
+   "note": "An example of how three stories could move across the brands. We plan the real calendar with you."
+  },
+  {
+   "type": "table",
+   "id": "monthly",
+   "eyebrow": "What you get every month",
+   "title": "16 short videos. <span class=\"hl\">Three active channels.</span>",
+   "lede": "Every brand has its own steady mix of videos, posts and stories, and the best pieces are shared between them.",
+   "head": [
+    "Brand",
+    "Videos",
+    "Posts",
+    "Stories"
+   ],
+   "rows": [
+    [
+     "Tsawwassen Springs",
+     "At least 8 a month",
+     "4 a month",
+     "5 a week"
+    ],
+    [
+     "Pat Quinn’s",
+     "At least 4 a month",
+     "2 a month",
+     "5 a week"
+    ],
+    [
+     "Nat’s Coffee House",
+     "At least 4 a month",
+     "2 a month",
+     "5 a week"
+    ],
+    [
+     "All three brands",
+     "<b>16 a month</b>",
+     "<b>8 a month</b>",
+     "<b>15 a week</b>",
+     "feature"
+    ]
+   ]
+  },
+  {
+   "type": "split",
+   "id": "social",
+   "eyebrow": "Social media program",
+   "title": "What’s in the <span class=\"hl\">social program</span>",
+   "left": {
+    "title": "The shoot",
+    "items": [
+     "A 3-hour shoot every other month, covering all three brands",
+     "Drone footage of the course and grounds",
+     "DSLR photo and video of food, coffee, people and events",
+     "A shot list agreed with you before each shoot, built around what’s coming up"
+    ]
+   },
+   "right": {
+    "title": "Behind every post",
+    "items": [
+     "A monthly content plan covering all three brands",
+     "Editing, captions and scheduling",
+     "Posts written in each brand’s own voice",
+     "Content shared between the three brands so every piece works harder",
+     "Your approval before anything goes live"
+    ]
+   }
+  },
+  {
+   "type": "stats",
+   "id": "taste-2025",
+   "eyebrow": "Taste of Tsawwassen 2025",
+   "title": "We were the marketing team <span class=\"hl\">behind last year’s event.</span>",
+   "lede": "Shephard Marketing led the social media, videography and creative direction for the first Taste of Tsawwassen, held at Beach Grove Golf Club on November 14, 2025. We already know the event, the story and the community.",
+   "items": [
+    {
+     "count": 11,
+     "text": "Videos we produced for the campaign, from chef profiles to community stories."
+    },
+    {
+     "count": 200,
+     "text": "Spots at the event, and every one of them sold out."
+    },
+    {
+     "static": "$30K+",
+     "text": "Raised by the event for the Delta Firefighters’ Healthy Snack Program."
+    }
+   ],
+   "listTitle": "What our team handled",
+   "list": [
+    "<span><b>Social media:</b> short vertical videos made to introduce the event and build excitement before the night</span>",
+    "<span><b>Videography:</b> interviews with all six competing chefs, a feature with judge and Iron Chef Rob Feenie, and filming at the event</span>",
+    "<span><b>Direction:</b> the creative brief, the look, the interview setups and the final edits</span>"
+   ],
+   "check": true,
+   "pull": "<a href=\"https://www.youtube.com/watch?v=24cv27NkRp8\" target=\"_blank\" rel=\"noopener\">Watch one of the chef profiles: Introducing Chef Kay Noh</a>"
+  },
+  {
+   "type": "stats",
+   "id": "taste",
+   "dark": true,
+   "eyebrow": "Taste of Tsawwassen 2027",
+   "title": "This time it’s at your place, <span class=\"hl\">and we’ll be there.</span>",
+   "lede": "Taste of Tsawwassen comes to Tsawwassen Springs on Friday, February 19, 2027, with Pat Quinn’s own Rodrigo Morales among the six chefs. It’s a great night to capture your venue, your kitchen and your community in one place.",
+   "items": [
+    {
+     "static": "Feb 19",
+     "text": "Friday, 6 to 11 PM, at Tsawwassen Springs Golf Course."
+    },
+    {
+     "count": 6,
+     "text": "Chefs competing, including Rodrigo Morales, Executive Sous Chef at Pat Quinn’s."
+    },
+    {
+     "static": "Bonus",
+     "text": "All the content we capture on the night is yours, at no extra cost."
+    }
+   ],
+   "listTitle": "What the night gives your three brands",
+   "list": [
+    "Tsawwassen Springs: the room full, so people can picture their own event here",
+    "Pat Quinn’s: Chef Rodrigo’s dish, his story and the crowd’s reaction",
+    "Nat’s Coffee House: a local, community night to be part of and post about"
+   ],
+   "check": true,
+   "pull": "Use the content from the night in your own promotions for all three brands."
+  },
+  {
+   "type": "stats",
+   "id": "beach-grove",
+   "eyebrow": "Case study · Beach Grove Golf Club",
+   "title": "We’ve done this <span class=\"hl\">for a club down the road.</span>",
+   "lede": "Beach Grove started with social media, then added Meta ads to turn that attention into membership enquiries.",
+   "items": [
+    {
+     "count": 95,
+     "text": "New members recruited."
+    },
+    {
+     "static": "$1M+",
+     "text": "In initiation fees from new members."
+    },
+    {
+     "count": 1046,
+     "text": "Membership enquiries from Meta ads, January to September 2026."
+    },
+    {
+     "static": "$9.27",
+     "text": "Average ad spend per enquiry over the same nine months."
+    }
+   ],
+   "listTitle": "How it worked",
+   "list": [
+    "About nine months of social media first: the golf, the dining, the events and the people",
+    "Meta lead ads added in January 2026, once there was an audience to talk to",
+    "Separate campaigns for each membership type: full play, under 40, clubhouse and corporate",
+    "Retargeting for people who showed interest but hadn’t taken the next step"
+   ],
+   "pull": "The content made people want to belong. The ads gave them a way to ask.",
+   "check": true
+  },
+  {
+   "type": "cards",
+   "id": "ads",
+   "eyebrow": "Meta ads",
+   "title": "Two ways to pay. <span class=\"hl\">Same service.</span>",
+   "lede": "We build, run and improve Facebook and Instagram campaigns, starting with wedding and event enquiries. We expect leads at $50 to $150 each. Ad spend is separate and goes to Meta. Both options include hands-on work with your sales team.",
+   "cols": 2,
+   "items": [
+    [
+     "📌",
+     "Option A: $2,500/month",
+     "A flat fee. You know the cost every month, whatever the ads bring in."
+    ],
+    [
+     "📈",
+     "Option B: $1,000/month + 15% commission",
+     "A lower retainer, with the rest tied to results. Commission is charged on revenue after ad spend is taken off."
+    ]
+   ]
+  },
+  {
+   "type": "path",
+   "id": "sales",
+   "dark": true,
+   "eyebrow": "Speed to lead and sales process",
+   "title": "Ads bring the lead. <span class=\"hl\">Your sales process wins it.</span>",
+   "lede": "In our experience, the number one thing that separates a Meta campaign that works from one that doesn’t is what happens after the lead comes in: how fast someone replies, and how well the sales process carries them to a booking. So we work closely with your sales team, not just your ad account.",
+   "items": [
+    [
+     "Enquiry arrives",
+     "A couple asks about their wedding date through your ad."
+    ],
+    [
+     "Instant reply",
+     "An AI assistant answers right away, even after hours."
+    ],
+    [
+     "Details gathered",
+     "It asks for the date, guest count and budget."
+    ],
+    [
+     "Tour booked",
+     "The visit goes in your team’s calendar, with reminders sent."
+    ],
+    [
+     "Your team sells",
+     "They meet the couple prepared, and focus on the experience."
+    ]
+   ]
+  },
+  {
+   "type": "split",
+   "id": "sales-ai",
+   "eyebrow": "Working with your sales team",
+   "title": "Less admin. <span class=\"hl\">More time with your guests.</span>",
+   "lede": "We help your team put AI and agentic AI to work. That means AI that carries out tasks, as well as answering questions. Your people get their admin time back to spend with clients and customers.",
+   "left": {
+    "title": "What we do with your team",
+    "items": [
+     "Map your sales flow from first enquiry to signed booking, and fix where leads get stuck",
+     "Set a response time target and track it",
+     "Build reply templates, qualifying questions and a follow-up plan together",
+     "Review leads with your sales team regularly, so the ads and the sales process improve together"
+    ]
+   },
+   "right": {
+    "title": "What AI can take off their plate",
+    "items": [
+     "First replies and answers to common questions",
+     "Qualifying enquiries and booking tours",
+     "Follow-ups and reminders for leads who go quiet",
+     "Updating the CRM and writing up call notes",
+     "First drafts of event proposals and emails"
+    ]
+   }
+  },
+  {
+   "type": "payback",
+   "id": "events",
+   "eyebrow": "Weddings and events",
+   "title": "What 20 leads a month <span class=\"hl\">could bring in</span>",
+   "lede": "An example based on a $30,000 wedding or event.",
+   "items": [
+    {
+     "k": "Leads",
+     "count": 20,
+     "text": "A month, at an expected $50 to $150 each."
+    },
+    {
+     "k": "Conversion",
+     "count": 10,
+     "suffix": "%",
+     "text": "One in ten leads turns into a confirmed booking."
+    },
+    {
+     "k": "Bookings",
+     "count": 2,
+     "text": "A month at $30,000 each: $60,000 in revenue."
+    }
+   ],
+   "ops": [
+    "×",
+    "="
+   ],
+   "light": true
+  },
+  {
+   "type": "formula",
+   "id": "commission",
+   "dark": true,
+   "eyebrow": "Option B, worked out",
+   "title": "Revenue − ad spend = <span class=\"hl\">commissionable revenue</span>",
+   "lede": "Your ad spend comes off first, so you never pay commission on money that went to Meta. Here is a month with two bookings and leads at $100 each.",
+   "steps": [
+    {
+     "k": "Revenue",
+     "static": "$60,000",
+     "text": "2 events at $30,000 each."
+    },
+    {
+     "k": "Less ad spend",
+     "static": "−$2,000",
+     "text": "20 leads at $100 each."
+    },
+    {
+     "k": "Commissionable",
+     "static": "$58,000",
+     "text": "What the commission is based on."
+    },
+    {
+     "k": "15% commission",
+     "static": "$8,700",
+     "text": "Plus the $1,000 retainer: $9,700 total."
+    }
+   ],
+   "kpiTitle": "How the month changes with bookings and lead cost",
+   "kpiHead": [
+    "20 leads a month",
+    "Revenue",
+    "Ad spend",
+    "Commissionable",
+    "15% commission",
+    "+ Retainer",
+    "Option B total"
+   ],
+   "kpis": [
+    [
+     "2 events, $50 leads",
+     "$60,000",
+     "$1,000",
+     "$59,000",
+     "$8,850",
+     "$1,000",
+     "<b>$9,850</b>"
+    ],
+    [
+     "2 events, $100 leads",
+     "$60,000",
+     "$2,000",
+     "$58,000",
+     "$8,700",
+     "$1,000",
+     "<b>$9,700</b>"
+    ],
+    [
+     "2 events, $150 leads",
+     "$60,000",
+     "$3,000",
+     "$57,000",
+     "$8,550",
+     "$1,000",
+     "<b>$9,550</b>"
+    ],
+    [
+     "1 event, $100 leads",
+     "$30,000",
+     "$2,000",
+     "$28,000",
+     "$4,200",
+     "$1,000",
+     "<b>$5,200</b>"
+    ],
+    [
+     "No events, $100 leads",
+     "$0",
+     "$2,000",
+     "$0",
+     "$0",
+     "$1,000",
+     "<b>$1,000</b>"
+    ]
+   ],
+   "pull": "If nothing books, Option B is just the $1,000 retainer. The two options cost the same at $10,000 of commissionable revenue, and above that Option A costs less.",
+   "note": "These are examples based on the assumptions above, not a guarantee. Totals are our fees and exclude ad spend. Before launch we agree with you how revenue from the ads is tracked."
+  },
+  {
+   "type": "compare",
+   "id": "included",
+   "eyebrow": "What it’s worth",
+   "title": "Our usual rate, <span class=\"hl\">and yours</span>",
+   "lede": "Our social media program is typically $2,500 a month for one brand. For all three of yours, sharing shoots and content, it’s $5,000. Bundle it with Meta ads and it drops to $3,500.",
+   "items": [
+    {
+     "title": "Social media for all three brands",
+     "text": "Bundled with either Meta ads option. On its own, social for three brands is $5,000 a month.",
+     "was": "$5,000/month",
+     "now": "$3,500/month",
+     "tag": "Save $1,500/month"
+    },
+    {
+     "title": "CRM audit, database reactivation, email and SMS automations",
+     "text": "We review where your customer contacts live and what to fix first, reach out to past guests to bring them back, and create the email and text follow-up that keeps enquiries and guests hearing from you.",
+     "was": "$2,000",
+     "now": "Included",
+     "tag": "$2,000 value",
+     "free": true
+    },
+    {
+     "title": "Bonus: Taste of Tsawwassen content",
+     "text": "All the content we capture at the event on February 19, yours to use in promotions for all three brands.",
+     "now": "Included",
+     "tag": "Bonus",
+     "free": true
+    }
+   ]
+  },
+  {
+   "type": "builder",
+   "id": "investment",
+   "eyebrow": "Build your plan",
+   "title": "Take all of it, <span class=\"hl\">or just the parts you want.</span>",
+   "lede": "Tap to add or remove. Your total updates as you go, and your choice carries down to the response form.",
+   "social": {
+    "title": "Social media, three brands",
+    "price": 5000,
+    "text": "16 short videos and 8 posts a month, 5 stories a week for each brand, and a 3-hour shoot every other month. $5,000/month on its own, $3,500 with Meta ads.",
+    "bundle": 3500
+   },
+   "ads": [
+    {
+     "key": "none",
+     "title": "No ads for now",
+     "price": 0,
+     "text": "Social stays at $5,000/month without the bundle."
+    },
+    {
+     "key": "flat",
+     "title": "Option A: flat fee",
+     "price": 2500,
+     "text": "$2,500/month. Includes sales process and AI support."
+    },
+    {
+     "key": "perf",
+     "title": "Option B: retainer + commission",
+     "price": 1000,
+     "rate": 15,
+     "text": "$1,000/month + 15% of revenue after ad spend. Includes sales process and AI support."
+    }
+   ],
+   "included": [
+    {
+     "title": "CRM audit, database reactivation, email and SMS automations",
+     "value": "$2,000 value"
+    },
+    {
+     "title": "All our Taste of Tsawwassen content for your promotions",
+     "value": "Bonus"
+    }
+   ],
+   "setup": 500,
+   "note": "Prices are in Canadian dollars. Meta ad spend is separate.",
+   "terms": [
+    {
+     "title": "6 months",
+     "text": "$500 one-time setup fee.",
+     "setup": 500
+    },
+    {
+     "title": "12 months",
+     "text": "We waive the $500 setup fee.",
+     "setup": 0
+    }
+   ],
+   "calc": {
+    "rev": 60000,
+    "spend": 2000
+   }
+  },
+  {
+   "type": "work",
+   "id": "work",
+   "eyebrow": "Our work",
+   "title": "Other businesses <span class=\"hl\">we help grow</span>",
+   "lede": "Hear it from the owners.",
+   "relevant": [],
+   "more": [
+    "leading-edge",
+    "dazzle",
+    "mag-solar",
+    "rentatee"
+   ],
+   "videos": [
+    "square-one",
+    "mag-roofing",
+    "arc-oak"
+   ]
+  },
+  {
+   "type": "respond",
+   "id": "respond",
+   "eyebrow": "Next step",
+   "title": "Where would you <span class=\"hl\">like to go from here?</span>",
+   "lede": "Pick one. It goes straight to Kyle, and there is no wrong answer.",
+   "yesTitle": "Great. Here’s the plan you built.",
+   "yesNext": "Kyle will send the agreement and book a kickoff call.",
+   "steps": [
+    [
+     "Choose your plan",
+     "Pick your services and a 6 or 12 month term above."
+    ],
+    [
+     "Kickoff",
+     "We set up access and agree the goals for each brand."
+    ],
+    [
+     "First shoot",
+     "We agree a shot list and film all three brands."
+    ]
+   ]
+  }
+ ]
+}

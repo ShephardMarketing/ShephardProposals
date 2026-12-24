@@ -14,9 +14,9 @@ const pull = (s) => s.pull ? `<p class="pull reveal">${s.pull}</p>` : '';
 const note = (s) => s.note ? `<p class="note reveal">${s.note}</p>` : '';
 
 const R = {
-  cards: (s) => sec(s, `<div class="grid g${s.cols || 3} stagger">${s.items.map(([i, t, p]) => `<div class="card"><div class="ico">${i}</div><h3>${t}</h3><p>${p}</p></div>`).join('')}</div>`),
+  cards: (s) => sec(s, `<div class="grid g${s.cols || 3} stagger">${s.items.map(([i, t, p, bg]) => `<div class="card">${i.startsWith('/') ? `<div class="clogo" style="background:${bg || '#fff'}"><img src="${i}" alt=""></div>` : `<div class="ico">${i}</div>`}<h3>${t}</h3><p>${p}</p></div>`).join('')}</div>`),
   stats: (s) => sec(s, `<div class="grid g${s.items.length} stagger">${s.items.map((it) => `<div class="stat"><div class="big">${num(it)}</div><p>${it.text}</p></div>`).join('')}</div>` +
-    (s.list ? `<div class="card reveal" style="margin-top:20px"><h3>${s.listTitle || ''}</h3>${list(s.list, true)}</div>` : '') + pull(s), s.dark ? '' : 'light'),
+    (s.list ? `<div class="card reveal" style="margin-top:20px"><h3>${s.listTitle || ''}</h3>${list(s.list, !s.check)}</div>` : '') + pull(s), s.dark ? '' : 'light'),
   table: (s) => sec(s, `<div class="table-wrap reveal"><table class="table"><thead><tr>${s.head.map((h) => `<th>${h}</th>`).join('')}</tr></thead><tbody>${s.rows.map((r) => {
     const feat = r.length > s.head.length && r[r.length - 1] === 'feature';
     const cells = feat ? r.slice(0, -1) : r;
@@ -28,6 +28,22 @@ const R = {
   steps: (s) => sec(s, `<div class="steps stagger">${s.items.map(([t, p]) => `<div class="card"><h3>${t}</h3><p>${p}</p></div>`).join('')}</div>` + pull(s)),
   compare: (s) => sec(s, `<div class="compare stagger">${s.items.map((it) => `<div class="cmp${it.free ? ' free' : ''}"><div class="cmp-main"><h3>${it.title}</h3><p>${it.text}</p></div><div class="cmp-price">${it.was ? `<del>${it.was}</del>` : ''}<div class="now">${it.now}</div>${it.tag ? `<span class="save">${it.tag}</span>` : ''}</div></div>`).join('')}</div>` +
     (s.total ? `<div class="cmp-total reveal"><span>${s.total.label}</span><del>${s.total.was}</del><b>${s.total.now}</b></div>` : '') + note(s) + pull(s)),
+  // Content cascade: one shared shoot at the top, then stories moving across brands week by week.
+  waterfall: (s) => sec(s, `<div class="wf reveal"><div class="wf-src"><b>${s.source[0]}</b><small>${s.source[1]}</small></div>
+<div class="wf-grid" style="--n:${s.cols.length}"><div class="wf-h wf-corner"></div>${s.cols.map((c) => `<div class="wf-h">${c}</div>`).join('')}${s.rows.map((r) => `<div class="wf-b">${r.brand}</div>${r.cells.map(([t, k], i) => `<div class="wf-c ${k}" style="--d:${i}"><em>${s.cols[i]}</em>${t}</div>`).join('')}`).join('')}</div>
+<div class="wf-key">${s.legend.map(([k, l]) => `<span class="${k}">${l}</span>`).join('')}</div></div>` + note(s) + pull(s)),
+  // Pick-your-own plan. site.js keeps the total and the response form in sync with the choices.
+  builder: (s) => {
+    const m = (n) => '$' + n.toLocaleString('en-US');
+    const row = (type, name, value, o, on) => `<label class="bopt"><input type="${type}" name="${name}" value="${esc(value)}" data-price="${o.price}" data-title="${esc(o.title)}"${o.bundle ? ` data-bundle="${o.bundle}"` : ''}${o.rate ? ` data-rate="${o.rate}"` : ''}${on ? ' checked' : ''}><span class="bbox"><i></i><span class="bt"><b>${o.title}</b><small>${o.text}</small></span><span class="bp">${o.bundle ? `<del>${m(o.price)}</del>` : ''}${o.price ? '<span class="bpn">' + m(o.bundle || o.price) + '</span><small>/month' + (o.rate ? ` + ${o.rate}%` : '') + '</small>' : ''}</span></span></label>`;
+    return sec(s, `<div class="builder reveal" data-setup="${s.setup}"><div class="bcol">
+<fieldset><legend>Social media</legend>${row('checkbox', 'b-social', 'social', s.social, true)}</fieldset>
+<fieldset><legend>Meta ads <small>(pick one)</small></legend>${s.ads.map((a) => row('radio', 'b-ads', a.key, a, a.key === 'flat')).join('')}</fieldset>
+<div class="bcalc" hidden><b>Try your own numbers for Option B</b><div class="brow"><label>Monthly revenue from ads<input type="number" min="0" step="500" value="${s.calc ? s.calc.rev : 20000}" data-calc="rev" inputmode="numeric"></label><label>Monthly ad spend<input type="number" min="0" step="500" value="${s.calc ? s.calc.spend : 2500}" data-calc="spend" inputmode="numeric"></label></div><p data-calc="out" aria-live="polite"></p></div>
+${s.terms ? `<fieldset><legend>Term</legend>${s.terms.map((t, i) => `<label class="bopt"><input type="radio" name="b-term" value="${esc(t.title)}" data-setup="${t.setup}"${i ? '' : ' checked'}><span class="bbox"><i></i><span class="bt"><b>${t.title}</b><small>${t.text}</small></span></span></label>`).join('')}</fieldset>` : ''}
+<fieldset><legend>Included</legend>${[].concat(s.included).map((x) => `<div class="binc"><b>${x.title}</b><span class="save">${x.value}</span></div>`).join('')}</fieldset>
+</div><aside class="bsum" aria-live="polite"><div class="k">Your plan</div><div class="btotal" data-b="total"></div><div class="bper" data-b="per"></div><ul data-b="lines"></ul><div class="bset"><span>One-time setup fee</span><b data-b="setup">${m(s.setup)}</b></div><a class="btn btn-amber" href="#respond">Continue with this plan</a></aside></div>` + note(s));
+  },
   prose: (s) => sec(s, `<div class="prose reveal">${s.paras.map((t) => `<p>${t}</p>`).join('')}</div>${s.sign ? `<p class="sign reveal">${s.sign}</p>` : ''}`),
   plans: (s) => sec(s, `<div class="plans n${s.items.length} stagger">${s.items.map((p) => `<div class="plan${p.rec ? ' rec' : ''}"><div class="k">${p.label}</div>${p.was ? `<div class="was"><del>${p.was}</del>${p.save ? ` <span class="save">${p.save}</span>` : ''}</div>` : ''}<div class="price">${p.price}<small> ${p.per}</small></div><h3>${p.title}</h3>${list(p.items)}</div>`).join('')}</div>`),
   payback: (s) => {
@@ -36,7 +52,7 @@ const R = {
       parts.push(`<div class="stat reveal"><div class="eyebrow" style="justify-content:center">${it.k}</div><div class="big" style="margin-top:14px">${num(it)}</div><p>${it.text}</p></div>`);
       if (i < s.items.length - 1) parts.push(`<div class="op">${(s.ops || [])[i] || ''}</div>`);
     });
-    return sec(s, `<div class="pay">${parts.join('')}</div>` + pull(s));
+    return sec(s, `<div class="pay">${parts.join('')}</div>` + pull(s), s.light ? 'light' : '');
   },
   formula: (s) => {
     const parts = [];
@@ -66,6 +82,7 @@ ${s.more && s.more.length ? `<div class="grid g4 stagger" style="margin-top:20px
   },
   respond: (s, p) => {
     const opts = p.sections.find((x) => x.type === 'plans');
+    const built = p.sections.some((x) => x.type === 'builder') ? '<div class="bpick"><b data-b="summary"></b><a href="#investment">Change</a><input type="hidden" name="option" data-b="field"></div>' : '';
     const per = (o) => (o.per && !o.per.startsWith('/') ? ' ' : '') + (o.per || '');
     const optRadios = (opts ? opts.items : []).map((o, i) => `<label class="opt"><input type="radio" name="option" value="${esc(strip(o.label))} (${esc(strip(o.price))}${esc(per(o))})"${o.rec ? ' checked' : ''}><span><b>${o.label}</b><small>${o.title} · ${o.price}${per(o)}</small></span></label>`).join('');
     const steps = s.steps ? `<div class="steps-mini stagger">${s.steps.map(([t, d], i) => `<div class="card"><div class="eyebrow">0${i + 1}</div><h3 style="margin-top:10px">${t}</h3><p>${d}</p></div>`).join('')}</div>` : '';
@@ -81,14 +98,14 @@ ${s.confirm ? `<div class="choices two stagger" role="tablist">
 
 <form class="panel" id="p-yes" data-choice="${s.confirm ? esc(s.confirm.yesChoice || s.confirm.yes) : "Let's do this"}"${s.confirm && s.confirm.yesDone ? ` data-done-title="${esc(s.confirm.yesDone[0])}" data-done-text="${esc(s.confirm.yesDone[1])}"` : ''} hidden>
   <h3>${s.confirm && s.confirm.yesTitle ? s.confirm.yesTitle : s.yesTitle || 'Great. Which option would you like to start with?'}</h3>
-  ${optRadios ? `<div class="opts">${optRadios}</div>` : ''}
+  ${optRadios ? `<div class="opts">${optRadios}</div>` : ''}${built}
   <div class="row"><label>Your name<input name="name" required value="${esc(p.contact || '')}"></label><label>Best email or phone<input name="contact" required></label></div>
   <label>Anything we should know before we start? <span class="opt-l">(optional)</span><textarea name="message" rows="3"></textarea></label>
   <button class="btn btn-primary" type="submit">${s.confirm && s.confirm.yesButton ? s.confirm.yesButton : 'Confirm and send to Kyle'}</button>
   <p class="fine">${s.yesNext || ''}</p>
 </form>
 <form class="panel" id="p-talk" data-choice="${s.confirm ? esc(s.confirm.talkChoice || s.confirm.talk) : "Let's review it together"}"${s.confirm && s.confirm.talkDone ? ` data-done-title="${esc(s.confirm.talkDone[0])}" data-done-text="${esc(s.confirm.talkDone[1])}"` : ''} hidden>
-  <h3>Let’s find a time to walk through it.</h3>
+  <h3>Let’s find a time to walk through it.</h3>${built}
   <div class="row"><label>Your name<input name="name" required value="${esc(p.contact || '')}"></label><label>Best email or phone<input name="contact" required></label></div>
   <label>Good days and times for a 30-minute call<input name="times" placeholder="e.g. Tuesday or Wednesday afternoon"></label>
   <label>Anything you’d like to dig into? <span class="opt-l">(optional)</span><textarea name="message" rows="3" placeholder="Pricing, scope, timing, a specific service..."></textarea></label>

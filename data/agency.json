@@ -1,7 +1,7 @@
 {
   "name": "Shephard Marketing",
   "site": "https://www.shephard.ai",
-  "logo": "https://shephard.ai/_next/image/?url=%2Fimg%2Flogo-two-tone.png&w=640&q=75",
+  "logo": "/assets/shephard-logo.png",
   "owner": "Kyle Kiriakidis",
   "ownerTitle": "Founder",
   "email": "kk@shephard.ai",
