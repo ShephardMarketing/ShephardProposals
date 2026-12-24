@@ -52,7 +52,7 @@ ${s.terms ? `<fieldset><legend>Term</legend>${s.terms.map((t, i) => `<label clas
       parts.push(`<div class="stat reveal"><div class="eyebrow" style="justify-content:center">${it.k}</div><div class="big" style="margin-top:14px">${num(it)}</div><p>${it.text}</p></div>`);
       if (i < s.items.length - 1) parts.push(`<div class="op">${(s.ops || [])[i] || ''}</div>`);
     });
-    return sec(s, `<div class="pay">${parts.join('')}</div>` + pull(s));
+    return sec(s, `<div class="pay">${parts.join('')}</div>` + pull(s), s.light ? 'light' : '');
   },
   formula: (s) => {
     const parts = [];

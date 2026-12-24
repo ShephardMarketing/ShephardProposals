@@ -29,7 +29,7 @@
     "$3,500/month with Meta ads, filming included"
    ],
    [
-    "Meta ads",
+    "Meta ads and sales support",
     "$2,500/month, or $1,000/month + 15% commission"
    ],
    [
@@ -67,12 +67,16 @@
    "Ads"
   ],
   [
+   "sales",
+   "Sales"
+  ],
+  [
    "included",
    "Value"
   ],
   [
    "investment",
-   "Your plan"
+   "Plan"
   ]
  ],
  "sections": [
@@ -323,7 +327,7 @@
    "id": "ads",
    "eyebrow": "Meta ads",
    "title": "Two ways to pay. <span class=\"hl\">Same service.</span>",
-   "lede": "We build, run and improve Facebook and Instagram campaigns, starting with wedding and event enquiries. We expect leads at $50 to $150 each. Ad spend is separate and goes to Meta.",
+   "lede": "We build, run and improve Facebook and Instagram campaigns, starting with wedding and event enquiries. We expect leads at $50 to $150 each. Ad spend is separate and goes to Meta. Both options include hands-on work with your sales team.",
    "cols": 2,
    "items": [
     [
@@ -339,9 +343,64 @@
    ]
   },
   {
+   "type": "path",
+   "id": "sales",
+   "dark": true,
+   "eyebrow": "Speed to lead and sales process",
+   "title": "Ads bring the lead. <span class=\"hl\">Your sales process wins it.</span>",
+   "lede": "In our experience, the number one thing that separates a Meta campaign that works from one that doesn’t is what happens after the lead comes in: how fast someone replies, and how well the sales process carries them to a booking. So we work closely with your sales team, not just your ad account.",
+   "items": [
+    [
+     "Enquiry arrives",
+     "A couple asks about their wedding date through your ad."
+    ],
+    [
+     "Instant reply",
+     "An AI assistant answers right away, even after hours."
+    ],
+    [
+     "Details gathered",
+     "It asks for the date, guest count and budget."
+    ],
+    [
+     "Tour booked",
+     "The visit goes in your team’s calendar, with reminders sent."
+    ],
+    [
+     "Your team sells",
+     "They meet the couple prepared, and focus on the experience."
+    ]
+   ]
+  },
+  {
+   "type": "split",
+   "id": "sales-ai",
+   "eyebrow": "Working with your sales team",
+   "title": "Less admin. <span class=\"hl\">More time with your guests.</span>",
+   "lede": "We help your team put AI and agentic AI to work. That means AI that carries out tasks, as well as answering questions. Your people get their admin time back to spend with clients and customers.",
+   "left": {
+    "title": "What we do with your team",
+    "items": [
+     "Map your sales flow from first enquiry to signed booking, and fix where leads get stuck",
+     "Set a response time target and track it",
+     "Build reply templates, qualifying questions and a follow-up plan together",
+     "Review leads with your sales team regularly, so the ads and the sales process improve together"
+    ]
+   },
+   "right": {
+    "title": "What AI can take off their plate",
+    "items": [
+     "First replies and answers to common questions",
+     "Qualifying enquiries and booking tours",
+     "Follow-ups and reminders for leads who go quiet",
+     "Updating the CRM and writing up call notes",
+     "First drafts of event proposals and emails"
+    ]
+   }
+  },
+  {
    "type": "payback",
    "id": "events",
-   "dark": true,
    "eyebrow": "Weddings and events",
    "title": "What 20 leads a month <span class=\"hl\">could bring in</span>",
    "lede": "An example based on a $30,000 wedding or event.",
@@ -366,7 +425,8 @@
    "ops": [
     "×",
     "="
-   ]
+   ],
+   "light": true
   },
   {
    "type": "formula",
@@ -511,14 +571,14 @@
      "key": "flat",
      "title": "Option A: flat fee",
      "price": 2500,
-     "text": "$2,500/month."
+     "text": "$2,500/month. Includes sales process and AI support."
     },
     {
      "key": "perf",
      "title": "Option B: retainer + commission",
      "price": 1000,
      "rate": 15,
-     "text": "$1,000/month + 15% of revenue after ad spend."
+     "text": "$1,000/month + 15% of revenue after ad spend. Includes sales process and AI support."
     }
    ],
    "included": [
