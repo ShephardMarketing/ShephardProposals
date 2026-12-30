@@ -241,7 +241,8 @@
    "left": {
     "title": "The shoot",
     "items": [
-     "A 3-hour shoot every other month, covering all three brands",
+     "A 3-hour shoot every other month, in months 1, 3, 5 and 7, covering all three brands",
+     "A 6-month term includes months 1, 3 and 5. Month 7 follows when you continue",
      "Drone footage of the course and grounds",
      "DSLR photo and video of food, coffee, people and events",
      "A shot list agreed with you before each shoot, built around what’s coming up"
@@ -284,8 +285,7 @@
     "<span><b>Videography:</b> interviews with all six competing chefs, a feature with judge and Iron Chef Rob Feenie, and filming at the event</span>",
     "<span><b>Direction:</b> the creative brief, the look, the interview setups and the final edits</span>"
    ],
-   "check": true,
-   "pull": "<a href=\"https://www.youtube.com/watch?v=24cv27NkRp8\" target=\"_blank\" rel=\"noopener\">Watch one of the chef profiles: Introducing Chef Kay Noh</a>"
+   "check": true
   },
   {
    "type": "stats",
@@ -586,7 +586,7 @@
    "social": {
     "title": "Social media, three brands",
     "price": 5000,
-    "text": "16 short videos and 8 posts a month, 5 stories a week for each brand, and a 3-hour shoot every other month. $5,000/month on its own, $3,500 with Meta ads.",
+    "text": "16 short videos and 8 posts a month, 5 stories a week for each brand, and a 3-hour shoot every other month (months 1, 3, 5 and 7). $5,000/month on its own, $3,500 with Meta ads.",
     "bundle": 3500
    },
    "ads": [
