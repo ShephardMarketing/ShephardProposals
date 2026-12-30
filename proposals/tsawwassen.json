@@ -544,7 +544,7 @@
     ]
    ],
    "pull": "If nothing books, Option B is just the $1,000 retainer. The two options cost the same at $10,000 of commissionable revenue, and above that Option A costs less.",
-   "note": "These are examples based on the assumptions above, not a guarantee. Totals are our fees and exclude ad spend. Before launch we agree with you how revenue from the ads is tracked."
+   "note": "These are examples based on the assumptions above, not a guarantee. Totals are our fees and exclude ad spend. Before launch we agree with you how revenue from the ads is tracked. Commission is due net 30 after the month you receive the revenue. For example, commission on payments you receive in March is due by April 30."
   },
   {
    "type": "compare",
@@ -607,7 +607,7 @@
      "title": "Option B: retainer + commission",
      "price": 1000,
      "rate": 15,
-     "text": "$1,000/month + 15% of revenue after ad spend. Includes sales process and AI support."
+     "text": "$1,000/month + 15% of revenue after ad spend. Includes sales process and AI support. Commission is due net 30 after the month you receive the revenue."
     }
    ],
    "included": [
