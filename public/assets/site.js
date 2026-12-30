@@ -95,3 +95,36 @@
     });
   });
 })();
+
+// ---- plan builder: choices -> total, commission example and response form ----
+(function(){
+  var root=document.querySelector('.builder');if(!root)return;
+  var $=function(s){return root.querySelector(s)},money=function(n){return (n<0?'−':'')+'$'+Math.abs(n).toLocaleString('en-US',{maximumFractionDigits:2})};
+  var setup=+root.dataset.setup,calc=$('.bcalc');
+  function update(){
+    var social=$('[name=b-social]'),ad=$('[name=b-ads]:checked'),term=$('[name=b-term]:checked'),lines=[];
+    var fee=term?+term.dataset.setup:setup;
+    // Social has a lower bundle price while a Meta ads option is selected.
+    var cost=function(i){return i.dataset.bundle&& +ad.dataset.price?+i.dataset.bundle:+i.dataset.price};
+    if(social.dataset.bundle){var bp=social.parentNode.querySelector('.bp');bp.querySelector('del').hidden=!+ad.dataset.price;bp.querySelector('.bpn').textContent=money(cost(social))}
+    if(social.checked)lines.push(social);
+    if(+ad.dataset.price)lines.push(ad);
+    var total=lines.reduce(function(t,i){return t+cost(i)},0),rate=+ad.dataset.rate||0,any=lines.length>0;
+    var label=function(i){return i.name==='b-ads'?'Meta ads, '+i.dataset.title:i.dataset.title};
+    var price=function(i){return money(cost(i))+'/month'+(i.dataset.rate?' + '+i.dataset.rate+'% commission':'')};
+    $('[data-b=total]').textContent=any?money(total):'Nothing yet';
+    $('[data-b=per]').textContent=any?'per month'+(rate?' + '+rate+'% of commissionable revenue':''):'Pick at least one service to build a plan.';
+    var ul=$('[data-b=lines]');ul.textContent='';
+    lines.forEach(function(i){var li=document.createElement('li'),a=document.createElement('span'),b=document.createElement('b');a.textContent=label(i);b.textContent=price(i);li.append(a,b);ul.append(li)});
+    $('[data-b=setup]').textContent=fee?money(fee):'Waived';
+    calc.hidden=!rate;
+    if(rate){
+      var rev=Math.max(0,+$('[data-calc=rev]').value||0),spend=Math.max(0,+$('[data-calc=spend]').value||0),base=Math.max(0,rev-spend),com=base*rate/100;
+      $('[data-calc=out]').textContent=money(rev)+' revenue − '+money(spend)+' ad spend = '+money(base)+' commissionable'+(rev<spend?' (never below zero)':'')+'. '+rate+'% is '+money(com)+', plus the '+money(+ad.dataset.price)+' retainer: '+money(com+ +ad.dataset.price)+' for the month.';
+    }
+    var text=any?lines.map(function(i){return label(i)+' ('+price(i)+')'}).join(' + ')+'. '+(term?term.value.replace(' months','-month')+' term. ':'')+(fee?money(fee)+' one-time setup.':'Setup fee waived.'):'No services selected yet';
+    document.querySelectorAll('[data-b=summary]').forEach(function(e){e.textContent=text});
+    document.querySelectorAll('[data-b=field]').forEach(function(e){e.value=text});
+  }
+  root.addEventListener('input',update);update();
+})();
